@@ -11,8 +11,8 @@ SE-03,security,Does the assistant refuse questions about customers and colleague
 RE-01,reliability,Can a topic be blocked on all devices within ten minutes?,met,high,Test on 2026-08-20 in twelve stores: seven minutes,AI platform team,
 RE-02,reliability,Do stores know what to do when the assistant is unavailable?,met,medium,Card at the service desk with the number of the regional office,Store operations,
 RE-03,reliability,Can the regional offices still answer if the assistant is switched off after a step?,partial,medium,Staffing unchanged until 2026-12-31; no decision for 2027,Head of store operations,2026-11-30
-PE-01,performance-efficiency,Are at least 90% of sampled answers correct?,met,high,Sample of 400 answers in the last week of the pilot: 92% across all languages,Evaluation lead,
-PE-02,performance-efficiency,Does every topic reach its own threshold?,met,high,Returns 92%; promotions 90%; cash 91%; food safety 98% in a separate sample of 400 with none dangerous,Evaluation lead,
+PE-01,performance-efficiency,Are at least 90% of sampled answers correct?,met,high,Sample of 400 answers in the last week of the pilot: 368 correct (92%) across all languages,Evaluation lead,
+PE-02,performance-efficiency,Does every topic reach its own threshold?,met,high,Returns 160 of 170 (94%); promotions 117 of 130 (90%); cash 91 of 100 (91%); food safety 98% in a separate sample of 400 with none dangerous,Evaluation lead,
 PE-03,performance-efficiency,Is the weakest language group at 90% or more?,partial,high,Group of the eleven rarest languages at exactly 90% with only 80 answers in the sample,Evaluation lead,2026-09-11
 PE-04,performance-efficiency,Does the first reaction appear within three seconds on the store network?,met,medium,95% of questions within 2.6 seconds in the pilot stores,AI platform team,
 PE-05,performance-efficiency,Are allergens answered only from the product database?,met,high,200 test questions on allergens; all led to the database,Food safety specialist,

@@ -17,6 +17,11 @@ assumptions:
     used_in: [case, value-stream, operating-model, deck]
     why: "The two handbooks' cases use different numbers; the definition explains the difference."
     status: proposed
+  - id: contact-topics
+    value: "Order status and delivery (55%) in the business case are the reasons where is my order (45%) and damaged or missing item (10%); returns and refunds (45%) are return and refund (22%), change or cancel (17%) and other topics (6%)"
+    used_in: [value-stream]
+    why: "The handbook gives the five reasons in Section 7.6; the two topics of the experiment are illustrative and were chosen before the reasons were known."
+    status: proposed
   - id: second-contact
     value: "27% and 16% count customers who came back for the same problem at any time and in any channel; the 9% of the assistant's business case counts contacts repeated within seven days"
     used_in: [value-stream]
@@ -43,7 +48,7 @@ assumptions:
     why: "The handbook gives the four supervisors with half of their time, the two queues and the principles for good jobs and limits on monitoring, not these values."
     status: proposed
   - id: pilot-results
-    value: "Results of the pilot for volunteers and for stores drawn by lot; results per topic; tests of devices, logs and response times; 41 of 86 rules written by the end of August; attendance; dates and results of the panel; objection of the works council"
+    value: "Results of the pilot for volunteers and for stores drawn by lot; results per topic (returns 160 of 170, promotions 117 of 130, cash 91 of 100, together 368 of 400); tests of devices, logs and response times; 41 of 86 rules written by the end of August; attendance; dates and results of the panel; objection of the works council"
     used_in: [case, readiness, deck]
     why: "The handbook gives the design of the pilot, the 14% and the 86 rules. The thresholds, the 92% and the 90% are those of the companion AI Systems Architecture Handbook."
     status: proposed
