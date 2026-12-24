@@ -1,0 +1,9 @@
+id,group,relation,size,vulnerable,contest
+P-01,Applicants for work in stores and logistics,subject,"About 31,000 a year",yes,"Reply names a person; second reading on request within ten working days"
+P-02,Applicants with a gap in employment of six months or more,subject,"One in four in our test, about 7,900 a year",yes,"As above; the gap needs no justification"
+P-03,Applicants whose file the system reads badly,subject,"6% in our test, about 1,860 a year; more often older people",yes,"File goes to a recruiter without the system; form or telephone as alternative"
+P-04,Applicants with a disability,subject,"Not known; we do not ask",yes,"Accessible form, telephone, representative for employees with disabilities"
+P-05,Recruiters,user,14,no,"Change a group with one click; monthly meeting; works council"
+P-06,People who do not apply online,excluded,"Not known",yes,"Application in the store on paper or by telephone; read without the system"
+P-07,Store managers and their teams,indirect,"180 stores and the logistics sites",no,"Feedback on each appointment to the recruiting team"
+P-08,The labour market in our regions,society,"Many employers use the same suite",no,"None directly; our results go to the supplier each quarter"

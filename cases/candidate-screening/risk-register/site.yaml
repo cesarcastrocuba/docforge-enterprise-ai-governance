@@ -1,0 +1,5 @@
+summary: "Twelve risks written as chains, the assumption on which the approval rests, and the figure nobody could report yet."
+section: "13.1, 13.2, 13.5, 13.6"
+shows:
+  - "A risk register whose impact scale has a column for people"
+  - "Assumptions, issues, dependencies and debt kept apart from risks"

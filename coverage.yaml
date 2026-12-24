@@ -7,7 +7,7 @@
 # relationship) belong to one system, not to the enterprise: the software architecture
 # examples (cesarcastrocuba/docforge-software-architecture) cover them.
 pending:
-  document_types: [ai-impact-assessment, agent-mandate]
+  document_types: [agent-mandate]
   diagram_types:
     - c4-container
     - c4-component
@@ -16,7 +16,6 @@ pending:
     - attack-tree
     - class-diagram
     - context-map
-    - coverage-matrix
     - dataflow
     - er-diagram
     - incident-timeline

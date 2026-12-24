@@ -223,3 +223,92 @@ sources:
     title: "Work around assistants case: illustrative assumptions (cases/work-around-assistants/assumptions.yaml)"
     publisher: "DocForge enterprise AI governance examples"
     date: "2026-12-24"
+  - id: scr-handbook-1-6
+    title: "Enterprise AI Governance Handbook, Section 1.6: Worked Example — Scoping AI Governance for the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
+  - id: scr-handbook-11-1
+    title: "Enterprise AI Governance Handbook, Section 11.1: The EU AI Act and Its Timeline"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch11-ai-regulatory-landscape.qmd"
+  - id: scr-handbook-11-2
+    title: "Enterprise AI Governance Handbook, Section 11.2: Roles Along the AI Value Chain"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch11-ai-regulatory-landscape.qmd"
+  - id: scr-handbook-13-1
+    title: "Enterprise AI Governance Handbook, Section 13.1: Sources of AI Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: scr-handbook-13-2
+    title: "Enterprise AI Governance Handbook, Section 13.2: Risk Assessment with ISO/IEC 23894 and NIST"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: scr-handbook-13-4
+    title: "Enterprise AI Governance Handbook, Section 13.4: Fundamental Rights and Data Protection Assessments"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: scr-handbook-13-5
+    title: "Enterprise AI Governance Handbook, Section 13.5: Treatment, Acceptance and Residual Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: scr-handbook-13-6
+    title: "Enterprise AI Governance Handbook, Section 13.6: Worked Example — Assessing Candidate Screening"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: scr-handbook-14-2
+    title: "Enterprise AI Governance Handbook, Section 14.2: Fairness and Bias Controls"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch14-responsible-ai-policies-and-controls.qmd"
+  - id: scr-handbook-14-3
+    title: "Enterprise AI Governance Handbook, Section 14.3: Transparency, Marking and Disclosure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch14-responsible-ai-policies-and-controls.qmd"
+  - id: scr-handbook-14-4
+    title: "Enterprise AI Governance Handbook, Section 14.4: Human Oversight That Works"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch14-responsible-ai-policies-and-controls.qmd"
+  - id: scr-handbook-14-6
+    title: "Enterprise AI Governance Handbook, Section 14.6: Worked Example — A Control Set by Risk Tier"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch14-responsible-ai-policies-and-controls.qmd"
+  - id: scr-handbook-20-4
+    title: "Enterprise AI Governance Handbook, Section 20.4: Exceptions, Debt and Waivers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch20-architecture-governance-for-ai.qmd"
+  - id: scr-handbook-21-2
+    title: "Enterprise AI Governance Handbook, Section 21.2: Conformity Assessment"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch21-assurance-audit-and-certification.qmd"
+  - id: scr-handbook-11-4
+    title: "Enterprise AI Governance Handbook, Section 11.4: Liability, Consumer and Sector Rules"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch11-ai-regulatory-landscape.qmd"
+  - id: scr-ai-act
+    title: "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), Articles 26 and 86"
+    publisher: "European Union"
+    date: "2024-07-12"
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  - id: scr-schufa
+    title: "Judgment of 7 December 2023, SCHUFA Holding (Scoring), C-634/21, ECLI:EU:C:2023:957"
+    publisher: "Court of Justice of the European Union"
+    date: "2023-12-07"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0634"
+  - id: scr-assumptions
+    title: "Candidate screening case: illustrative assumptions (cases/candidate-screening/assumptions.yaml)"
+    publisher: "DocForge enterprise AI governance examples"
+    date: "2026-12-24"
