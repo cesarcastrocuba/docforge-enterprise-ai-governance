@@ -23,22 +23,22 @@ assumptions:
     why: "The handbook gives the criterion of 20% and says that the case went on, not the result per topic."
     status: proposed
   - id: assistant-appraisal
-    value: "First budget year with 40% of the full benefit in every scenario; first-year operation of 200,000 euros; yearly figures rounded to 470 and 558 thousand euros; discount rate of 3.5%; messages and order page at 100,000 euros in the first year and 25,000 afterwards, with half the benefit in the first year; break-even of 27% with 552,000 contacts"
+    value: "First budget year with 40% of the full benefit in every scenario; first-year operation of 200,000 euros; yearly figures rounded to 470 and 558 thousand euros; discount rate of 3.5%; messages and order page at 100,000 euros in the first year and 25,000 afterwards, with half the benefit in the first year; break-even of 27% and an expected present value of about -230,000 euros with 552,000 contacts; -75,000 with a build that costs 10% more; payers per year"
     used_in: [case, business-case]
     why: "The handbook gives the yearly costs and benefits, the build of 450,000 and the first-year budget of 650,000, not the cash flows."
     status: proposed
   - id: repeat-contacts
-    value: "9% of contacts repeated within seven days in September 2025; 40% of delivery questions at night and at weekends answered at once"
+    value: "9% of contacts repeated within seven days in September 2025; target of 40% and result of 52% of delivery questions at night and at weekends answered at once"
     used_in: [business-case]
     why: "The handbook says that repeats stayed at the earlier level. The 9% is the level its Section 22.6 gives for another moment; the 40% is illustrative."
     status: proposed
   - id: assistant-details
-    value: "The refusal of the June supplier to deliver evaluation cases; the names of the role holders; the reporting months of the benefits owner"
+    value: "The purchased items and their terms; the refusal of the June supplier to deliver evaluation cases; the names of the role holders; the reporting months of the benefits owner"
     used_in: [business-case]
     why: "The handbook tells the story without these details."
     status: proposed
   - id: text-test
-    value: "100 products in clothing, 50 in home, 50 in electronics; the shares of the three other options and of home products; wrong facts; cost per usable text; 23 disagreements; weights agreed on 10 October; about 140 product types"
+    value: "100 products in clothing, 50 in home, 50 in electronics; the shares of the three other options and of home products; wrong facts; 28 euros for a text written by an editor and 2 to 3 euros for producing and reading a draft; the interval of about 52% to 78% for home (33 of 50, 95%); 23 disagreements; weights agreed on 10 October; about 140 product types"
     used_in: [tech-eval]
     why: "The handbook gives a two-week experiment with 200 products, 81% in clothing, 34% in electronics, the break-even of 55% and the approved saving, and names no other option."
     status: proposed
@@ -48,17 +48,17 @@ assumptions:
     why: "The handbook describes the method, the total asked, the first-year amounts and the comparison of delivery-note matching with contract terms, not the scores."
     status: proposed
   - id: packages
-    value: "Owners and quarters of the work packages; release dates of the four uses that were on time; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15%"
+    value: "Owners and quarters of the work packages; release dates of the four uses that were on time; product descriptions released for clothing only, as in the first case; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15%"
     used_in: [roadmap]
     why: "The handbook gives the uses per wave and the conditions. The 15% is the target of the strategy in the first case."
     status: proposed
   - id: one-release
-    value: "Delivery and returns questions released together on 2 March 2026, in steps of 20% on 4 March and all web shop customers on 9 March; daily sample of returns answers read separately until the end of April"
-    used_in: [case, roadmap]
+    value: "Delivery and returns questions released together on 2 March 2026, in steps of 20% on 4 March and all web shop customers on 9 March; stage 3 released on 30 January 2026 after agents had read answers for four weeks (47% of delivery and 44% of returns questions resolved), against the advice of the finance partner; copilot released on the same day; 214 customers told the acquired business's return period, as in the companion case; daily sample of returns answers read separately until the end of April; second model tested before the launch and the app waiting for an attack exercise, as in the companion case"
+    used_in: [case, business-case, roadmap]
     why: "The handbook places returns in the second wave from March; the generative AI case of the enterprise architecture examples releases both on 2 March. The delay explains both."
     status: proposed
   - id: scarce-roles
-    value: "Split of the 45 days into 20, 15 and 10; December and January as the two months; days needed and available per role in wave 2"
+    value: "Split of the 45 days into 20, 15 and 10; December and January as the two months; days needed and available per role in wave 2; places in the evaluation service per quarter"
     used_in: [roadmap]
     why: "The handbook gives the totals of 45 and 15 days and the three teams."
     status: proposed

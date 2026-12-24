@@ -82,7 +82,7 @@ The six cost 96,000 euros of the 310,000 spent on all tests [@prt-handbook-5-6].
 
 At the end of the horizon, twelve uses run on four shared foundations. No use has its own access to a model, its own copy of the policies or its own idea of a good answer.
 
-Today's position is different. Eight of the twelve uses need the same model supplier, and seven of them reach it through separate contracts [@prt-handbook-6-2]. A change of terms would mean seven negotiations. We keep the supplier, end the separate contracts, move the traffic to the gateway and test a second model for the order assistant [@prt-handbook-6-2]. The dependence remains. It is now a decision with an owner.
+Today's position is different. Eight of the twelve uses need the same model supplier, and seven of them reach it through separate contracts [@prt-handbook-6-2]. A change of terms would mean seven negotiations. We keep the supplier, end the separate contracts, move the traffic to the gateway and test a second model for the order assistant [@prt-handbook-6-2]. That model passed its test before the launch in March [@prt-assumptions]. The dependence remains. It is now a decision with an owner.
 
 Each foundation is built in the size that its first two uses need, and what they do not need is left out [@prt-handbook-6-4]:
 
@@ -93,9 +93,9 @@ Each foundation is built in the size that its first two uses need, and what they
 | Evaluation service with real cases | Order assistant | Product descriptions | Comparison of suppliers |
 | Forecast data with substitutions | Fresh-food forecast | Store order proposals | Non-food history |
 
-: Foundations and the uses that pay for them with their patience [@prt-handbook-6-4] {#tbl-pairs}
+: Foundations and their first two uses [@prt-handbook-6-4] {#tbl-pairs}
 
-The last column was the hard part. The platform team was already building the automatic choice of model. No use needed it. Four uses needed a spending limit, which was planned for later. The two were exchanged, and three uses could start five weeks earlier [@prt-handbook-6-4].
+The last column was the hard part. The platform team was already building the automatic choice of model. No use needed it. Four uses needed a spending limit, which was planned for later. The two were exchanged, and five weeks later three uses could start [@prt-handbook-6-4].
 
 # Gap Analysis {#sec-gap_analysis}
 
@@ -136,18 +136,18 @@ Risk has no column on purpose. A use inside our red lines gets its tier, and the
 
 | Use in a focus capability | Asked | First year |
 | :--- | ---: | ---: |
-| Order assistant | 800 | 650 |
-| Fresh-food forecast | 700 | 520 |
-| Store order proposals | 350 | 230 |
-| Agents' copilot | 300 | 190 |
-| Product descriptions | 250 | 160 |
-| Call summaries | 80 | Paid by customer operations |
-| Substitution suggestions | 120 | Waits for the second year |
+| Order assistant | 650 | 650 |
+| Fresh-food forecast | 760 | 520 |
+| Store order proposals | 390 | 230 |
+| Agents' copilot | 340 | 190 |
+| Product descriptions | 290 | 160 |
+| Call summaries | 90 | Paid by customer operations |
+| Substitution suggestions | 80 | Waits for the second year |
 | **Total** | **2,600** | **1,750** |
 
 : First-year money in thousand euros {#tbl-money}
 
-The total asked and all first-year amounts are the committee's [@prt-handbook-6-6]; the split of the requests is ours [@prt-assumptions]. The five uses outside the focus capabilities are paid by the functions that want them [@prt-handbook-6-6]. The remaining 50,000 euros stay with the finance partner for the first use that passes a gate early.
+The total asked and all first-year amounts are the committee's [@prt-handbook-6-6]; the split of the requests is ours [@prt-assumptions]. The assistant keeps its full request because its stages already limit the risk. The request for product descriptions covered the entire catalogue, and two categories are funded. The five uses outside the focus capabilities are paid by the functions that want them [@prt-handbook-6-6]. The remaining 50,000 euros stay with the finance partner for the first use that passes a gate early.
 
 # Transition Plateaus {#sec-transition_plateaus}
 
@@ -164,7 +164,7 @@ items:
   - label: "Wave 2: from March 2026"
     text: "Six uses. Opens with complete policies and a better forecast."
   - label: "Wave 3: second year"
-    text: "Two uses. Opens when live stock covers 60% of orders."
+    text: "Two uses. Substitutes open when live stock covers 60% of orders."
 ```
 
 Each wave has one result that somebody outside the project will notice. After the first, a customer can ask about a delivery at any hour. After the second, a store finds its order already proposed. After the third, a customer is offered a sensible substitute. The order assistant appears in two waves and counts once. A use moves from its test to a pilot, and from the pilot to everybody, through a gate with one accountable person, three possible answers and five working days to give one [@prt-handbook-6-3].
@@ -173,19 +173,20 @@ Each wave has one result that somebody outside the project will notice. After th
 
 *Added in version 1.1.0.*
 
-Wave 1 was built during the peak. Four of the five uses were released in January as planned. The order assistant was not. It reached its first customers on 2 March, seven weeks late [@prt-handbook-6-6] [@prt-assumptions].
+Wave 1 was built during the peak. Four of the five uses were released in January, one of them for a smaller scope. The order assistant was not. It was released on 2 March, seven weeks late [@prt-handbook-6-6] [@prt-assumptions].
 
 | Use | Planned | Released | Remark |
 | :--- | :--- | :--- | :--- |
 | Fresh-food forecast | 12 January | 12 January | Runs beside the planners in the pilot stores; orders still follow the planner |
 | Delivery-note matching | 19 January | 19 January | Three carriers |
-| Product descriptions | 19 January | 19 January | Electronics blocked in the tool |
+| Product descriptions | 19 January | 19 January | Clothing only; home waits for an agreed definition of a usable text; electronics blocked |
 | General assistant | 26 January | 26 January | Nine unapproved tools closed two weeks later |
-| Order assistant, delivery | 12 January | **2 March** | Together with returns |
+| Order assistant, delivery | 12 January | **2 March** | Together with returns, planned for wave 2 |
+| Agents' copilot (wave 2) | March | 2 March | Same policies, same release |
 
 : Wave 1, plan and result [@prt-assumptions] {#tbl-wave1}
 
-While the assistant waited, the returns policies were finished. Delivery and returns were therefore released together. This saved a second release. It also means that returns answers had been checked by agents and by the test set, and by no customer, when they went to 20% of the web shop on 4 March and to all of it on 9 March [@prt-assumptions]. The gate for wave 2 asked for more than that. We record the exception here, and the daily sample reads returns answers separately until the end of April.
+While the assistant waited, the returns policies were finished. Delivery and returns were therefore released together. This saved a second release. It also means that returns answers had been checked by agents and by the test set, and by no customer, when they went to 20% of the web shop on 4 March and to all of it on 9 March [@prt-assumptions]. The condition for returns asked for six weeks of evidence from customers. The chief operating officer released them on 30 January without it, against the advice of the finance partner. We record the exception here, and the daily sample reads returns answers separately until the end of April.
 
 # Work Packages {#sec-work_packages}
 
@@ -219,12 +220,26 @@ Version 1.0.0 of this roadmap showed systems and data, and no people. Nobody had
 
 | Role | Uses that need it in wave 2 | Days needed, March to June | Days available | Response |
 | :--- | :--- | ---: | ---: | :--- |
-| Delivery and returns policy | Returns questions, copilot | 34 | 30, with two deputies | Policy search moves to the third quarter |
-| Evaluation lead | Returns questions, copilot, order proposals | 40 | 45 | Limit of three uses holds |
+| Delivery and returns policy | Returns questions, copilot, policy search | 52 | 36, with two deputies | Policy search moves to the third quarter; 34 days remain |
+| Evaluation lead | Copilot, order proposals, call summaries | 40 | 45 | Limit of three uses holds |
 | Data protection specialist | Call summaries, copilot | 14 | 18 | None |
 | Demand planner | Order proposals | 25 | 25 | No reserve; reviewed each month |
 
 : Scarce roles in wave 2 [@prt-assumptions] {#tbl-roles}
+
+The evaluation service has its own plan, because its limit of three decides what can start:
+
+| Quarter | Uses being tested |
+| :--- | :--- |
+| 2025 Q4 | Order assistant, product descriptions, fresh-food forecast |
+| 2026 Q1 | Order assistant with returns, copilot, product descriptions for home |
+| 2026 Q2 | Copilot, order proposals, call summaries |
+| 2026 Q3 | Order proposals, call summaries, policy search |
+| 2026 Q4 | Substitution suggestions, contract terms |
+
+: Places in the evaluation service [@prt-assumptions] {#tbl-slots}
+
+Delivery-note matching, the general assistant and the invoice reader are minimal uses. Their owners check them with real users and need no place.
 
 Two rules follow [@prt-handbook-6-6]. Each policy area has two trained deputies. No role is needed by more than two uses at the same time, or a use moves; the evaluation service, with its limit of three, is the one exception. The unit that lends a specialist is compensated, because its daily work continues [@prt-handbook-6-4].
 
@@ -235,7 +250,7 @@ Two rules follow [@prt-handbook-6-6]. Each policy area has two trained deputies.
 | Forecast error at or below 15% in the pilot stores | Store order proposals | Demand planning lead | Proposals wait; planners keep the forecast as a second opinion |
 | Contract states what the supplier may do with recordings | Call summaries | Head of purchasing | The use stays off; no summary without the clause |
 | Live stock view covers 60% of orders | Substitution suggestions | Supply chain domain architect | Wave 3 starts with contract terms alone |
-| Second model tested for the assistant | Growth beyond the web shop | AI platform team | The app waits |
+| Attack exercise on the app channel closed | Order assistant in the app | Customer assistant team | The app waits; the web shop continues |
 
 : Conditions with an owner {#tbl-conditions}
 
@@ -254,4 +269,4 @@ The portfolio is reviewed every quarter, in ninety minutes and in a fixed order:
 
 Four measures go to the executive committee: median time from funding to first release, uses in progress, share of money in the focus capabilities, and proven against planned value [@prt-handbook-6-6]. The first stood at 31 weeks in the autumn. The aim is 20 by June 2026 [@prt-assumptions].
 
-**Decision of 13 March 2026.** The committee accepts wave 1, the new order of wave 2 and the section on scarce people. It opens wave 2 for the copilot and the returns questions. Store order proposals stay closed until the forecast meets its condition.
+**Decision of 13 March 2026.** The committee accepts the result of wave 1, the new order of wave 2 and the section on scarce people. It confirms, after the fact, the release of the copilot and the returns questions on 2 March, and asks that no gate is moved again without a note to its chair. Store order proposals stay closed until the forecast meets its condition.

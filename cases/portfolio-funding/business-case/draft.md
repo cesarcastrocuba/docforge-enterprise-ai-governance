@@ -53,6 +53,8 @@ What makes the case acceptable is its shape. The assistant pays for itself when 
 
 **Decisions:** stage 1 (60,000) released on 26 September 2025; stage 2 (190,000) on 31 October 2025. Stage 3 (200,000) needs the evidence described in @sec-stages.
 
+**The committee should read one result before it decides on stage 2.** On past questions the assistant resolved 29%. Applied to real volumes, that is about 17% of all contacts, and the case does not pay at that level. Stage 2 buys the answer to whether better policies close the distance (@sec-experiment).
+
 <!-- standards -->
 
 # Strategic Case {#sec-strategic_case}
@@ -75,6 +77,8 @@ The two corrected values and all costs come from the finance partner's review [@
 
 The second objective guards the first. An assistant that ends conversations without solving them would show an excellent rate of resolved contacts, and the customers would call the next day. The baseline of 9% was measured in the first two weeks of September 2025 [@prt-assumptions].
 
+The 600,000 contacts are those that staff answer for our own web shop and app. Calls about stock and about the acquired stores are counted elsewhere and add up to a larger number [@prt-assumptions].
+
 **In scope:** questions on order status, delivery, returns and refunds in the web shop and the app. **Out of scope:** approving a refund, product advice, and the agents' copilot, which has its own case and shares the policies.
 
 **Dependencies:** the Orders API and the stock data product, both in operation; a first version of the model gateway; the evaluation service; and an owner for each policy. The last one is the only dependency that no supplier can deliver.
@@ -83,13 +87,15 @@ The second objective guards the first. An assistant that ends conversations with
 
 <!-- critical-success-factors -->
 
+The short list holds the two benchmarks, doing nothing and doing the minimum, and every option that meets all five factors. One does.
+
 <!-- options-longlist -->
 
 ## Option 2 comes first in any case {#sec-option2}
 
 Messages about delays and a clearer order page remove an estimated 8% of contacts [@prt-handbook-4-6], cost little and carry no risk of a wrong answer. On money alone, the committee should fund option 2 and stop there. We recommend that e-commerce starts it now from its own budget. Option 4 is appraised as an addition to it.
 
-The two overlap, since a question that is never asked cannot be resolved by an assistant. We hold the volume at 600,000 because growth in online sales is expected to replace what the messages remove. If it does not, 552,000 contacts remain, and the break-even point of the assistant moves from 25% to 27% [@prt-assumptions].
+The two overlap, since a question that is never asked cannot be resolved by an assistant. We hold the volume at 600,000 because growth in online sales is expected to replace what the messages remove. If it does not, 552,000 contacts remain. The break-even point of the assistant then moves from 25% to 27%, and its expected present value falls from −30,000 to about −230,000 euros [@prt-assumptions]. That is the price of doing both without growth, and the committee should know it.
 
 ## What the assistant costs {#sec-recurring}
 
@@ -110,25 +116,26 @@ Nine tenths of this cost do not depend on how many customers use the assistant. 
 
 At 3.10 euros per contact, the assistant must resolve about 152,000 contacts a year to cover its running cost, or 25% of 600,000 [@prt-handbook-4-6].
 
-| Scenario | Share resolved | Yearly benefit | Yearly net | Net present value |
+| Scenario | Of all contacts | Of its conversations | Yearly net | Net present value |
 | :--- | ---: | ---: | ---: | ---: |
-| Low | 20% | 372 | −98 | −943 |
-| Expected | 30% | 558 | 88 | −30 |
-| High | 45% | 837 | 367 | 1,342 |
+| Low | 20% | 33% | −98 | −944 |
+| Break-even | 25% | 42% | 0 | −427 |
+| Expected | 30% | 50% | 88 | −30 |
+| High | 45% | 75% | 367 | 1,342 |
 
 : Scenarios in thousand euros, six years at 3.5% {#tbl-scenarios}
 
-The yearly figures are the finance partner's [@prt-handbook-4-6]. The present values add the build and a first year with 40% of the full benefit [@prt-assumptions]. The low scenario would not run for six years. It would end at the second gate, with a loss of 250,000 euros.
+The yearly figures are the finance partner's [@prt-handbook-4-6]. The present values add the build and a first year with 40% of the full benefit [@prt-assumptions]. The break-even row covers the running cost and never pays back the build. The low scenario would not run for six years. It would end at the second gate, with a loss of 250,000 euros.
 
-**The 25% hides a harder number.** Only about 60% of contacts will start with the assistant [@prt-handbook-4-6]. To resolve a quarter of all contacts, it must therefore resolve **42% of the conversations it has**. The tests and the pilot are judged on that second figure, because it is the one a test can show.
+**The 25% hides a harder number.** Only about 60% of contacts will start with the assistant [@prt-handbook-4-6]. To resolve a quarter of all contacts, it must therefore resolve **42% of the conversations it has**, and 50% to reach the expected case. The pilot is judged on that second figure, because it is the one a test can show.
 
 <!-- economic-appraisal -->
 
-No optimism bias is added to option 4. The scenarios above and the stage gates carry the uncertainty in the open, where a percentage would hide it.
+No optimism bias is added to option 4. The scenarios above and the stage gates carry the uncertainty in the open, where a percentage would hide it. For comparison, a build that costs 10% more would lower the expected value to about −75,000 euros.
 
 ## What the experiment showed {#sec-experiment}
 
-Stage 1 ran from 29 September to 24 October 2025 on 400 real, anonymized questions drawn at random from August. Two experienced agents wrote the correct answers and judged the results without knowing which were the model's [@prt-assumptions]. The criterion was 20% resolved correctly, agreed before the start [@prt-handbook-4-6].
+Stage 1 ran from 29 September to 24 October 2025 on 400 real, anonymized questions drawn at random from August. Two experienced agents wrote the correct answers first and judged the results afterwards [@prt-assumptions]. The criterion was 20% resolved correctly, agreed before the start [@prt-handbook-4-6]. It asked whether the approach works at all on unprepared policies. It did not ask whether the case pays.
 
 | Topic | Questions | Resolved correctly | Share |
 | :--- | ---: | ---: | ---: |
@@ -138,9 +145,11 @@ Stage 1 ran from 29 September to 24 October 2025 on 400 real, anonymized questio
 
 : Result of the experiment, October 2025 [@prt-assumptions] {#tbl-experiment}
 
-The criterion was met, and the total is the least useful line of the table. Delivery questions already reach the 42% that the case needs. Returns are far below it, and the reason is ours: 140 documents describe returns, delivery and refunds, and several contradict each other. The agents themselves disagreed on 31 of the 180 returns questions.
+The criterion was met, and the total is the least useful line of the table. Delivery questions are at about the 42% that the case needs. Returns are far below it, and the reason is ours: 140 documents describe returns, delivery and refunds, and several contradict each other [@prt-handbook-3-3]. The agents themselves disagreed on 31 of the 180 returns questions.
 
-This changed the plan in two ways. Delivery goes first and returns wait for a policy with an owner. The committee should also know that **delivery alone does not pay**. At 43%, delivery questions would bring about 264,000 euros a year against a running cost of about 448,000 [@prt-assumptions]. The case stands or falls with the returns policies, so their owner matters more than the choice of the model.
+This changed the plan in two ways. Delivery goes first and returns wait for a policy with an owner. The committee should also know that **delivery alone does not pay**. At 43%, delivery questions would bring about 264,000 euros a year against a running cost of about 448,000 [@prt-assumptions]. With delivery at 43%, returns must climb from 12% to **41%** for the running cost to be covered, and to 59% for the expected case.
+
+We recommend stage 2 all the same, for one reason. The distance has a cause that we can name and remove, and the pilot will show within three months whether removing it is enough. The case stands or falls with the returns policies, so their owner matters more than the choice of the model.
 
 # Commercial Case {#sec-commercial_case}
 
@@ -148,9 +157,29 @@ The assistant is built by an internal product team on models that are bought. Wh
 
 The embedded assistant of the service suite is rejected for this use, not for ever. It answers general questions only [@prt-handbook-4-6], and the suite's own features are reviewed each year with the contract. The supplier of the June proposal was invited to deliver the evaluation cases and declined.
 
+| What we buy | How | Terms that matter |
+| :--- | :--- | :--- |
+| Model use | Existing cloud agreement, per use | No training on our data; notice before a model version ends |
+| Second model, tested as a replacement | Same route | Change possible within four weeks |
+| Security test of the assistant | Framework contract with our test provider | Findings closed before the full release |
+
+: What is bought, and on which terms [@prt-assumptions] {#tbl-commercial}
+
+The exit is short because little is bought. If the assistant ends, the policies and the test cases stay, and customers reach an agent as before.
+
 # Financial Case {#sec-financial_case}
 
-The first budget year runs from October 2025 to September 2026. The assistant receives 650,000 euros from the 1.8 million set aside for focus capabilities [@prt-handbook-6-6]: 450,000 for the build and 200,000 for the first months of operation [@prt-assumptions]. From the second year, the running cost belongs to the product budget of customer operations. The platform share stays central for two years, so that the first use does not pay for the foundation of the later ones [@prt-handbook-4-4].
+The first budget year runs from October 2025 to September 2026. This case asks for 650,000 euros [@prt-handbook-6-6] from the money set aside for focus capabilities: 450,000 for the build and 200,000 for the first months of operation [@prt-assumptions].
+
+| Budget year | Cost | Paid by |
+| :--- | ---: | :--- |
+| 2025/26 | 650 | Focus capabilities: build 450, operation 200 |
+| 2026/27 | 470 | Customer operations 380; foundations 90 for the platform share |
+| From 2027/28 | 470 a year | Customer operations |
+
+: Cost by year and payer, thousand euros [@prt-assumptions] {#tbl-payers}
+
+The platform is paid centrally for two years, so that the first use does not carry the foundation of the later ones [@prt-handbook-4-4].
 
 There is no contingency line. A stage that needs more money than planned returns to the committee.
 
@@ -170,7 +199,7 @@ items:
     text: "Returns, further channels, security tests, contact centre."
 ```
 
-The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]; the 42% is the break-even rate expressed per conversation. Each gate has one decision-maker, the chief operating officer, and three possible answers: proceed, repair within a fixed period, or stop [@prt-handbook-6-3]. The finance partner leads the discussion, because the sponsor of a project should not be the person who judges whether to continue it.
+The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]; the 42% is the break-even rate expressed per conversation. Since delivery alone does not pay, the second gate has one more condition: the 180 returns questions of the experiment are asked again, on policies with an owner, and at least 41% must be resolved. Each gate has one decision-maker, the chief operating officer, and three possible answers: proceed, repair within a fixed period, or stop [@prt-handbook-6-3]. The finance partner leads the discussion, because the sponsor of a project should not be the person who judges whether to continue it.
 
 # Management Case {#sec-management_case}
 
@@ -189,7 +218,7 @@ The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]
 | :--- | :--- | :--- |
 | October 2025 | Experiment | @tbl-experiment |
 | November to December 2025 | Build during the winter peak, no change in production | Test set signed by customer operations |
-| From 12 January 2026 | Pilot on delivery questions | 42% of conversations, repeats no higher than 9% |
+| From 12 January 2026 | Pilot on delivery questions with 20% of web shop customers | 42% of conversations, repeats no higher than 9%; returns questions retested at 41% |
 | From March 2026 | Returns, further channels | Same thresholds, per topic |
 | September 2026 | Check after six months | Objectives in this case |
 
@@ -208,21 +237,30 @@ The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]
 
 *Added on 4 December 2026 by the finance partner.*
 
+**The second gate was not passed as approved.** The build was seven weeks late [@prt-handbook-6-6]. On 30 January 2026 the chief operating officer released stage 3 on the evidence of agents who had read the assistant's answers for four weeks: 47% of delivery questions and, on the new policies, 44% of returns questions resolved. No customer had used it. The pilot with customers shrank to five days in March, and delivery and returns were released together [@prt-assumptions].
+
+Two weeks later, the assistant was found quoting the return period of the acquired business to 214 customers. The longer period was honoured [@prt-assumptions]. Whether six weeks with a fifth of the customers would have shown the error, nobody can say. They would have shown it to fewer people.
+
 Six months after the full release, the assistant resolved **34%** of order contacts, or 204,000 a year at that rate. The build stayed within 450,000 euros. Repeated contacts stayed at their earlier level [@prt-handbook-4-6].
 
-| Per year | Expected | Reached |
-| :--- | ---: | ---: |
-| Contacts resolved | 180,000 | 204,000 |
-| Benefit, thousand euros | 558 | 632 |
-| Net, thousand euros | 88 | 162 |
-| Cost per resolved contact, euros | 2.61 | 2.31 |
+| Per year | Expected | Calculated | In the accounts |
+| :--- | ---: | ---: | ---: |
+| Contacts resolved | 180,000 | 204,000 | |
+| Benefit, thousand euros | 558 | 632 | 253 |
+| Running cost, thousand euros | 470 | 470 | 470 |
+| Net, thousand euros | 88 | 162 | **−217** |
+| Cost per resolved contact, euros | 2.61 | 2.31 | |
+| Contacts repeated within seven days | 9% or less | 9% | |
+| Delivery questions answered at once, nights and weekends | 40% | 52% | |
 
 : The assistant against its case {#tbl-result}
 
-On paper, the build is paid back in a little under three years. In the accounts, only about **40% of the benefit** had arrived. Contacts had fallen as planned, and customer operations had used the free hours to answer difficult cases more carefully [@prt-handbook-4-6].
+The figures for repeats and for nights are ours [@prt-assumptions]. The second reason given in 2025 also held: the copilot used the same policies, and its preparation took half the time [@prt-handbook-6-4].
+
+On paper, the build is paid back in a little under three years. In the accounts, only about **40% of the benefit** had arrived, and the assistant costs the company more than it returns. Contacts had fallen as planned, and customer operations had used the free hours to answer difficult cases more carefully [@prt-handbook-4-6].
 
 That was a sensible choice. It was also a decision on more than half of the benefit of this investment, and nobody had been asked to make it openly. The approved case named a sponsor and a system owner. It named no one who would answer for the released time, and three reviewers and this committee did not notice.
 
-**Decision of 4 December 2026.** Sixty per cent of the released time reduces seasonal hiring, and forty per cent shortens waiting times [@prt-handbook-4-6]. Both are written into the staffing plan of 2027. The head of customer operations signs as benefits owner and reports in March, June and December.
+**Decision of 4 December 2026.** Sixty per cent of the released time reduces seasonal hiring, and forty per cent shortens waiting times [@prt-handbook-4-6]. Both are written into the staffing plan of 2027. The first part brings about 379,000 euros a year into the accounts. The remaining gap of about 91,000 euros is what the committee now pays, knowingly, for shorter waiting times. The head of customer operations signs as benefits owner and reports in March, June and December.
 
 **Rule for every later case.** No use passes the funding decision without a benefits owner and one sentence on what will happen with released time [@prt-handbook-4-6].

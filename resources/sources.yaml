@@ -120,6 +120,11 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: prt-handbook-3-3
+    title: "Enterprise AI Governance Handbook, Section 3.3: Data, Platform and Skill Readiness"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
   - id: prt-handbook-4-3
     title: "Enterprise AI Governance Handbook, Section 4.3: The Business Case Under Uncertainty"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"

@@ -59,15 +59,15 @@ The third option is here on purpose. Every use in this round had to be compared 
 
 The 55% is a condition and no criterion. An option that misses it in a category is not eligible for that category, whatever its total. The five criteria compare the options beyond that point; the groups follow ISO/IEC 25010, with cost added.
 
-| Criterion | Weight | What earns a 5 |
-| :--- | ---: | :--- |
-| Usable texts | 30% | More than 90% published without rewriting |
-| Correct facts | 20% | No wrong fact in 200 texts |
-| Cost per usable text | 20% | Under 2 euros, with the editor's time |
-| Control of model and data | 15% | Our contract, our records, the model can be exchanged |
-| Effort to introduce and keep | 15% | No new system and no rules to maintain |
+| Criterion | Weight | Score 1 | Score 3 | Score 5 |
+| :--- | ---: | :--- | :--- | :--- |
+| Usable texts | 30% | Under 40% | 55% to 60% | Over 90% |
+| Correct facts | 20% | Over 30 wrong in 200 | 10 to 15 wrong | None wrong |
+| Cost per published text | 20% | Over 22 euros | 13 to 16 euros | Under 6 euros |
+| Control of model and data | 15% | Supplier decides alone | Contract with notice of changes | Ours to read, record and exchange |
+| Effort to introduce and keep | 15% | New system and new roles | A new tool with training | Installed, nothing to maintain |
 
-: Criteria, weights and the anchor of the best score {#tbl-anchors}
+: Criteria, weights and anchors {#tbl-anchors}
 
 The weights were agreed on 10 October, before the first text was generated [@prt-assumptions].
 
@@ -88,16 +88,16 @@ Two editors judged all texts without knowing how each had been written. They ans
 
 The shares for clothing and electronics with the writing tool are the ones the funding decision rests on [@prt-handbook-4-3]; the others come from the same two weeks [@prt-assumptions].
 
-| | Wrong facts in 200 texts | Cost per usable text |
+| | Wrong facts in 200 texts | Cost per published text |
 | :--- | ---: | ---: |
-| Writing tool on our gateway | 7 | 6 euros |
-| Module of the suite | 13 | 8 euros |
-| Templates without AI | 0 | 5 euros |
+| Writing tool on our gateway | 7 | 12 euros |
+| Module of the suite | 13 | 15 euros |
+| Templates without AI | 0 | 18 euros |
 | Editors and an agency | 5 | 28 euros |
 
-: Errors and cost, including the time to read and correct {#tbl-errors}
+: Errors and cost, including the texts that had to be rewritten {#tbl-errors}
 
-Cost includes licences, model use and the editor's time to read, correct or rewrite, divided by the texts that were published [@prt-assumptions].
+A text written by an editor costs 28 euros. The cost of the other options is 2 to 3 euros for producing and reading a draft, plus 28 euros for each draft that has to be rewritten [@prt-assumptions]. That is why templates, almost free to run, come out as expensive. Licences, training and the monthly samples are not in this table. They are fixed costs, and the 55% is the share at which the savings cover them.
 
 ## Three things we did not expect {#sec-surprises}
 
@@ -117,9 +117,9 @@ It says nothing about whether customers buy more, whether search engines rank th
 
 | Criterion | Tool on our gateway | Module of the suite | Templates | Editors and agency |
 | :--- | :--- | :--- | :--- | :--- |
-| Usable texts | 4: passes in two categories | 3: passes, narrowly in home | 2: passes nowhere | 5: passes everywhere |
+| Usable texts | 4: passes in clothing and home | 3: passes, narrowly in home | 2: passes nowhere | 5: passes everywhere |
 | Correct facts | 4: 7 wrong in 200 | 3: 13 wrong in 200 | 5: none | 4: 5 wrong in 200 |
-| Cost per usable text | 4: 6 euros | 3: 8 euros | 4: 5 euros | 1: 28 euros |
+| Cost per published text | 4: 12 euros | 3: 15 euros | 2: 18 euros | 1: 28 euros |
 | Control of model and data | 4: our contract and limit; prompts sit in the tool | 2: supplier changes the model without notice | 5: a rule we can read | 4: agency contract with our data terms |
 | Effort to introduce and keep | 3: a new tool and training | 5: already installed | 2: one rule per product type, about 140 | 3: no system; recruiting and briefing |
 
@@ -129,24 +129,28 @@ It says nothing about whether customers buy more, whether search engines rank th
 
 | Weighting | Tool | Module | Templates | Editors |
 | :--- | ---: | ---: | ---: | ---: |
-| As agreed | **3.85** | 3.15 | 3.45 | 3.55 |
-| All criteria equal | **3.80** | 3.20 | 3.60 | 3.40 |
-| Cost at 40% | **3.89** | 3.11 | 3.59 | 2.91 |
-| Correct facts at 40% | **3.89** | 3.11 | 3.84 | 3.66 |
+| As agreed | **3.85** | 3.15 | 3.05 | 3.55 |
+| All criteria equal | **3.80** | 3.20 | 3.20 | 3.40 |
+| Cost at 40% | **3.89** | 3.11 | 2.79 | 2.91 |
+| Correct facts at 40% | **3.89** | 3.11 | 3.54 | 3.66 |
 | Cost without weight | 3.81 | 3.19 | 3.31 | **4.19** |
-| Effort at 40% | 3.60 | **3.69** | 3.02 | 3.39 |
+| Effort at 40% | 3.60 | **3.69** | 2.74 | 3.39 |
 
 : Totals under other weightings {#tbl-sensitivity}
 
+Templates pass the 55% in no category. By our own condition they are not eligible, and the table shows them only for comparison.
+
 The recommendation changes in two cases, and both describe a real position. If money did not matter, people would write every text. If all that counted were to avoid a new system, the module would win by a small margin. We do not hold either position, but a reader who does should know that the matrix would support it.
 
-Correct facts at 40% brings templates within 0.05 of the winner. That result shaped the solution in the next section.
+The more the correctness of facts weighs, the closer templates come. That result shaped the solution in the next section.
 
 # Recommendation {#sec-recommendation}
 
-Fund the **writing tool on our gateway for clothing and home**. Decline electronics. The expected saving falls from 380,000 to **210,000 euros a year** [@prt-handbook-4-3], and this time there is a test behind it.
+Fund the **writing tool on our gateway for clothing and home**. Release clothing first, and home when a second sample confirms it. Decline electronics. The expected saving falls from 380,000 to **210,000 euros a year** [@prt-handbook-4-3], and this time there is a test behind it.
 
-The four options were presented as rivals, and the best solution uses two of them. Exact facts such as size, material and care come from a template, because a model that repeats a known fact from memory can only add errors [@prt-handbook-5-4]. The tool writes the prose around them. @fig-text shows the way of one text.
+Home needs the second sample because 33 usable texts of 50 are a thin proof. With so few cases, the true share may lie anywhere between about 52% and 78%, and the lower end is under our mark. Clothing, with 81 of 100, is safe.
+
+The four options were presented as rivals, and the best solution uses two of them. Exact facts such as size, material and care come from a template, because a model that repeats a known fact from memory can only add errors [@prt-handbook-5-4]. The tool writes the prose around them. We did not test this combination. Before the release it runs on the same 200 products, and it must do at least as well as the tool alone. @fig-text shows the way of one text.
 
 ```diagram
 type: swimlane
@@ -193,9 +197,11 @@ Electronics is **declined with a condition**, which is an answer and no delay. T
 
 # Decision and Next Steps {#sec-decision}
 
-The head of merchandising approved the recommendation on 7 November 2025. The use enters the portfolio with 160,000 euros for the first year [@prt-handbook-6-6] and the head of merchandising as benefits owner.
+The head of merchandising approved the recommendation on 7 November 2025. The use is proposed to the investment committee with 160,000 euros for the first year [@prt-handbook-6-6] and with the head of merchandising as the person who answers for the saving. The committee decides on 21 November.
 
-1. The one-page definition of a usable text is ready by 5 December.
-2. The tool is connected to the gateway during the winter peak and released for clothing and home in January.
-3. Writing and correction time are measured for the first 500 texts against the baseline of the same 200 products.
-4. The published result of this experiment, with electronics in the first line, goes to the list where the proposal started.
+1. The one-page definition of a usable text is ready by 5 December, first for clothing.
+2. The combination of template and tool runs on the 200 products of this test by 12 December.
+3. The tool is connected to the gateway during the winter peak and released for clothing in January.
+4. Home follows when 200 more texts, judged by the written definition, confirm the 55%.
+5. Writing and correction time are measured for the first 500 texts against the baseline.
+6. The published result of this experiment, with electronics in the first line, goes to the list where the proposal started.

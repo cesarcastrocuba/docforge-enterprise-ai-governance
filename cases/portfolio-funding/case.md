@@ -39,7 +39,7 @@ direction to quote and a budget to ask for.
 | Proposals waiting | 31, of which 19 name a product and no problem *(handbook 5.6)* |
 | Proposals with a baseline | 16% *(handbook 5.6)* |
 | AI budget | 3.0 million euros a year: 1.8 focus, 0.75 foundations, 0.45 literacy and experiments *(handbook 6.6)* |
-| Order contacts | About 600,000 a year; 3.80 euros each in full, 3.10 avoidable *(handbook 4.6)* |
+| Order contacts answered by staff, web shop and app | About 600,000 a year; 3.80 euros each in full, 3.10 avoidable *(handbook 4.6)* |
 | Model access | Seven separate contracts with one supplier *(handbook 6.2)* |
 | Testing capacity | Three uses at the same time *(handbook 6.6)* |
 
@@ -120,8 +120,8 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
 - The order assistant was funded with an expected net present value slightly below zero. Answers at
   night and policies that others reuse were named as reasons and not dressed up as money
   *(handbook 4.6; present value assumed)*.
-- Electronics was declined although the average of the test passed the mark *(handbook 4.3)*.
-- Two sponsors with high scores wait for the second year, and a modest use that takes seven weeks
+- Electronics was declined although the average of the test passed the mark *(handbook 4.3; average assumed)*.
+- Two uses with a high value wait for the second year, and a modest use that takes seven weeks
   went first *(handbook 6.1, 6.6)*.
 
 ## What happened
@@ -130,8 +130,8 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
   with every system ready. The first roadmap had shown systems and data, and no people
   *(handbook 6.6)*.
 - **Two releases became one.** While the assistant waited, the returns policies were finished, so
-  delivery and returns reached customers together. The gate that should have separated them had
-  nothing left to separate *(assumed)*. On 16 March, three days after the committee had accepted the
+  delivery and returns reached customers together. The gate between them had asked for six
+  weeks of evidence from customers, and it was passed without *(assumed)*. On 16 March, three days after the committee had accepted the
   exception, some customers were found to have received the return period of the acquired business.
   The enterprise architecture examples hold the postmortem.
 - **The benefit was real and not in the accounts.** After nine months only about 40% of the
@@ -148,6 +148,6 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
 
 ## Provenance
 
-The facts come from Sections 2.3, 2.6, 4.3, 4.4, 4.6, 5.3 to 5.6, 6.1 to 6.6 and 11.4 of the
+The facts come from Sections 2.3, 2.6, 3.3, 4.3, 4.4, 4.6, 5.3 to 5.6, 6.1 to 6.6 and 11.4 of the
 *Enterprise AI Governance Handbook*. The calendar follows the generative AI case of the enterprise
 architecture examples, in which the order assistant goes into production.

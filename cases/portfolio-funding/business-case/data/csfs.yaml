@@ -1,5 +1,5 @@
 - {id: CSF-1, name: "Strategic fit and business needs", description: "Redesigns order service, one of the three focus capabilities of the AI strategy"}
-- {id: CSF-2, name: "Potential value for money", description: "Has a break-even point that a test can confirm before most of the money is spent"}
+- {id: CSF-2, name: "Potential value for money", description: "Covers its running cost within the expected range, at a point that a test can confirm before most of the money is spent"}
 - {id: CSF-3, name: "Supplier capacity and capability", description: "Reads orders and stock through the existing services; its model can be replaced within four weeks"}
 - {id: CSF-4, name: "Potential affordability", description: "Costs no more than 650,000 euros in the first budget year"}
 - {id: CSF-5, name: "Potential achievability", description: "Uses policies that have an owner, one topic at a time"}
