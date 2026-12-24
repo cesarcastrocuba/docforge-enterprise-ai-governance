@@ -98,7 +98,7 @@ Cost is the pillar with the surprise. At 0.9 cents per question, the technology 
 
 The panel attaches three conditions:
 
-1. **OE-03, missing rules.** The gaps do not block steps 1 and 2, because the assistant says so where a rule is missing and the regional office answers. Step 3 does not start before all 86 rules are signed. 
+1. **OE-03, missing rules.** The gaps do not block steps 1 and 2, because the assistant says so where a rule is missing and the regional office answers. Step 3 does not start before all 86 rules are signed.
 2. **PE-03, rare languages.** Two hundred more answers are assessed by employees who speak these languages, in paid hours, before step 2. Below 90%, these languages receive only the official text and the offer of a call.
 3. **RE-03, regional offices.** No position in the regional offices is reduced on the basis of this introduction before a decision about 2027 exists.
 
