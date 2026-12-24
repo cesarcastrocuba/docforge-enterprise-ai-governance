@@ -26,8 +26,6 @@ pending:
     - module-dependencies
     - pyramid
     - state-machine
-    - swimlane
-    - units
     - value-stream
     - infra-model
   styles: [outline, cloud]
