@@ -47,27 +47,27 @@ The board of directors had added a wish: "digital sovereignty in AI". We transla
 # Considered Options {#sec-options}
 
 - Stay with one provider and two of its models
-- Provider A for critical uses and C for class A
 - Provider B for critical uses and C for class A
 - Provider C for critical uses and class A
-- Open-weight model D for critical uses and class A
+- Provider D for critical uses and C for class A
+- Open-weight model E for critical uses and class A
 
 # Decision Outcome {#sec-outcome}
 
 Chosen option: "Provider B for critical uses and C for class A", because it meets all conditions within the budget and gives twelve months of notice before a version ends. B is a large provider that we reach through our cloud platform. C is a European provider. The two uses of class A need only four languages, and there its answers pass.
 
-Eleven offers were reduced to four by the knock-out criteria. We tested these with 600 cases from the six uses [@prov-handbook-18-6]. Staying with one provider was not tested, since it fails the first condition.
+Eleven offers were reduced to four by the knock-out criteria. We tested these with 2,400 cases, at least 40 for each use and language [@prov-handbook-18-6]. The first provider is called A in this record. Staying with one provider was not tested, since it fails the first condition.
 
 | Candidate | Quality against the first model | Notice for versions | Yearly cost | Conditions met |
 | :--- | ---: | :--- | ---: | :--- |
-| A, direct | −1 point | 6 months | 84,000 euros | All, but over budget together with C |
 | **B, cloud platform** | **−2 points** | **12 months** | **71,000 euros** | **All** |
 | C, European | −4 points | 12 months | 66,000 euros | Quality missed in three languages |
-| D, own operation | −7 points | Unlimited | 210,000 euros | Quality and budget missed |
+| D, direct | −1 point | 6 months | 84,000 euros | All, but over budget together with C |
+| E, own operation | −7 points | Unlimited | 210,000 euros | Quality and budget missed |
 
 : Candidates in the final test [@prov-handbook-18-6] {#tbl-candidates}
 
-**Class A was compared separately**, with 80 cases from the two uses, which belong to human resources and stand outside the twelve [@prov-assumptions]. A and B were excluded, since neither of them is under EU law. C stayed one point below the first model. D stayed five points below it, and its operation would cost more than both uses bring. These two uses have no second provider. They can wait for a week, and people can do the work.
+**Class A was compared separately**, with 320 cases from the two uses, which belong to human resources and stand outside the twelve [@prov-assumptions]. B and D were excluded, since neither of them is under EU law. C stayed one point below the first model. E stayed five points below it, and its operation would cost more than both uses bring. These two uses have no second provider. They can wait for a week, and people can do the work.
 
 **B had a head start, and we say so.** Two colleagues had used it since April through the existing cloud contract. To be fair, all four candidates received the same cases, and the assessors did not know which answer came from which model [@prov-assumptions].
 
@@ -99,7 +99,7 @@ relations:
 ## Consequences {#sec-consequences}
 
 - Good, because each critical use has an alternative that was tested with its own cases.
-- Good, because the 600 cases stay. About half of the 95 days of work went into them [@prov-handbook-18-6], and the next change of version will use them.
+- Good, because the 2,400 cases stay. About half of the 95 days of work went into them [@prov-handbook-18-6], and the next change of version will use them.
 - Good, because every new use can choose among three contracts. Today 91% of calls go to one provider [@prov-handbook-18-6].
 - Neutral, because the board of directors preferred C for all uses for reasons of sovereignty. We repeat the test in June 2027.
 - Bad, because three contracts cost 78,000 euros a year more than one [@prov-handbook-18-6].
@@ -118,13 +118,6 @@ The evaluation service runs the cases of the six uses on both models before each
 - Good, because it covers the most frequent case, the end of a version.
 - Bad, because an outage, a new price or a change of terms reaches eight uses at once.
 
-## Provider A for critical uses and C for class A {#sec-option-a}
-
-- Good, because its answers are closest to those of the first model.
-- Neutral, because a direct contract gives us our own contact.
-- Bad, because six months of notice are the minimum that we accept for important uses.
-- Bad, because with C for class A it costs 91,000 euros and exceeds the limit by a thousand. We would have asked for the money if B had failed.
-
 ## Provider B for critical uses and C for class A {#sec-option-b}
 
 - Good, because twelve months of notice give us two test cycles.
@@ -138,7 +131,14 @@ The evaluation service runs the cases of the six uses on both models before each
 - Bad, because Czech, Slovak and Hungarian miss the threshold, and customers use all three.
 - Good for class A, because in its four languages it is one point below the first model.
 
-## Open-weight model D for critical uses and class A {#sec-option-d}
+## Provider D for critical uses and C for class A {#sec-option-d}
+
+- Good, because its answers are closest to those of the first model.
+- Neutral, because a direct contract gives us our own contact.
+- Bad, because six months of notice are the minimum that we accept for important uses.
+- Bad, because with C for class A it costs 91,000 euros and exceeds the limit by a thousand. We would have asked for the money if B had failed.
+
+## Open-weight model E for critical uses and class A {#sec-option-e}
 
 - Good, because nobody can change or withdraw it.
 - Bad, because seven points are too many for customers.

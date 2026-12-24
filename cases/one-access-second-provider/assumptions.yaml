@@ -38,7 +38,7 @@ assumptions:
     why: "The handbook gives the number and names three of them."
     status: proposed
   - id: candidate-details
-    value: "Weak languages of B and C, C one point below the first model in four languages, separate comparison for class A with 80 cases, D five points below, blind assessment, access to B since April, use of own hardware at about 15%"
+    value: "Weak languages of B and C, C one point below the first model in four languages, separate comparison for class A with 320 cases, E five points below, blind assessment, access to B since April, use of own hardware at about 15%"
     used_in: [adr, tco]
     why: "The handbook gives the results per candidate, three languages without names and the 15% as a typical figure."
     status: proposed
