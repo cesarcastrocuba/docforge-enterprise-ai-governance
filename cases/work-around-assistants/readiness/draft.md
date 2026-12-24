@@ -37,7 +37,7 @@ document_control:
 
 **Go, with conditions, for step 1: 28 stores on 31 August 2026.** The five steps after it are not approved today. Each one needs the same three answers again, and any of them can stop the introduction.
 
-The store assistant answers questions of store staff about returns, promotions, food safety and cash handling. These four topics cause 70% of the 5,200 calls that regional offices receive every month [@crew-handbook-8-6]. In the pilot, 92% of the sampled answers were correct, and every topic passed its own threshold.
+The store assistant answers questions of store staff about returns, promotions, food safety and cash handling. These four topics cause 70% of the 5,200 calls that regional offices receive every month [@crew-handbook-8-6]. In the pilot, 92% of the sampled answers were correct. Every topic passed its own threshold, food safety in a separate test.
 
 Three things are not finished. Forty-five rules that stores asked for are still missing from the manuals. The quality in the rarest languages is exactly at the limit, on a small sample. And the regional managers will be trained only in the new year.
 
@@ -88,7 +88,7 @@ Since then, each report begins with the weakest group and with the number of ans
 
 <!-- readiness-summary -->
 
-Performance passes per topic, which matters more than the average. The thresholds follow the cost of an error: 88% for promotions, 90% for returns and for cash, and 97% for food safety with no dangerous answer [@crew-systems-2-6]. Food safety is only about one question in nine. The general sample would contain some 44 of them, too few to prove 97%. The food safety specialist therefore assessed 400 more, and 392 were correct [@crew-assumptions].
+Performance passes per topic, which matters more than the average. The thresholds follow the cost of an error: 88% for promotions, 90% for returns and for cash, and 97% for food safety with no dangerous answer [@crew-systems-2-6]. Food safety was closed in the pilot, because its temperature tables had to be repaired first. It opens with step 1, eight weeks after the other topics [@crew-systems-6-6]. The pilot sample therefore proves nothing about it. The food safety specialist assessed the answers to 400 questions that pilot stores had asked on this topic, and 392 were correct [@crew-assumptions].
 
 Cost is the pillar with the surprise. At 0.9 cents per question, the technology costs about 30,000 euros a year at full use, half of its budget [@crew-systems-4-6]. The people cost more: 3,000 hours of training, and 720 hours a month for the contact persons once all stores take part [@crew-handbook-8-6]. Both are in the budget. A proposal that had shown only the technology would have been wrong by a multiple.
 
