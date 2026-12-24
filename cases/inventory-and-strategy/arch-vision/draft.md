@@ -18,7 +18,7 @@ document_control:
   reviewers:
     - "Chief risk officer"
     - "Finance partner"
-    - "Heads of customer operations, supply chain and merchandising"
+    - "Head of customer operations, supply chain director and merchandise director"
   approvers:
     - "Executive committee"
   history:
@@ -40,7 +40,7 @@ document_control:
 
 In June, internal audit asked which AI systems Quillmere uses. The answer had 12 entries. Discovery found 47: 19 built or commissioned by us, 19 embedded in products we had bought, and 9 tools that employees used without approval [@inv-handbook-1-6]. We were not short of AI. We were short of a reason for each use, and of anybody who answered for it: 5 of the 12 systems had a named business owner.
 
-The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and  it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and the ranking became the 47th.
+The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and the ranking became the 47th.
 
 @fig-vision-discovery gives the position on 5 September, after the register had been rebuilt.
 

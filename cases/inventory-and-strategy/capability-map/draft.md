@@ -148,7 +148,7 @@ The average hides this. An enterprise with 1.8 everywhere would have a slow, eve
 
 ## What the map does not say {#sec-limits}
 
-A low level is no reason to invest. Audit and reporting is at 1 and gets a target of 2, because 47 uses do not need the apparatus of a bank. Neither does the map prove that higher is better: from now on it is shown next to the number of waiting uses and the time to first release, and if those do not move, the levels are worth nothing.
+A low level is no reason to invest. Audit and reporting is at 1 and gets a target of 2, because 47 uses do not need the apparatus of a bank. Neither does the map prove that higher is better: from now on it is shown next to the number of waiting uses and the time to first release.
 
 The architect who led this review also owns the inventory, and entries drawn from a register cannot reveal what the register lacks. The head of internal audit therefore checked it from outside, with 30 contracts and one week of network records. One use was missing, a translation tool in logistics, and is now registered [@inv-assumptions]. The level stands, with that remark.
 
@@ -164,7 +164,7 @@ We looked for a third gap and did not find it. A tool for the inventory was offe
 
 ## Targets for June 2027 {#sec-targets}
 
-A target is the lowest level that the strategy and the risks require. Three capabilities aim at 4, because customer-facing uses depend on them. Two stay where they are, on purpose.
+A target is the lowest level that the strategy and the risks require. Three capabilities aim at 4. Evaluation and platform do so because customer-facing uses depend on them: a wrong answer or an unavailable model reaches customers directly. Strategy and portfolio has another reason. The focus is paid for by pilots that end, so stopping has to follow results at every quarterly review, which is what level 4 means here. Two stay where they are, on purpose.
 
 | Capability | Evidenced | Target | First increment | Wave |
 | :--- | ---: | ---: | :--- | :--- |

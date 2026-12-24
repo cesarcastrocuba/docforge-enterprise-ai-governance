@@ -14,7 +14,8 @@ document_control:
   status: "Approved"
   owner: "Enterprise AI architect"
   reviewers:
-    - "Heads of customer operations, human resources, data, legal and privacy, and security"
+    - "Human resources director"
+    - "Heads of customer operations, data, legal and privacy, and security"
     - "Works council (AIP-01)"
   approvers:
     - "AI governance board"
@@ -87,26 +88,28 @@ A principle has an effect when somebody can point to the control that would disa
 type: steps
 id: fig-principle-path
 title: "From a principle to a check"
-alt: "Four steps. The principle is that people decide about people. The guardrail is no automated decision on employment. The control is that a recruiter opens each file and the tool hides the score until then. The check is a quarterly sample of files."
+alt: "Four steps. The principle is that people decide about people. The guardrail is no automated decision on employment. The present control is that the ranking function is off; before any return, the score must be hidden until the recruiter opens the file. The check each quarter is that the function is still off, and after a return a sample of files."
 items:
   - label: "Principle"
     text: "People decide about people"
   - label: "Guardrail"
     text: "No automated decision on employment"
   - label: "Control"
-    text: "Score hidden until the file is open"
+    text: "Ranking function off. Before any return: score hidden until the file is open"
   - label: "Check"
-    text: "Sample of files each quarter"
+    text: "Each quarter: still off. After a return: sample of files"
 ```
 
 In December the enterprise AI architect asked of each principle: which control would disappear if we deleted this one? For two of the seven the answer was "none" [@inv-handbook-14-1]. AIP-07 had no content, and with this version it has a rule. AIP-05 had no control, because no contract mentioned test sets; one entered the supplier clauses that procurement has used since January.
 
+For AIP-01 the answer was a switch: the ranking function of the human resources suite is off. That protects applicants only as long as nobody asks for the function again. We therefore state now what a return requires. The score stays hidden until the recruiter has opened the file, and the suite cannot do this today.
+
 | Principle | Review question | Control | Check |
 | :--- | :--- | :--- | :--- |
-| AIP-01 | Who decides, and what do they see first? | Score hidden until the file is open | Quarterly sample of files |
+| AIP-01 | Who decides, and what do they see first? | Today: ranking function off. Required before any return, and not available in the suite today: score hidden until the file is open | Each quarter: function still off; after a return, a sample of files |
 | AIP-02 | How does the person find out, and how do they reach us? | Notice at the start; hand-over in every channel | Test calls each month |
 | AIP-03 | Who answers for the harm? | Register refuses an entry without an owner | Owners confirmed each quarter |
-| AIP-04 | For which purpose was this collected? | Gateway policy per data class | Automated test and log review |
+| AIP-04 | For which purpose was this collected? | Gateway policy per data class, for the uses connected to it | Automated test and log review |
 | AIP-05 | What do we keep if the supplier leaves? | Contract clause on test sets, prompts and logs | Procurement review at signature |
 | AIP-06 | Which result would stop this release? | Release needs signed thresholds | Release record; daily sample afterwards |
 | AIP-07 | Which smaller model did you try? | Field in the release record | Release record |
@@ -115,10 +118,10 @@ In December the enterprise AI architect asked of each principle: which control w
 
 ## When principles pull against each other {#sec-conflicts}
 
-A list suggests that all principles can be satisfied together. Teams find out otherwise, and settle it silently in code. We record each conflict with who decided and why. A ranking would be shorter, and wrong in the next case [@inv-handbook-2-5].
+A list suggests that all principles can be satisfied together. Teams find out otherwise, and settle it silently in code. We record each conflict with who decided and why, and we do not rank the principles [@inv-handbook-2-5].
 
 - **Fair treatment against AIP-04.** To see whether the candidate ranking treats groups equally, we need data that applicants gave for another purpose. *Decided by the board:* the test may use a voluntary, separate sample with its own notice; the attributes never enter the tool.
-- **AIP-01 against speed.** Applicants wait 23 days for a first answer [@inv-handbook-13-6], and automatic refusals would cut that to one. *Decided by the head of human resources with the works council:* no automatic refusal. Speed is sought in how files reach the recruiter.
+- **AIP-01 against speed.** Applicants wait 23 days for a first answer [@inv-handbook-13-6], and automatic refusals would cut that to one. *Decided by the human resources director with the works council:* no automatic refusal. Speed is sought in how files reach the recruiter.
 - **AIP-02 against fraud prevention.** An honest explanation of a refused refund can teach a fraudster the rule. *Decided by the head of customer operations:* the customer learns that an automated check took part and how to reach a person, not which signal decided.
 - **AIP-07 against AIP-06.** The smallest model that passes leaves little margin. *Decided by the board:* passing includes the margin that the owner signed. Whoever finds the margin thin asks for a new threshold.
 
