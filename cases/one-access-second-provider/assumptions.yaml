@@ -1,0 +1,94 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: one-access-second-provider
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, with the portfolio, the calendar and the figures of the earlier cases"
+    used_in: [case, reference-arch, adr, tco, bcdr]
+    why: "The cases of every repository share one enterprise."
+    status: proposed
+  - id: calendar
+    value: "Reference architecture from 24 November 2025 to 16 January 2026; consolidation of model access from January to June 2026; selection of the provider from 2 March to 26 June 2026, with first access to provider B through the existing cloud contract in April; order proposals in 24 pilot stores in June; filter failure in August; exercises on 22 September, 13 and 14 October 2026"
+    used_in: [case, reference-arch, adr, tco, bcdr]
+    why: "The handbook gives eight weeks, six months, four months, the fourth month for the second provider, the third week of the pilot and the eighth month for the filter, without dates."
+    status: proposed
+  - id: contracts
+    value: "Three model contracts in the consolidation; the seven separate arrangements of the portfolio roadmap also count access inside purchased applications"
+    used_in: [case, reference-arch]
+    why: "Two sections of the handbook count different things."
+    status: proposed
+  - id: tested-second-model
+    value: "The second model tested before the launch of the order assistant belongs to the same provider"
+    used_in: [adr, case]
+    why: "The portfolio case reports a tested second model; the handbook counts no critical use with a tested alternative before the selection."
+    status: proposed
+  - id: connection-values
+    value: "Values in the table of connections except the 14 hours, the five minutes and the 0.2 seconds; one conflict found in the first two weeks; quality targets; way back in 6 minutes; reconstruction in 25 minutes; 5% as the first stage; trials of up to six weeks outside the architecture; seven of ten questions answered automatically"
+    used_in: [reference-arch]
+    why: "The handbook names the four values and some examples."
+    status: proposed
+  - id: building-blocks
+    value: "Names, owners and lifecycle of the building blocks; split of the service system and the website; prompt service after five deviations, moved to July 2026; deadline of 30 October"
+    used_in: [reference-arch]
+    why: "The handbook gives nine existing and six new blocks by group."
+    status: proposed
+  - id: critical-uses
+    value: "Order assistant, agents' copilot, store assistant, call summaries, delivery-note matching and invoice reader; store assistant means the policy search for stores of the portfolio; call summaries reach models through our gateway; two class A uses in human resources, outside the twelve funded uses"
+    used_in: [adr, tco, bcdr]
+    why: "The handbook gives the number and names three of them."
+    status: proposed
+  - id: candidate-details
+    value: "Weak languages of B and C, C one point below the first model in four languages, separate comparison for class A with 320 cases, E five points below, blind assessment, access to B since April, use of own hardware at about 15%"
+    used_in: [adr, tco]
+    why: "The handbook gives the results per candidate, three languages without names and the 15% as a typical figure."
+    status: proposed
+  - id: model-consumption
+    value: "182,000 euros a year for models after consolidation"
+    used_in: [tco]
+    why: "Derived from 18%, 31% and about 140,000 euros."
+    status: proposed
+  - id: class-a-cost
+    value: "7,000 euros a year for provider C in class A"
+    used_in: [adr, tco]
+    why: "The three contracts cost 78,000 euros more than one, of which B is 71,000."
+    status: proposed
+  - id: own-work
+    value: "36 days a year at 640 euros for second prompts and tests (about 23,000 euros); 30,000 euros once for the switch"
+    used_in: [tco]
+    why: "The handbook gives 10% to 20% additional effort per use, without a base."
+    status: proposed
+  - id: outage-cost
+    value: "108 contacts an hour (552,000 a year in 5,110 service hours), 60% with the assistant, 46% solved, 3.10 euros per contact; 207 euros an hour for slower work elsewhere; 15 hours of outage a year; two outages with five hours from January to October 2026, two hours of them in the first half"
+    used_in: [tco, bcdr]
+    why: "The board needs the size of the benefit; the shares are those of the earlier cases."
+    status: proposed
+  - id: sensitivity
+    value: "Effects of volume, number of uses, prices and longer outages"
+    used_in: [tco]
+    why: "Computed from the assumptions above."
+    status: proposed
+  - id: tolerances
+    value: "Tiers, tolerances, objectives and reduced modes of the services; thresholds and signals of the alarm; six contacts an hour per agent; steps of the switch; emergency route"
+    used_in: [bcdr]
+    why: "The handbook gives nine minutes for a switch and one hour as the condition."
+    status: proposed
+  - id: switch-condition
+    value: "The gateway switches only for uses whose last test on the second model covers the current prompt and policies"
+    used_in: [adr, bcdr]
+    why: "It explains the outage told in the case on two assistants, in which the second model could not step in."
+    status: proposed
+  - id: exercise-results
+    value: "Manual mode with 40 agents, waiting time from 4 to 11 minutes and 50 minutes to recover; invoice reader without a valid test, pipeline corrected on 20 October; second zone of the gateway after four minutes; next exercises"
+    used_in: [bcdr]
+    why: "The handbook says that manual mode was practised in October, without results."
+    status: proposed
+  - id: capacity-in-price
+    value: "The 71,000 euros a year for provider B contain the 1,900 euros a month for reserved capacity, which had to be activated"
+    used_in: [adr, tco, bcdr]
+    why: "The handbook gives both figures in different chapters."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [reference-arch, adr, tco, bcdr]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed

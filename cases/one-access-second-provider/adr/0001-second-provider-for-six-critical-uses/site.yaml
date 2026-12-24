@@ -1,0 +1,4 @@
+summary: "Why a second provider stands behind six critical uses and a third one serves sensitive data, with four candidates tested on 2,400 own cases."
+section: "16.4, 18.4, 18.6"
+shows:
+  - "A MADR decision record with a layered view of the dependencies"

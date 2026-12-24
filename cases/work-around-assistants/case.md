@@ -138,7 +138,8 @@ samples and the details of the roles are illustrative; `assumptions.yaml` lists 
   could not step in, because nobody had repeated the test after a change of policy *(assumed)*.
   Seasonal hiring had been reduced,
   about 400 additional customers reached the team, and waiting time rose from 4 to 38 minutes. The
-  retailer then built three levels of fallback and practises them every October *(handbook 7.6)*.
+  retailer then completed its three levels of fallback with the number of people that a peak day needs,
+  and practises them every October *(handbook 7.6; the plan is in the case on a second provider)*.
 - **An open point without an owner.** The same document left the use of the released time to somebody
   else. The previous case tells what the finance partner found in the accounts.
 - **Six months later, the stores were better served.** Calls to the regional offices had fallen from

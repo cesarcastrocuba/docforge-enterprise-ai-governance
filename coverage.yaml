@@ -9,7 +9,6 @@
 pending:
   document_types: [agent-mandate]
   diagram_types:
-    - c4-container
     - c4-component
     - deployment
     - sequence
@@ -19,7 +18,6 @@ pending:
     - dataflow
     - er-diagram
     - incident-timeline
-    - layered-view
     - mindmap
     - module-dependencies
     - state-machine
