@@ -1,5 +1,8 @@
-# Figures the handbook does not give. Each one is illustrative and needs the
-# author's approval before a document uses it (status: proposed -> approved).
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have. The status says nothing about the
+# documents, whose own status ("Approved") belongs to the story.
 case: work-around-assistants
 assumptions:
   - id: client-profile
@@ -76,6 +79,11 @@ assumptions:
     value: "The 4,000 cases are refunds of up to 20 euros drawn by lot, decided by an agent before seeing the proposal; the 15 other disagreements were missed details with an average of 12 euros and no serious error"
     used_in: [value-stream]
     why: "About 33,000 contacts on returns arrive in a quarter, so the handbook's 4,000 cannot be all of them."
+    status: proposed
+  - id: refunds-above-limit
+    value: "About two returns in three are worth more than 20 euros, so an agent approves the refund in about 15% of all contacts (22% x 2/3)"
+    used_in: [value-stream]
+    why: "The handbook gives the limit of 20 euros and the 22%, not how many returns are above the limit."
     status: proposed
   - id: refund-one-day
     value: "About six returns in ten are scanned at a store counter, often on the day of the request; carrier parcels take three to five days; the delay messages waited for the carrier events of the spring release"

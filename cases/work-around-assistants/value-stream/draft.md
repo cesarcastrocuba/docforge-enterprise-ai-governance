@@ -71,9 +71,9 @@ The group sorted the contacts by reason and gave each the simplest solution that
 
 : Reasons for contact and their treatment [@crew-handbook-7-6] {#tbl-reasons}
 
-Nearly half of the customers ask where the order is, because we knew about the delay and did not say so. A message solves this better than any conversation.
+Nearly half of the customers ask where the order is, because we knew about the delay and did not say so. A message sent in time makes the question unnecessary.
 
-**How this fits the business case.** The case of October 2025 knew two topics, and its gates rest on them. "Order status and delivery", with 55% of the contacts, holds the first and the fourth row of the table. "Returns and refunds", with 45%, holds the other three [@crew-assumptions]. The finer list shows what the two halves had hidden: only 22% of the contacts concern a return, and 16% end with a person's decision, however good the assistant becomes.
+**How this fits the business case.** The case of October 2025 knew two topics, and its gates rest on them. "Order status and delivery", with 55% of the contacts, holds the first and the fourth row of the table. "Returns and refunds", with 45%, holds the other three [@crew-assumptions]. The finer list shows what the two halves had hidden: only 22% of the contacts concern a return, and at least 16% end with a person's decision, however good the assistant becomes. The refunds above 20 euros come on top. They are about two returns in three, or 15% of all contacts, and an agent approves each of them [@crew-assumptions].
 
 ## One return, one conversation {#sec-return}
 
