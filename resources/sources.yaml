@@ -184,3 +184,47 @@ sources:
     title: "Portfolio funding case: illustrative assumptions (cases/portfolio-funding/assumptions.yaml)"
     publisher: "DocForge enterprise AI governance examples"
     date: "2026-12-24"
+  - id: crew-handbook-7-2
+    title: "Enterprise AI Governance Handbook, Section 7.2: Decision Rights Between People and Machines"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch07-ai-in-the-business-architecture.qmd"
+  - id: crew-handbook-7-3
+    title: "Enterprise AI Governance Handbook, Section 7.3: Redesigning Work Around Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch07-ai-in-the-business-architecture.qmd"
+  - id: crew-handbook-7-6
+    title: "Enterprise AI Governance Handbook, Section 7.6: Worked Example — Redesigning Customer Order Service"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch07-ai-in-the-business-architecture.qmd"
+  - id: crew-handbook-8-4
+    title: "Enterprise AI Governance Handbook, Section 8.4: Employee Consultation and Trust"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch08-workforce-skills-and-change.qmd"
+  - id: crew-handbook-8-6
+    title: "Enterprise AI Governance Handbook, Section 8.6: Worked Example — Rolling Out an Assistant to Store Staff"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch08-workforce-skills-and-change.qmd"
+  - id: crew-systems-2-6
+    title: "AI Systems Architecture Handbook, Section 2.6: Worked Example — Requirements for the Knowledge Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch02-framing-the-problem-and-requirements.qmd"
+  - id: crew-systems-4-6
+    title: "AI Systems Architecture Handbook, Section 4.6: Worked Example — Choosing Models for the Assistant"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch04-model-selection-and-sourcing.qmd"
+  - id: crew-systems-6-6
+    title: "AI Systems Architecture Handbook, Section 6.6: Worked Example — Retrieval for Store Procedures"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"
+  - id: crew-assumptions
+    title: "Work around assistants case: illustrative assumptions (cases/work-around-assistants/assumptions.yaml)"
+    publisher: "DocForge enterprise AI governance examples"
+    date: "2026-12-24"

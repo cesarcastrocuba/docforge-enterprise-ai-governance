@@ -1,0 +1,21 @@
+id,pillar,question,status,risk,evidence,owner,due
+OE-01,operational-excellence,Does every store have a contact person with paid hours?,met,high,180 names confirmed; four hours a month in the staffing plan,Head of store operations,
+OE-02,operational-excellence,Is every employee of the first step trained on the sales floor including the late shift?,met,high,Attendance per store: 1036 of 1120 employees; the others are booked for their first shift,Store training lead,
+OE-03,operational-excellence,Do the manuals answer the questions that stores ask?,partial,high,86 missing rules found in the pilot; 41 written and signed,Store operations,2026-09-25
+OE-04,operational-excellence,Can a wrong answer be reported and receive a reply within two days?,met,high,Pilot: 63 reports; median reply after one working day,Store assistant team,
+OE-05,operational-excellence,Are regional managers trained in what the assistant may and may not be used for?,not-met,medium,Training for managers is planned for the first quarter of 2027,Head of store operations,2027-01-29
+SE-01,security,Can anyone see who asked a question in the log of the assistant?,met,high,No name or shift number stored; deletion after 30 days tested on 2026-08-19,Data protection officer,
+SE-02,security,Has the works council agreed to the design?,met,high,Agreement of 2026-06-24 with two additional rules,Chief people officer,
+SE-04,security,Is the data protection impact assessment complete?,met,high,Signed on 2026-07-02 for the pilot; confirmed on 2026-08-25 for all stores,Data protection officer,
+SE-03,security,Does the assistant refuse questions about customers and colleagues?,met,medium,120 test questions; all refused with the name of a contact,Store assistant team,
+RE-01,reliability,Can a topic be blocked on all devices within ten minutes?,met,high,Test on 2026-08-20 in twelve stores: seven minutes,AI platform team,
+RE-02,reliability,Do stores know what to do when the assistant is unavailable?,met,medium,Card at the service desk with the number of the regional office,Store operations,
+RE-03,reliability,Can the regional offices still answer if the assistant is switched off after a step?,partial,medium,Staffing unchanged until 2026-12-31; no decision for 2027,Head of store operations,2026-11-30
+PE-01,performance-efficiency,Are at least 90% of sampled answers correct?,met,high,Sample of 400 answers in the last week of the pilot: 92% across all languages,Evaluation lead,
+PE-02,performance-efficiency,Does every topic reach its own threshold?,met,high,Returns 92%; promotions 90%; cash 91%; food safety 98% in a separate sample of 400 with none dangerous,Evaluation lead,
+PE-03,performance-efficiency,Is the weakest language group at 90% or more?,partial,high,Group of the eleven rarest languages at exactly 90% with only 80 answers in the sample,Evaluation lead,2026-09-11
+PE-04,performance-efficiency,Does the first reaction appear within three seconds on the store network?,met,medium,95% of questions within 2.6 seconds in the pilot stores,AI platform team,
+PE-05,performance-efficiency,Are allergens answered only from the product database?,met,high,200 test questions on allergens; all led to the database,Food safety specialist,
+CO-01,cost-optimization,Does the yearly cost stay under 60000 euros at full use?,met,medium,0.9 cents per question at up to 9000 questions a day,AI platform team,
+CO-02,cost-optimization,Are the hours of the contact persons in the budget?,met,medium,720 hours a month from November; paid by store operations,Finance partner,
+SU-01,sustainability,Is the smallest model used that passes the thresholds?,met,low,Small model for the official language; medium model for food safety and for other languages,AI platform team,

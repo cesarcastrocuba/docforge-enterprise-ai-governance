@@ -20,3 +20,4 @@ The cases are being written; this table lists each one as it is merged.
 | --- | --- | --- |
 | [From 12 known uses to 47, and a strategy on one page](cases/inventory-and-strategy/case.md) | What AI do we already run, where should it matter to our strategy, and which abilities must we raise first? | Architecture vision, principles, capability map, presentation |
 | [From 31 proposals to 12 funded uses](cases/portfolio-funding/case.md) | Which AI ideas deserve money, how much must each one prove first, and in which order can we deliver them? | Business case, technology evaluation, roadmap |
+| [The work around two assistants](cases/work-around-assistants/case.md) | What must change in the work around an assistant, so that customers and employees are better off and not only answered faster? | Value stream, operating model, readiness review, presentation |
