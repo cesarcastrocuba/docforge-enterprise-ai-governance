@@ -1,0 +1,10 @@
+{
+  "name": "docforge-enterprise-ai-governance-examples",
+  "title": "DocForge enterprise AI governance examples",
+  "family": "ai",
+  "summary": "Worked enterprise AI governance cases from the Enterprise AI Governance Handbook, with the documents a governance team writes for each, built with DocForge.",
+  "site_url": "https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/",
+  "licence": "CC-BY-SA-4.0",
+  "docforge": "0.13.0",
+  "cases": []
+}
