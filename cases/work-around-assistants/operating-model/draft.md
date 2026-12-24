@@ -38,7 +38,7 @@ document_control:
 
 # Strategy and Value Proposition {#sec-context}
 
-The AI strategy chose customer order service as a capability to redesign. Since March, an assistant answers first. The redesign of the flow, approved with this document, decides what happens around it: which decisions the assistant may take, who watches it, which work remains for about 230 agents and how we recognize good work [@wrk-handbook-7-6].
+The AI strategy chose customer order service as a capability to redesign. Since March, an assistant answers first. The redesign of the flow, approved with this document, decides what happens around it: which decisions the assistant may take, who watches it, which work remains for about 230 agents and how we recognize good work [@crew-handbook-7-6].
 
 One sentence guided every choice. **The assistant takes the easy cases, so the people receive only hard ones.** An organization built for a mixture of both would exhaust them. It would also measure them by a clock that no longer fits.
 
@@ -58,7 +58,7 @@ Integration is high because one customer may start with the assistant, continue 
 
 # Current Operating Model {#sec-current}
 
-The assistant was added in front of an unchanged organization. After three months, four things did not fit [@wrk-handbook-7-6] [@wrk-assumptions]:
+The assistant was added in front of an unchanged organization. After three months, four things did not fit [@crew-handbook-7-6] [@crew-assumptions]:
 
 - **Queues.** Six queues existed for six kinds of contact. The assistant now solves most of two of them, and their agents wait while others fall behind.
 - **The clock.** The target of six minutes per contact punishes the agent who solves a hard case.
@@ -69,7 +69,7 @@ The assistant was added in front of an unchanged organization. After three month
 
 ## Decisions and authority {#sec-authority}
 
-We listed 23 decisions in which the assistant takes part. Seventeen were placed at level 1 or 2 without discussion. One was removed: the assistant could mark customers as "frequent complainers", and nobody could say what this was for [@wrk-handbook-7-2].
+We listed 23 decisions in which the assistant takes part. Seventeen were placed at level 1 or 2 without discussion. One was removed: the assistant could mark customers as "frequent complainers", and nobody could say what this was for [@crew-handbook-7-2].
 
 ```diagram
 type: pyramid
@@ -83,11 +83,11 @@ items:
   - {label: "Levels 1 and 2: seventeen decisions", text: "Informs or recommends"}
 ```
 
-The split of the last five decisions is ours [@wrk-assumptions]. The small refund starts at level 3. It rises to level 4 when 4,000 cases show at least 98% agreement with the agents and no serious error [@wrk-assumptions]. A written condition protects us from two habits: approval that has become a reflex, and a limit raised in a busy week and never lowered [@wrk-handbook-7-2]. Above it stands the ceiling of the AI principles, 20 euros per case and 5,000 euros a day, which only the board of directors can change.
+The split of the last five decisions is ours [@crew-assumptions]. The small refund starts at level 3. It rises to level 4 when 4,000 cases show at least 98% agreement with the agents and no serious error [@crew-assumptions]. A written condition protects us from two habits: approval that has become a reflex, and a limit raised in a busy week and never lowered [@crew-handbook-7-2]. Above it stands the ceiling of the AI principles, 20 euros per case and 5,000 euros a day, which only the board of directors can change.
 
 ## Supervision is a job with hours {#sec-supervision}
 
-Four experienced agents become supervisors of the assistant, with half of their time reserved [@wrk-handbook-7-6]. They are the people whom colleagues ask when a case is strange, and we take them from the floor for that reason. Their week has a fixed rhythm:
+Four experienced agents become supervisors of the assistant, with half of their time reserved [@crew-handbook-7-6]. They are the people whom colleagues ask when a case is strange, and we take them from the floor for that reason. Their week has a fixed rhythm:
 
 ```diagram
 type: cycle
@@ -102,9 +102,9 @@ items:
   - {label: "Test", text: "On past cases, before release"}
 ```
 
-A supervisor may pause a function of the assistant without asking anybody [@wrk-handbook-7-3]. The size of the sample is ours [@wrk-assumptions]. It allows us to notice, almost every week, a kind of error that occurs in 2% of the cases.
+A supervisor may pause a function of the assistant without asking anybody [@crew-handbook-7-3]. The size of the sample is ours [@crew-assumptions]. It allows us to notice, almost every week, a kind of error that occurs in 2% of the cases.
 
-Their reserved time equals two full positions. The redesign adds no staff, so the hours come from the simple contacts that no longer reach an agent [@wrk-assumptions]. If contacts rise again in the peak, the supervision hours are the last to be given back and not the first.
+Their reserved time equals two full positions. The redesign adds no staff, so the hours come from the simple contacts that no longer reach an agent [@crew-assumptions]. If contacts rise again in the peak, the supervision hours are the last to be given back and not the first.
 
 ## Work for people {#sec-people}
 
@@ -115,15 +115,15 @@ Their reserved time equals two full positions. The redesign adds no staff, so th
 | Team leader | The daily list of minutes | Case discussions, a say in rules |
 | New agent | The easy cases to learn on | A path: two weeks with cases that are held back for learning |
 
-: What changes for each role [@wrk-assumptions] {#tbl-roles}
+: What changes for each role [@crew-assumptions] {#tbl-roles}
 
 The last row was missing from the first draft. Beginners used to learn on easy questions, and the assistant now answers those. One case in twenty is therefore still given to new agents, with a colleague beside them. Experienced agents also handle one shift a month without the copilot, so that the ability remains.
 
-The rules themselves came earlier. Before the assistant went live, two senior agents discussed sixty unusual cases. The written returns policy had 14 rules, and the session produced 31 more. In nine cases the two disagreed, and the head of returns decided [@wrk-handbook-7-3]. The 45 rules shortened the training of seasonal staff from five days to three. What is missing is a signature for each rule and its place in the knowledge base.
+The rules themselves came earlier. Before the assistant went live, two senior agents discussed sixty unusual cases. The written returns policy had 14 rules, and the session produced 31 more. In nine cases the two disagreed, and the head of returns decided [@crew-handbook-7-3]. The 45 rules shortened the training of seasonal staff from five days to three. What is missing is a signature for each rule and its place in the knowledge base.
 
 ## Limits on data about employees {#sec-data}
 
-The works council took part from the first day [@wrk-handbook-7-6]. The framework agreement on AI says that no employee is assessed on the basis of data from an AI assistant, and that nobody is dismissed because of an AI use within twelve months of its introduction [@wrk-handbook-8-4]. For this model it means: results per team of at least eight, no list of copilot use per person, and no analysis of tone or mood in calls.
+The works council took part from the first day [@crew-handbook-7-6]. The framework agreement on AI says that no employee is assessed on the basis of data from an AI assistant, and that nobody is dismissed because of an AI use within twelve months of its introduction [@crew-handbook-8-4]. For this model it means: results per team of at least eight, no list of copilot use per person, and no analysis of tone or mood in calls.
 
 # Changes and Transition {#sec-changes}
 
@@ -136,7 +136,7 @@ The works council took part from the first day [@wrk-handbook-7-6]. The framewor
 | October | Review of the refund limit | 4,000 cases counted |
 | November | No change during the peak | Seasonal staff trained on the written rules |
 
-: Order of the transition [@wrk-assumptions] {#tbl-transition}
+: Order of the transition [@crew-assumptions] {#tbl-transition}
 
 No position is removed. The assistant and the messages release time. What happens with that time is a decision of its own, and this document does not take it.
 
