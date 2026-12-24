@@ -136,7 +136,9 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
   The enterprise architecture examples hold the postmortem.
 - **The benefit was real and not in the accounts.** After nine months only about 40% of the
   assistant's benefit had reached the budget. The case had a sponsor and a system owner, and nobody
-  who answered for the released time *(handbook 4.6)*.
+  who answered for the released time *(handbook 4.6)*. The sponsor had also decided the gates of their own
+  project, and had released returns against the advice of the finance partner. Since December 2026 the
+  chair of the investment committee decides them *(assumed)*.
 - **A good test asked too little.** The product texts were checked against the product data. A later
   sample of 400 texts found 14 claims that would have needed proof, such as "dermatologically
   tested" *(handbook 11.4)*. Home followed clothing in October 2026, when the second sample confirmed it *(date assumed)*. The first

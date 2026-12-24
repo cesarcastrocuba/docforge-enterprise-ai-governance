@@ -1,5 +1,8 @@
-# Figures the handbook does not give. Each one is illustrative and needs the
-# author's approval before a document uses it (status: proposed -> approved).
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have. The status says nothing about the
+# documents, whose own status ("Approved") belongs to the story.
 case: portfolio-funding
 assumptions:
   - id: client-profile
@@ -51,6 +54,11 @@ assumptions:
     value: "Owners and quarters of the work packages; release dates of the four uses that were on time; product descriptions released for clothing only, as in the first case; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15% and the pilot in 24 stores that it allows; home moved to wave 2, tested in the third quarter and released in October 2026, and the share of clothing in the launches"
     used_in: [roadmap]
     why: "The handbook gives the uses per wave and the conditions. The 15% is the target of the strategy in the first case."
+    status: proposed
+  - id: gate-decision
+    value: "The chief operating officer is sponsor and decides the gates of the order assistant until 4 December 2026; from then on the chair of the investment committee decides the gates that come before the committee"
+    used_in: [case, business-case]
+    why: "The handbook asks for one decision-maker per gate and does not name the person."
     status: proposed
   - id: one-release
     value: "Delivery and returns questions released together on 2 March 2026, in steps of 20% on 4 March and all web shop customers on 9 March; stage 3 released on 30 January 2026 after agents had read answers for four weeks (47% of delivery and 44% of returns questions resolved), against the advice of the finance partner; copilot released on the same day; 214 customers told the acquired business's return period, as in the companion case; daily sample of returns answers read separately until the end of April; second model tested before the launch and the app waiting for an attack exercise, as in the companion case"

@@ -59,7 +59,7 @@ After the strategy had been published, every AI proposal waiting anywhere in the
 
 : Where the proposals came from and how far they got [@prt-handbook-5-6] {#tbl-origin}
 
-A supplier's idea had about one chance in six of being funded. An idea found by walking through our own processes had five in six. Next year's search starts there.
+A supplier's idea had about one chance in six of being funded. An idea found by walking through our own processes had five in six, so next year's search starts with the processes.
 
 Thirteen proposals never reached a test. Five problems were solved without AI, three were merged with others, one was refused because it would have set prices for single customers, and four were deferred: two wait for data, one for the platform, and one was returned as incomplete [@prt-handbook-5-6].
 
@@ -120,7 +120,7 @@ Two people from different functions scored each use from 1 to 5, three questions
 
 : The twelve uses, scored in November 2025 [@prt-assumptions] {#tbl-scores}
 
-The score starts the discussion and does not end it. Delivery-note matching and contract terms have the same total. The first is worth half as much per year, takes seven weeks and not five months, and is ready for the spring garden season [@prt-handbook-6-1]. It goes first.
+Delivery-note matching and contract terms have the same total. The first is worth half as much per year, takes seven weeks and not five months, and is ready for the spring garden season [@prt-handbook-6-1]. It goes first.
 
 Risk has no column on purpose. A use inside our red lines gets its tier, and the tier brings controls, time and cost, whatever its value [@prt-handbook-6-1].
 
@@ -249,7 +249,7 @@ Two rules follow [@prt-handbook-6-6]. Each policy area has two trained deputies.
 | :--- | :--- | :--- | :--- |
 | Forecast error at or below 15% in the pilot stores | Store order proposals beyond a pilot in 24 stores | Demand planning lead | No further store; planners keep the forecast as a second opinion |
 | Definition of a usable text for home, and 55% usable in 200 more texts | Product descriptions for home | Head of product content | Home stays with the editors; clothing continues |
-| Contract states what the supplier may do with recordings | Call summaries | Head of purchasing | The use stays off; no summary without the clause |
+| Contract states what the supplier may do with recordings | Call summaries | Purchasing director | The use stays off; no summary without the clause |
 | Live stock view covers 60% of orders | Substitution suggestions | Supply chain domain architect | Wave 3 starts with contract terms alone |
 | Attack exercise on the app channel closed | Order assistant in the app | Customer assistant team | The app waits; the web shop continues |
 

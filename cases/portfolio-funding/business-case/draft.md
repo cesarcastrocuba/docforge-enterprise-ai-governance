@@ -40,10 +40,14 @@ document_control:
     - version: "1.2.0"
       date: "2026-12-04"
       author: "Finance partner"
-      changes: "Management case only: result after nine months, benefits owner and the use of released time; the other cases stay as approved in October 2025"
+      changes: "Result after nine months at the start of the summary and in the management case; benefits owner, use of released time, gates decided by the chair of the committee; the other cases stay as approved in October 2025"
 ---
 
 # Executive Summary {#sec-executive_summary}
+
+**Result on 4 December 2026.** Six months after its release, the assistant resolved 34% of order contacts, more than the 30% expected. On paper it earns 162,000 euros a year net. In the accounts it costs **217,000 euros a year more than it returns**, because only about 40% of the benefit has reached the budget and nobody had been named to answer for the released time [@prt-handbook-4-6]. The committee keeps the assistant, names a benefits owner, decides what happens with the released time and takes the gates away from the sponsor (@sec-check).
+
+*The rest of this summary is the request as approved on 31 October 2025.*
 
 The investment committee is asked to fund an assistant that resolves questions about orders, deliveries and returns, for **450,000 euros of build in three stages** and about **470,000 euros a year** afterwards [@prt-handbook-4-6].
 
@@ -53,7 +57,7 @@ What makes the case acceptable is its shape. The assistant pays for itself when 
 
 **Decisions:** stage 1 (60,000) released on 26 September 2025; stage 2 (190,000) on 31 October 2025. Stage 3 (200,000) needs the evidence described in @sec-stages.
 
-**The committee should read one result before it decides on stage 2.** On past questions the assistant resolved 29%. Applied to real volumes, that is about 17% of all contacts, and the case does not pay at that level. Stage 2 buys the answer to whether better policies close the distance (@sec-experiment).
+**One result shaped the decision on stage 2.** On past questions the assistant resolved 29%. Applied to real volumes, that is about 17% of all contacts, and the case does not pay at that level. Stage 2 buys the answer to whether better policies close the distance (@sec-experiment).
 
 <!-- standards -->
 
@@ -151,7 +155,7 @@ The criterion was met, and the total is the least useful line of the table. Deli
 
 This changed the plan in two ways. Delivery goes first and returns wait for a policy with an owner. The committee should also know that **delivery alone does not pay**. At 43%, delivery questions would bring about 264,000 euros a year against a running cost of about 448,000 [@prt-assumptions]. With delivery at 43%, returns must climb from 12% to **41%** for the running cost to be covered, and to 59% for the expected case.
 
-We recommend stage 2 all the same, for one reason. The distance has a cause that we can name and remove, and  the pilot will show within three months whether removing it is enough. The owner of the returns policies therefore matters more to this case than the choice of the model.
+We recommend stage 2 all the same, for one reason. The distance has a cause that we can name and remove, and the pilot will show within three months whether removing it is enough. The owner of the returns policies therefore matters more to this case than the choice of the model.
 
 # Commercial Case {#sec-commercial_case}
 
@@ -201,13 +205,14 @@ items:
     text: "Returns, further channels, security tests, contact centre."
 ```
 
-The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]; the 42% is the break-even rate expressed per conversation. Since delivery alone does not pay, the second gate has one more condition: the 180 returns questions of the experiment are asked again, on policies with an owner, and at least 41% must be resolved. Each gate has one decision-maker, the chief operating officer, and three possible answers: proceed, repair within a fixed period, or stop [@prt-handbook-6-3]. The finance partner leads the discussion, because the sponsor of a project should not be the person who judges whether to continue it.
+The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]; the 42% is the break-even rate expressed per conversation. Since delivery alone does not pay, the second gate has one more condition: the 180 returns questions of the experiment are asked again, on policies with an owner, and at least 41% must be resolved. Each gate has one decision-maker, the chief operating officer, and three possible answers: proceed, repair within a fixed period, or stop [@prt-handbook-6-3]. The same officer is the sponsor and will therefore judge their own project. The committee accepts this for the sake of one quick decision. As a counterweight, the finance partner leads the discussion at each gate and states a recommendation.
 
 # Management Case {#sec-management_case}
 
 | Role | Person responsible | Answers for |
 | :--- | :--- | :--- |
-| Sponsor | Chief operating officer | The gates and the money |
+| Sponsor | Chief operating officer | The result and the money; until version 1.2.0 also the gates |
+| **Gate decisions** (changed in version 1.2.0) | Chair of the investment committee | Proceed, repair or stop |
 | System owner | Customer assistant team lead | Quality, cost per resolved contact, the switch to agents |
 | Policy owners | Customer policy lead for returns and refunds; delivery policy specialist | One valid text per topic |
 | **Benefits owner** (added in version 1.2.0) | Head of customer operations | What happens with the released time |
@@ -241,7 +246,9 @@ The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]
 
 **The second gate was not passed as approved.** The build was seven weeks late [@prt-handbook-6-6]. On 30 January 2026 the chief operating officer released stage 3 on the evidence of agents who had read the assistant's answers for four weeks: 47% of delivery questions and, on the new policies, 44% of returns questions resolved. No customer had used it. The pilot with customers shrank to five days in March, and delivery and returns were released together [@prt-assumptions].
 
-Two weeks later, the assistant was found quoting the return period of the acquired business to 214 customers. The longer period was honoured [@prt-assumptions]. Whether six weeks with a fifth of the customers would have shown the error, nobody can say. They would have shown it to fewer people.
+The finance partner had advised against this release. The sponsor of the project was also its judge, so the advice changed nothing, and the committee confirmed the release only afterwards, on 13 March. The counterweight that we had relied on in October 2025 was too weak.
+
+On 16 March, two weeks after the launch, the assistant was found quoting the return period of the acquired business to 214 customers. The longer period was honoured [@prt-assumptions]. Whether six weeks with a fifth of the customers would have shown the error, nobody can say. They would have shown it to fewer people.
 
 Six months after the full release, the assistant resolved **34%** of order contacts, or 204,000 a year at that rate. The build stayed within 450,000 euros. Repeated contacts stayed at their earlier level [@prt-handbook-4-6].
 
@@ -263,6 +270,8 @@ On paper, the build is paid back in a little under three years. In the accounts,
 
 That was a sensible choice. It was also a decision on more than half of the benefit of this investment, and nobody had been asked to make it openly. The approved case named a sponsor and a system owner. It named no one who would answer for the released time, and three reviewers and this committee did not notice.
 
-**Decision of 4 December 2026.** Sixty per cent of the released time reduces seasonal hiring, and forty per cent shortens waiting times [@prt-handbook-4-6]. Both are written into the staffing plan of 2027. The first part brings about 379,000 euros a year into the accounts. The remaining gap of about 91,000 euros is what the committee now pays, knowingly, for shorter waiting times. The head of customer operations signs as benefits owner and reports in March, June and December.
+**Decision of 4 December 2026.** Sixty per cent of the released time reduces seasonal hiring, and forty per cent shortens waiting times [@prt-handbook-4-6]. Both are written into the staffing plan of 2027. The first part brings about 379,000 euros a year into the accounts. The remaining gap of about 91,000 euros is what the committee now pays, knowingly, for shorter waiting times. The build of 450,000 euros is not recovered in the accounts either. The committee keeps the assistant because shorter waiting times serve the strategy, and sets a condition for the next yearly review: the money returned must cover the running cost, or the scope is reduced [@prt-handbook-4-6]. The head of customer operations signs as benefits owner and reports in March, June and December.
+
+**Gates.** The sponsor presents the evidence and no longer decides. For the further channels of the assistant, and for every other funded use with a gate before this committee, its chair decides whether to proceed, repair or stop. The finance partner still leads the discussion [@prt-assumptions].
 
 **Rule for every later case.** No use passes the funding decision without a benefits owner and one sentence on what will happen with released time [@prt-handbook-4-6].

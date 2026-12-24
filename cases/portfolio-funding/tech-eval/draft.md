@@ -24,7 +24,7 @@ document_control:
     - "Finance partner"
     - "Two product editors who judged the texts"
   approvers:
-    - "Head of merchandising"
+    - "Merchandise director"
   history:
     - version: "1.0.0"
       date: "2025-10-31"
@@ -42,7 +42,7 @@ Merchandising proposed generated descriptions for the entire catalogue and expec
 
 Finance calculated the point at which the tool pays for itself. At least **55%** of the texts must be usable [@prt-handbook-4-3]. The question of this evaluation is therefore narrower than "should we use AI for texts": *which way of producing them passes 55%, and in which categories?*
 
-The evaluation is written for the head of merchandising, who decides, and for the investment committee, which funds the use on 21 November as part of the portfolio. Product content is an efficiency use in our strategy: any competitor can generate descriptions [@prt-handbook-2-3]. We look for a sound standard solution and not for an advantage.
+The evaluation is written for the merchandise director, who decides, and for the investment committee, which funds the use on 21 November as part of the portfolio. Product content is an efficiency use in our strategy: any competitor can generate descriptions [@prt-handbook-2-3]. We look for a sound standard solution and not for an advantage.
 
 <!-- standards -->
 
@@ -73,7 +73,7 @@ The weights were agreed on 10 October, before the first text was generated [@prt
 
 # The Experiment {#sec-experiment}
 
-**One question:** what share of the texts can be published without rewriting? **Real cases:** 200 products drawn at random from the launches of the summer, 100 in clothing, 50 in home and 50 in electronics. **Time:** two weeks, from 13 to 24 October. **Criterion:** 55%, signed by the head of merchandising and the finance partner before the start [@prt-handbook-4-3] [@prt-assumptions].
+**One question:** what share of the texts can be published without rewriting? **Real cases:** 200 products drawn at random from the launches of the summer, 100 in clothing, 50 in home and 50 in electronics. **Time:** two weeks, from 13 to 24 October. **Criterion:** 55%, signed by the merchandise director and the finance partner before the start [@prt-handbook-4-3] [@prt-assumptions].
 
 Two editors judged all texts without knowing how each had been written. They answered two questions per text: would you publish it as it is, and does it contain a fact that the product data contradicts? They disagreed on 23 of the 200 products for the winning option. A third editor decided those, and the disagreement is a result in itself: we do not yet have a written definition of a usable text.
 
@@ -197,7 +197,7 @@ Electronics is **declined with a condition**. The condition is that the attribut
 
 # Decision and Next Steps {#sec-decision}
 
-The head of merchandising approved the recommendation on 7 November 2025. The use is proposed to the investment committee with 160,000 euros for the first year [@prt-handbook-6-6] and with the head of merchandising as the person who answers for the saving. The committee decides on 21 November.
+The merchandise director approved the recommendation on 7 November 2025. The use is proposed to the investment committee with 160,000 euros for the first year [@prt-handbook-6-6] and with the merchandise director as the person who answers for the saving. The committee decides on 21 November.
 
 1. The one-page definition of a usable text is ready by 5 December, first for clothing.
 2. The combination of template and tool runs on the 200 products of this test by 12 December.
