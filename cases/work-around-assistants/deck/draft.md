@@ -35,12 +35,12 @@ Kicker: Four months after the redesign
 | Return request to refund | 4 days | 1 day {.highlight} |
 | Customers who needed a second contact | 27% | 16% |
 | Queues for agents | 6 | 2 |
-| Minutes per contact | 6 | 9 |
+| Minutes per contact | 6 | 6.5 |
 
 Source: [@crew-handbook-7-6]
 
 Note:
-From March to June we had the assistant and the old process. Refunds still took four days. The improvement came in July with the new flow. The last line looks like a decline and is the opposite: the easy cases are gone, so the average case is harder. That is why we abolished the six-minute target before we started.
+From March to June we had the assistant and the old process. Refunds still took four days. The improvement came in July with the new flow. The last line looks like a decline and is the opposite: the short cases are gone, so the average case is harder and takes half a minute longer. That is why we abolished the six-minute target before we started.
 
 ---
 
