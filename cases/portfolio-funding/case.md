@@ -39,8 +39,8 @@ direction to quote and a budget to ask for.
 | Proposals waiting | 31, of which 19 name a product and no problem *(handbook 5.6)* |
 | Proposals with a baseline | 16% *(handbook 5.6)* |
 | AI budget | 3.0 million euros a year: 1.8 focus, 0.75 foundations, 0.45 literacy and experiments *(handbook 6.6)* |
-| Order contacts answered by staff, web shop and app | About 600,000 a year; 3.80 euros each in full, 3.10 avoidable *(handbook 4.6)* |
-| Model access | Seven separate contracts with one supplier *(handbook 6.2)* |
+| Order contacts answered by staff, web shop and app | About 600,000 a year; a simple one costs 3.80 euros in full, 3.10 avoidable *(handbook 4.6)* |
+| Model access | One supplier for eight uses, reached through five accesses under three contracts *(handbook 6.2)* |
 | Testing capacity | Three uses at the same time *(handbook 6.6)* |
 
 ## 4. The problem
