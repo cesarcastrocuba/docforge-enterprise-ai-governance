@@ -57,6 +57,8 @@ We receive about 31,000 applications a year for work in stores and logistics. Fo
 3. Groups of applicants are compared every quarter.
 4. Only trained recruiters work with the system.
 
+Vacancies in two of our four languages stay outside the approval until the test has been completed for them, by 26 February 2027 (@sec-languages).
+
 <!-- standards -->
 
 <!-- impact-summary -->
@@ -125,11 +127,11 @@ The files are pseudonymized, kept apart from recruiting and deleted when the app
 
 : What the three groups contain [@scr-assumptions] {#tbl-groups}
 
-The table explains the design better than any principle. The top group is good and not perfect. The lowest is mostly right, and wrong for one person in eighteen.
+The top group is good and not perfect. The lowest is mostly right, and wrong for one person in eighteen.
 
 # Deployment Environment {#sec-deployment_environment}
 
-Fourteen recruiters use the system on every working day. On average, about ten new applications a day reach each of them, and in September and October almost three times as many [@scr-assumptions]. The vacancies are written in four languages, and files arrive in many more.
+Fourteen recruiters use the system on every working day. On average, about ten new applications a day reach each of them, and in September and October almost three times as many [@scr-assumptions]. The vacancies are written in four languages, two of them still without a test (@sec-languages), and files arrive in many more.
 
 **Is there time to read every file?** Reading one takes about five minutes [@scr-assumptions]. For 31,000 files this is about 2,600 hours a year, or 185 hours per recruiter. On average, it can be done. In the two strong months a recruiter would need more than two hours a day for reading alone. The head of recruiting has therefore reserved two temporary readers for September and October. They receive the same training.
 
@@ -150,6 +152,10 @@ Severity is judged from the position of the person. On a scale of money, one wro
 <!-- impact-matrix -->
 
 <!-- impact-table -->
+
+## Two languages are not tested {#sec-languages}
+
+Our vacancies are written in four languages, and about one application in ten answers a vacancy in the two smaller ones. The 2,400 files contain too few of them for a result by language [@scr-assumptions]. Nothing in tests T-1 and T-2 may be read as a statement about these applicants. Until 300 more files have been judged by recruiters who speak the two languages, the function stays off for these vacancies and their files are read in the order of arrival. The date is 26 February 2027, and control F-01 stays "partial" until then. If one of the two languages shows a ratio below 0.80 or a weaker lowest group, it stays without groups.
 
 ## What the ratio does and does not prove {#sec-ratio}
 
@@ -209,7 +215,7 @@ Research on policies that prescribe human oversight has found that people are of
 
 : Five conditions for oversight [@scr-handbook-14-4] {#tbl-oversight}
 
-Three limits remain. First, the group is visible in the list before the file is open, because the suite cannot hide it. Our principle asks for the opposite order. The board granted exception AIX-04 for six months [@scr-assumptions]. Second, the suite cannot switch itself off when a value is exceeded. Three people can do it by hand, under exception AIX-05. Third, we expect that recruiters will agree with the groups too easily, and we have not measured it [@scr-handbook-13-6].
+Three limits of oversight remain. First, the group is visible in the list before the file is open, because the suite cannot hide it. Our principle asks for the opposite order. The board granted exception AIX-04 for six months [@scr-assumptions]. Second, the suite cannot switch itself off when a value is exceeded. Three people can do it by hand, under exception AIX-05. Third, we expect that recruiters will agree with the groups too easily, and we have not measured it [@scr-handbook-13-6].
 
 # Measures, Governance and Complaints {#sec-measures}
 
@@ -249,7 +255,7 @@ The high-risk duties of the AI Act start on 2 December 2027, two weeks after the
 | The lowest group is mostly right | Suitable people in the monthly sample of 60 | More than 5 | More than 8, or more than 16 in a quarter |
 | Nobody waits because of a group | Age of the oldest unread file, in working days | More than 10 | More than 15 |
 | The answer is quick | Days to the first answer, each month | More than 12 | None |
-| Files are readable | Share sent to a recruiter without a group | More than 8% | None |
+| Files are readable | Share sent to a recruiter without a group, vacancies in untested languages apart | More than 8% | None |
 | A person decides on every refusal | Procedure RP-7; recruiters confirm it each quarter | Any exception | Any systematic exception |
 
 : Assumptions, measures and values [@scr-assumptions] {#tbl-monitoring}

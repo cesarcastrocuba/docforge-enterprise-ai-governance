@@ -48,8 +48,8 @@ assumptions:
     why: "The handbook asks for two levels and gives four fifths as a familiar signal."
     status: proposed
   - id: control-names
-    value: "Names, numbers, states, evidence and owners of the 31 controls and three modules; seven states lowered by the specialist; four languages of vacancies, two of them tested, 300 more files; three controls performed automatically in the suite; definition of fairness; yearly test with 600 files"
-    used_in: [control-matrix]
+    value: "Names, numbers, states, evidence and owners of the 31 controls and three modules; seven states lowered by the specialist; four languages of vacancies, two of them tested, the other two with about one application in ten and without groups until 26 February 2027, 300 more files; three controls performed automatically in the suite; definition of fairness; yearly test with 600 files"
+    used_in: [case, ai-impact-assessment, adr, control-matrix, risk-register]
     why: "The handbook gives 4, 17 and 31 controls, twelve automatic ones on the platform and examples by subject."
     status: proposed
   - id: exceptions
@@ -63,7 +63,7 @@ assumptions:
     why: "The handbook gives four findings of the assessment and no register."
     status: proposed
   - id: group-refusal
-    value: "The function for refusing several files is known, left available for withdrawn vacancies and forbidden by procedure RP-7; the share of opened files is in the log and missing in the report"
+    value: "The function for refusing several files is known, left available for withdrawn vacancies and forbidden by procedure RP-7; the share of opened files is in the log and missing in the report; conclusion of the data protection officer of August 2027 on Article 22, as in the case on the first store agents"
     used_in: [case, ai-impact-assessment, adr, control-matrix, risk-register]
     why: "The handbook says that the system had always permitted it and that nobody had reported the figure; the documents show how this could be known and still be overlooked."
     status: proposed

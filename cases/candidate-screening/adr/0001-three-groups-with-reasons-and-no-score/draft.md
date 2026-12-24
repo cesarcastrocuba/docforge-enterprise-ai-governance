@@ -29,7 +29,7 @@ Quillmere receives about 31,000 applications a year for stores and logistics, an
 
 In which form, if any, may the system's opinion reach the person who decides? The form matters more than the quality of the model. A number, an order and a colour each tell a tired person where to stop reading.
 
-The decision covers applications for stores and logistics. Office positions and internal applications stay without the system.
+The decision covers applications for stores and logistics. Office positions and internal applications stay without the system. Vacancies in two of our four languages stay without it until their test is complete, by 26 February 2027.
 
 <!-- standards -->
 
@@ -76,6 +76,7 @@ The board approved the use until 19 November 2027, with a notice, a human decisi
 - Bad, because three groups lose information. Two people at the border of a group may be almost equal, and the recruiter does not learn it.
 - Bad, because three groups are still an order, only a coarser one. Whoever is read last may find the vacancy filled. No file may therefore wait for more than 15 working days.
 - Bad, because the lowest group carries a message of its own. In the test, 46 of its 840 files were suitable [@scr-assumptions].
+- Bad, because the test gives no result for two of the four languages of our vacancies. The function is switched on per vacancy, and it stays off for these two until 300 more files have been judged [@scr-assumptions].
 - Bad, because the group is visible in the list before the file is open. Exception AIX-04 allows this for six months.
 
 ## Confirmation {#sec-confirmation}
@@ -118,4 +119,4 @@ This is our fallback. If the ratio between groups falls below the stop value, th
 
 The impact assessment AIIA-007 holds the evidence, the control matrix the state of the 31 controls and the risk register the open points. The board will look at this decision again when the approval ends, when the supplier can hide the group until a file is open, or when the monthly sample finds more than eight suitable people among sixty.
 
-The decision would be different for ten applications a week. There, a person who reads is faster than any system that must be watched.
+The decision would be different for ten applications a week, which one person reads in an hour.

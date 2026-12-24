@@ -114,6 +114,8 @@ scores of the risks are illustrative; `assumptions.yaml` lists them.
 
 ## Trade-offs accepted
 
+- Vacancies in two of the four languages start without groups, because the test holds too few of their
+  files *(assumed)*. Their applicants gain no time before the end of February.
 - Three groups lose information that a score would show. The board preferred a coarse result that a
   person can contest *(handbook 13.6)*.
 - The recruiters read every file, also in the lowest group. This gives back part of the time that the
@@ -138,7 +140,11 @@ scores of the risks are illustrative; `assumptions.yaml` lists them.
   group. The board, which had promised nothing, extended them by six months, because every
   figure looked good *(assumed)*. It asked for no new figure.
 - **What was done.** The group refusal was stopped on the same day. Of 640 applications examined
-  again, 41 led to an invitation and 17 people were hired. Files of the lowest group now appear at
+  again, 41 led to an invitation and 17 people were hired. The other 1,760 people received a letter that
+  explained the error and offered a review by a person for open positions *(handbook 13.6)*. The data
+  protection officer concluded that the refusals had been automated decisions under Article 22 of the
+  GDPR *(result assumed)*. The report to the board in *The first store agents* shows how the board of
+  directors learned of it. Files of the lowest group now appear at
   random between the others, without a label. The share of opened files is measured every week, and
   below 90% the function switches itself off *(handbook 13.6)*.
 - **A rule for every approval.** An assumption on which an approval rests must have a measurement on
