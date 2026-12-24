@@ -69,7 +69,7 @@ The board of directors agreed five statements with the strategy. The AI governan
 | What may go wrong | Statement |
 | :--- | :--- |
 | Harm to people | No AI system decides alone on hiring, dismissal or access to credit |
-| Wrong information to customers | Wrong answers on a policy stay below 0.5% of the daily sample per topic, or the topic goes to a person |
+| Wrong information to customers | Wrong answers on a policy stay below 0.5% of the sampled answers per topic over the last four weeks, or the topic goes to a person |
 | Loss of confidential data | No personal data to a model without an approved contract |
 | Financial loss | An agent may commit us to at most 20 euros per case and 5,000 euros a day |
 | Missed opportunity | Up to 15% of the AI budget goes to experiments that are allowed to fail |

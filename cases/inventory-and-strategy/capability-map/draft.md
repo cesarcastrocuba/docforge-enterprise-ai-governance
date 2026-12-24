@@ -137,7 +137,7 @@ Sourcing, data and knowledge, evaluation, and monitoring lost two levels each. T
 
 | Waiting use | Waits for | Why it cannot go around it |
 | :--- | :--- | :--- |
-| Order assistant, topic returns | Data and knowledge; evaluation | It would quote whichever return policy it finds. Its test set covers returns but not refunds, and nobody has signed a threshold |
+| Order assistant, topic returns | Data and knowledge; evaluation | It would quote whichever return policy it finds. Its returns and refunds questions were judged on contradictory policies, and the owner has not yet signed the release threshold |
 | Agent copilot | Monitoring and incidents | A wrong suggestion reaches a customer through a person, and no agreed route says who switches it off |
 | Call summaries from a supplier | Sourcing | The contract does not say what the supplier may do with the recordings |
 | Product texts | Evaluation | Nobody has defined a usable text, so every reviewer decides anew |
@@ -156,7 +156,7 @@ The sample is small. Nine of 47 uses can miss a weakness that only a tenth would
 
 # Application Mapping {#sec-application_mapping}
 
-The last column of the generated table lists the tools in use today. It shows two gaps that no purchase closes by itself. Evaluation runs on spreadsheets, which is acceptable for one team and useless for release decisions across teams. Policy knowledge sits on the intranet, where search returns the most visited document and not the valid one.
+The last column of the generated table lists the tools in use today. It shows two gaps that no purchase closes by itself. Evaluation ran on spreadsheets in the uses we reviewed, which is acceptable for one team and useless for release decisions across teams. The evaluation service of the portfolio roadmap is being built this quarter, and none of the nine uses is on it yet. Policy knowledge sits on the intranet, where search returns the most visited document and not the valid one.
 
 We looked for a third gap and did not find it. A tool for the inventory was offered by two suppliers this autumn. The architecture repository does the work for 47 uses, and the capability is at its target.
 
@@ -211,6 +211,8 @@ items:
 | Gateway for customer-facing uses | No customer-facing use calls a model with its own key | Agent copilot |
 | AI incident route for all uses | A wrong answer reported on a Saturday reaches a person who can switch the use off | Agent copilot |
 | Training for supervisors | A team leader can say when to overrule a suggestion, with an example | Agent copilot |
+| Feature store, second increment of data and knowledge | The fresh-food forecast and the store order proposals read the same calculated inputs, and neither team keeps its own copy | Data science lead |
+| Yearly sample by internal audit | Audit has followed three released uses from the register entry to the evidence and reported what was missing | Chief risk officer |
 
 : How we will know that an increment works {#tbl-increments}
 

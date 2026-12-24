@@ -44,7 +44,7 @@
   concerns: "Two high-risk uses in the human resources suite; applicants treated fairly."
 
 - name: "Works council"
-  power: "low"
+  power: "high"
   interest: "high"
   concerns: "No system that ranks or measures employees without their knowledge."
 

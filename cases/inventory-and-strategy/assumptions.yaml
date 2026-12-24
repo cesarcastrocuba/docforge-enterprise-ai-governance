@@ -26,9 +26,9 @@ assumptions:
     why: "The handbook says two of the four red lines came from the law and does not name them; both are prohibited practices of Article 5 of the AI Act."
     status: proposed
   - id: appetite-values
-    value: "Agent commitments up to 20 euros per case and 5,000 euros a day; wrong-policy answers below 0.5% of a daily sample"
+    value: "Agent commitments up to 20 euros per case and 5,000 euros a day; wrong-policy answers below 0.5% of the sampled answers per topic, measured over the last four weeks"
     used_in: [principles]
-    why: "The handbook gives the form of the five risk appetite statements, not the retailer's values. The 0.5% is the threshold of the generative AI case in the enterprise architecture examples; the 20 euros are the refund limit of the order assistant in Section 7.6 of the handbook; the daily total is illustrative."
+    why: "The handbook gives the form of the five risk appetite statements, not the retailer's values. The 0.5% is the threshold of the generative AI case in the enterprise architecture examples, which applies it to the whole sample of 400 conversations a day; a single topic has too few answers a day for it, so the principle adds up four weeks; the 20 euros are the refund limit of the order assistant in Section 7.6 of the handbook; the daily total is illustrative."
     status: proposed
   - id: principle-usage
     value: "24 portfolio and board decisions logged from October 2025 to February 2026: owner cited 9 times, data purpose 6, measured before release 5, people decide 2, customers know 2, own the evaluation 0, sustainable use 0; what each citation changed; the four recorded conflicts, their deciders and the one-day automatic refusal; ten working days to answer a report"
