@@ -1,0 +1,99 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: inventory-and-strategy
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, as in the enterprise architecture cases"
+    used_in: [case, arch-vision, principles, capability-map, deck]
+    why: "The cases of every repository share one enterprise; its profile is listed in cases/stock-visibility/assumptions.yaml of docforge-enterprise-architecture."
+    status: proposed
+  - id: calendar
+    value: "Request of the executive committee on 2 June 2025; scope and first register on 11 July 2025; ranking feature found on 8 August 2025; register by use complete on 5 September 2025; strategy approved on 12 September 2025; risk appetite and own red lines agreed by the board of directors on 19 September 2025; AI governance board first meets on 26 September 2025; capability review from 10 November to 12 December 2025; evaluation level corrected in August 2026; first-year report on 25 September 2026"
+    used_in: [case, arch-vision, principles, capability-map, deck]
+    why: "The handbook gives durations (six weeks, four weeks later, seven weeks, two months after, five weeks, eight months later), not dates. The dates respect them and the AI inventory of June to September 2025 in the enterprise architecture examples."
+    status: proposed
+  - id: principles-wording
+    value: "The seven principles' names, statements and implications, except the four the handbook quotes: people decide about people; customers know; data stays within its purpose; we use AI sustainably"
+    used_in: [principles, arch-vision]
+    why: "The handbook says the retailer adopted seven principles and quotes four of them."
+    status: proposed
+  - id: legal-red-lines
+    value: "The two red lines taken from the law: manipulation and exploitation of vulnerable people; building face databases and sorting people by sensitive traits from biometric data"
+    used_in: [principles, arch-vision]
+    why: "The handbook says two of the four red lines came from the law and does not name them; both are prohibited practices of Article 5 of the AI Act."
+    status: proposed
+  - id: appetite-values
+    value: "Agent commitments up to 20 euros per case and 5,000 euros a day; wrong-policy answers below 0.5% of a daily sample"
+    used_in: [principles]
+    why: "The handbook gives the form of the five risk appetite statements, not the retailer's values. The 0.5% is the threshold of the generative AI case in the enterprise architecture examples; the 20 euros are the refund limit of the order assistant in Section 7.6 of the handbook; the daily total is illustrative."
+    status: proposed
+  - id: principle-usage
+    value: "24 portfolio and board decisions logged from October 2025 to February 2026: owner cited 9 times, data purpose 6, measured before release 5, people decide 2, customers know 2, own the evaluation 0, sustainable use 0; what each citation changed; the four recorded conflicts, their deciders and the one-day automatic refusal; ten working days to answer a report"
+    used_in: [principles]
+    why: "The handbook recommends a yearly count and says that two principles had no control; the counts are illustrative."
+    status: proposed
+  - id: exceptions
+    value: "The three example exceptions and their dates"
+    used_in: [principles]
+    why: "The handbook describes the exception route, not the register's entries."
+    status: proposed
+  - id: mood-score-detail
+    value: "The supplier's mood score also rated the agents' voices"
+    used_in: [principles]
+    why: "The handbook tells the story of the customer mood score; the detail shows where the retailer's own line and the law meet."
+    status: proposed
+  - id: vision-kpis
+    value: "Order contacts solved without staff from 0 to one third; forecast error in fresh food from 22% to 15%; hours per product launch from 14 to 9; active pilots from 26 to at most 12; focus capabilities at 60% of the AI budget"
+    used_in: [arch-vision, case]
+    why: "The handbook names the three outcome measures without values for this moment. The 22% and 15% are the planners' and the model's errors in the companion AI Systems Architecture Handbook; the others are illustrative."
+    status: proposed
+  - id: review-targets
+    value: "At most one funded use waiting and a median of 20 weeks to first release by June 2026"
+    used_in: [case, capability-map, deck]
+    why: "The handbook gives the baselines and the results, not the targets."
+    status: proposed
+  - id: foundation-split
+    value: "Foundation budget of 0.75 million euros a year (25% of 3.0 million), 1.1 million over 18 months; 0.24 million moved from a second model platform to evaluation (0.15) and policy owners (0.09)"
+    used_in: [capability-map, deck]
+    why: "The handbook gives the 25% share and says money moved from a second platform to evaluation and policy owners, not the amounts."
+    status: proposed
+  - id: reviewed-uses
+    value: "The names of the nine reviewed uses; which three capabilities are rules without a build; the owners of the capabilities where the handbook gives only the unit"
+    used_in: [capability-map]
+    why: "The handbook gives the number of uses by tier (two high-risk, four elevated, three minimal), the waves and the homes."
+    status: proposed
+  - id: review-findings
+    value: "The findings per capability in the capability map, except evaluation; the incident definition and switch as a launch condition due on 13 February 2026, as in the generative AI case; the manual reading of 50 copilot suggestions a day; calendar of the three waves"
+    used_in: [capability-map]
+    why: "The handbook gives the levels, the evaluation finding, the first increments and the content of the waves."
+    status: proposed
+  - id: use-still-waiting
+    value: "The one use that still waited in June 2026 was product texts, released for clothing only"
+    used_in: [deck]
+    why: "The handbook gives the number (from four to one), not which use; its Section 4.3 tells that clothing texts were usable and electronics texts were not."
+    status: proposed
+  - id: first-year-results
+    value: "Forecast error in fresh food at 17% in the pilot stores and 10 hours per product launch in clothing by September 2026; 34% of order contacts and the 214 customers of March 2026 as in the generative AI case of the enterprise architecture examples"
+    used_in: [deck]
+    why: "The strategy promised these three measures. The first two values are illustrative and stay above target."
+    status: proposed
+  - id: vision-details
+    value: "The stakeholders' concerns; no AI work before spring for the teams that integrate the acquired stores"
+    used_in: [arch-vision]
+    why: "The handbook says that twelve interviews were held and that the acquisition absorbs attention, without detail."
+    status: proposed
+  - id: outside-check
+    value: "Internal audit's check of the register with 30 contracts and one week of network records, which found one missing use"
+    used_in: [capability-map]
+    why: "The review was led by the owner of the register; an independent check is what an auditor would ask for."
+    status: proposed
+  - id: second-year
+    value: "Expert time of four hours a week for ten weeks per elevated use; test sets reread and two internal assistants released again; level 4 in evaluation moved from June to December 2027"
+    used_in: [deck]
+    why: "The handbook gives the corrected level and the new definition of level 3, not the plan that followed. The four hours for ten weeks are its example of released expert time (Section 3.3)."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [arch-vision, principles, capability-map, deck]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed

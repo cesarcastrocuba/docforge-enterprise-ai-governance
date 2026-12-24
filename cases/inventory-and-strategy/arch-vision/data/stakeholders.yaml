@@ -1,0 +1,59 @@
+- name: "Chief operating officer (sponsor)"
+  power: "high"
+  interest: "high"
+  concerns: "One page the business can own; no request beyond the existing change budget in the first year."
+
+- name: "Chief risk officer"
+  power: "high"
+  interest: "high"
+  concerns: "No use outside the register; law and harm to people settled before a launch."
+
+- name: "Chief executive and board"
+  power: "high"
+  interest: "low"
+  concerns: "The three strategic goals; no surprise about AI in the press."
+
+- name: "Finance director"
+  power: "high"
+  interest: "low"
+  concerns: "What each euro of the AI budget replaces or earns; when a pilot ends."
+
+- name: "Head of customer operations"
+  power: "high"
+  interest: "high"
+  concerns: "Owns the order assistant; fewer repeated questions; answers that the company can stand by."
+
+- name: "Supply chain director"
+  power: "high"
+  interest: "high"
+  concerns: "Forecasts that planners trust; no new tool while the acquisition is integrated."
+
+- name: "Merchandise director"
+  power: "low"
+  interest: "high"
+  concerns: "Hours per product launch; texts that are correct for technical products."
+
+- name: "Marketing director"
+  power: "low"
+  interest: "high"
+  concerns: "A shopping assistant, which this vision makes wait."
+
+- name: "Human resources director"
+  power: "low"
+  interest: "high"
+  concerns: "Two high-risk uses in the human resources suite; applicants treated fairly."
+
+- name: "Works council"
+  power: "low"
+  interest: "high"
+  concerns: "No system that ranks or measures employees without their knowledge."
+
+- name: "Department heads outside the focus"
+  power: "low"
+  interest: "low"
+  concerns: "Why their idea is not funded, and what their people may use instead."
+
+- name: "Suppliers of business suites"
+  power: "low"
+  interest: "low"
+  concerns: "Whether new AI features may be activated, and with how much notice."
