@@ -37,7 +37,7 @@ document_control:
 
 **Go, with conditions, for step 1: 28 stores on 31 August 2026.** The five steps after it are not approved today. Each one needs the same three answers again, and any of them can stop the introduction.
 
-The store assistant answers questions of store staff about returns, promotions, food safety and cash handling. These four topics cause 70% of the 5,200 calls that regional offices receive every month [@wrk-handbook-8-6]. In the pilot, 92% of the sampled answers were correct, and every topic passed its own threshold.
+The store assistant answers questions of store staff about returns, promotions, food safety and cash handling. These four topics cause 70% of the 5,200 calls that regional offices receive every month [@crew-handbook-8-6]. In the pilot, 92% of the sampled answers were correct, and every topic passed its own threshold.
 
 Three things are not finished. Forty-five rules that stores asked for are still missing from the manuals. The quality in the rarest languages is exactly at the limit, on a small sample. And the regional managers will be trained only in the new year.
 
@@ -47,15 +47,15 @@ Three things are not finished. Forty-five rules that stores asked for are still 
 
 | | |
 | :--- | :--- |
-| **For whom** | About 7,200 employees in 180 stores, many of them part-time or in the evening [@wrk-handbook-8-6] |
-| **On what** | About six shared handheld devices per store; no personal account [@wrk-handbook-8-6] |
-| **In which languages** | The language of the question; 23 first languages are spoken in the stores [@wrk-handbook-8-6] |
-| **From which source** | Operating rules, 1,900 pages, of which four topics are open [@wrk-handbook-8-6] |
+| **For whom** | About 7,200 employees in 180 stores, many of them part-time or in the evening [@crew-handbook-8-6] |
+| **On what** | About six shared handheld devices per store; no personal account [@crew-handbook-8-6] |
+| **In which languages** | The language of the question; 23 first languages are spoken in the stores [@crew-handbook-8-6] |
+| **From which source** | Operating rules, 1,900 pages, of which four topics are open [@crew-handbook-8-6] |
 | **Never** | Allergens from the text of a manual; questions about customers or colleagues; any decision |
 
 : The service in five lines {#tbl-service}
 
-Every answer shows its source. It states the rule in the official language as well, so that a supervisor can check it [@wrk-handbook-8-6]. The assistant informs, and it never acts. The franchise stores are not part of this review.
+Every answer shows its source. It states the rule in the official language as well, so that a supervisor can check it [@crew-handbook-8-6]. The assistant informs, and it never acts. The franchise stores are not part of this review.
 
 # Review Method {#sec-review_method}
 
@@ -63,7 +63,7 @@ The panel met on 26 and 28 August. It read the results of the pilot, asked four 
 
 ## The pilot {#sec-pilot}
 
-Twelve stores took part from 6 July. Six had volunteered, and six had been drawn by lot [@wrk-handbook-8-6]. The panel asked for the difference between the two groups, since volunteers prove little.
+Twelve stores took part from 6 July. Six had volunteered, and six had been drawn by lot [@crew-handbook-8-6]. The panel asked for the difference between the two groups, since volunteers prove little.
 
 | Results of the pilot | Volunteers | Drawn by lot | Both |
 | :--- | ---: | ---: | ---: |
@@ -74,13 +74,13 @@ Twelve stores took part from 6 July. Six had volunteered, and six had been drawn
 
 : Pilot results by group {#tbl-pilot}
 
-The 14% is the finding that changed the plan [@wrk-handbook-8-6]. The rest of the table comes from the pilot report [@wrk-assumptions]. For the later steps we count on the second column and not on the third.
+The 14% is the finding that changed the plan [@crew-handbook-8-6]. The rest of the table comes from the pilot report [@crew-assumptions]. For the later steps we count on the second column and not on the third.
 
 ## The error that the average hid {#sec-languages}
 
-After five weeks, the sample showed 93% correct answers, and three stores had almost stopped asking. One visit explained it. An employee had asked in Romanian, received a fluent answer and found that it said the opposite of the rule. In 36% of the questions, staff use a language other than the official one. For those, the small model was right in 74% of the cases [@wrk-systems-4-6].
+After five weeks, the sample showed 93% correct answers, and three stores had almost stopped asking. One visit explained it. An employee had asked in Romanian, received a fluent answer and found that it said the opposite of the rule. In 36% of the questions, staff use a language other than the official one. For those, the small model was right in 74% of the cases [@crew-systems-4-6].
 
-The assessors had not hidden this. They had marked answers that they could not read as "not assessable", and nobody had looked at that column. The pilot was extended by three weeks. Questions in other languages now go to a larger model, and for the eleven rarest ones the assistant shows the official rule with a simple translation of its key sentence. The result is 92% overall and 90% in the weakest group [@wrk-systems-4-6].
+The assessors had not hidden this. They had marked answers that they could not read as "not assessable", and nobody had looked at that column. The pilot was extended by three weeks. Questions in other languages now go to a larger model, and for the eleven rarest ones the assistant shows the official rule with a simple translation of its key sentence. The result is 92% overall and 90% in the weakest group [@crew-systems-4-6].
 
 Since then, each report begins with the weakest group and with the number of answers nobody assessed.
 
@@ -88,9 +88,9 @@ Since then, each report begins with the weakest group and with the number of ans
 
 <!-- readiness-summary -->
 
-Performance passes per topic, which matters more than the average. The thresholds follow the cost of an error: 88% for promotions, 90% for returns and for cash, and 97% for food safety with no dangerous answer [@wrk-systems-2-6]. Food safety is only about one question in nine. The general sample would contain some 44 of them, too few to prove 97%. The food safety specialist therefore assessed 400 more, and 392 were correct [@wrk-assumptions].
+Performance passes per topic, which matters more than the average. The thresholds follow the cost of an error: 88% for promotions, 90% for returns and for cash, and 97% for food safety with no dangerous answer [@crew-systems-2-6]. Food safety is only about one question in nine. The general sample would contain some 44 of them, too few to prove 97%. The food safety specialist therefore assessed 400 more, and 392 were correct [@crew-assumptions].
 
-Cost is the pillar with the surprise. At 0.9 cents per question, the technology costs about 30,000 euros a year at full use, half of its budget [@wrk-systems-4-6]. The people cost more: 3,000 hours of training, and 720 hours a month for the contact persons once all stores take part [@wrk-handbook-8-6]. Both are in the budget. A proposal that had shown only the technology would have been wrong by a multiple.
+Cost is the pillar with the surprise. At 0.9 cents per question, the technology costs about 30,000 euros a year at full use, half of its budget [@crew-systems-4-6]. The people cost more: 3,000 hours of training, and 720 hours a month for the contact persons once all stores take part [@crew-handbook-8-6]. Both are in the budget. A proposal that had shown only the technology would have been wrong by a multiple.
 
 # Open Items and Conditions {#sec-open_items}
 
@@ -120,7 +120,7 @@ items:
   - {label: "9 November", text: "Step 6: 180, before the peak"}
 ```
 
-Each step mixes regions, sizes and languages, and the stores that still wait serve as comparison [@wrk-handbook-8-6]. The next step begins only if all three sentences are true [@wrk-handbook-8-6]:
+Each step mixes regions, sizes and languages, and the stores that still wait serve as comparison [@crew-handbook-8-6]. The next step begins only if all three sentences are true [@crew-handbook-8-6]:
 
 - At least 90% of the sampled answers are correct, and every topic passes its threshold.
 - No serious error is open.

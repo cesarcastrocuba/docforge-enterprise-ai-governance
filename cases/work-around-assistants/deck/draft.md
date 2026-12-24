@@ -37,7 +37,7 @@ Kicker: Four months after the redesign
 | Queues for agents | 6 | 2 |
 | Minutes per contact | 6 | 9 |
 
-Source: [@wrk-handbook-7-6]
+Source: [@crew-handbook-7-6]
 
 Note:
 From March to June we had the assistant and the old process. Refunds still took four days. The improvement came in July with the new flow. The last line looks like a decline and is the opposite: the easy cases are gone, so the average case is harder. That is why we abolished the six-minute target before we started.
@@ -62,7 +62,7 @@ Kicker: What the people received
 - One easy case in twenty is kept for them
 - A colleague sits beside them
 
-Source: [@wrk-assumptions]
+Source: [@crew-assumptions]
 
 Note:
 Satisfaction among agents rose slightly in the yearly survey, and fewer people want to leave the team. We do not claim that the assistant caused this. The end of the clock probably did more.
@@ -92,7 +92,7 @@ items:
   - {label: "9 November", text: "All 180 stores"}
 ```
 
-Source: [@wrk-handbook-8-6]
+Source: [@crew-handbook-8-6]
 
 Note:
 The next step began only when nine of ten sampled answers were correct, no serious error was open and the contact persons agreed. We held step 3 for two days until the last of 86 missing rules was signed. The stores had asked questions that our manuals had never answered.
@@ -117,7 +117,7 @@ Kicker: First four weeks with all stores
 | Weakest language group | Not measured | 91% |
 | Employees using it in three of four weeks | 0% | 49% |
 
-Source: [@wrk-assumptions]
+Source: [@crew-assumptions]
 
 Note:
 Four weeks are early, so read these as a direction. Two points more than the telephone is a small gain; the large ones are the minutes and the hours of the day. Calls are down by 33%, just short of the third we promised within six months. The weakest group stands in the table because our first average hid it. The 49% is an average with a hole in it, and the next part explains the hole.
@@ -140,7 +140,7 @@ Kicker: Step 4, one region, October
 | With the shift plan, it showed who had asked how often | No names in the log |
 | The ranking went to the stores as encouragement | Results for groups only |
 
-Source: [@wrk-handbook-8-6]
+Source: [@crew-handbook-8-6]
 
 Note:
 The assistant and its answers had not changed. Nobody had touched its log either. The device team had other data, and we had not thought of it. Employees at the bottom felt exposed, and those at the top were asked why they knew so little. The works council had asked in August for the managers' training before the first step. We had moved it to the new year.
@@ -163,7 +163,7 @@ Kicker: What we did, and what remains
 - Use in the region back at 41%
 - Two stores hardly recovered
 
-Source: [@wrk-assumptions]
+Source: [@crew-assumptions]
 
 Note:
 The rule now covers every source of data from which use can be derived, and not only the assistant's own log. We ask you to confirm it for the whole company, because the next case will not be a store.
@@ -192,7 +192,7 @@ items:
   - {value: "30,000 €", label: Technology, text: "Every year"}
 ```
 
-Source: [@wrk-assumptions]
+Source: [@crew-assumptions]
 
 Note:
 At 22 euros an hour, the contact persons cost about 190,000 euros a year and the saved time is worth about 160,000. The technology costs 30,000, half of its budget. In hours alone, the support costs more than the calls it saves. That was right during the introduction: the contact persons found most of the errors. It should not stay so. The benefit that we do not count in hours is the correct answer in the evening, when nobody could be called.
@@ -214,7 +214,7 @@ Kicker: What we ask you to decide
 ## Confirm
 - No assessment of a person from any data that shows use of AI
 
-Source: [@wrk-assumptions]
+Source: [@crew-assumptions]
 
 Note:
 Last week you decided that 60% of the released time in customer service reduces seasonal hiring in the 2027 staffing plan, and that 40% shortens waiting times. We carry that decision, and the works council heard it from us. One number is still missing: how many agents we need if the assistant is unavailable on a peak day. We ask you not to apply the cut before it is known. The second decision releases 360 hours a month. We ask for it only from April, because January and February bring the returns season. If you confirm the third point today, it goes into the policy and the device team, the planning system and the office tools follow the same rule.

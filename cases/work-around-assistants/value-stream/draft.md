@@ -37,13 +37,13 @@ document_control:
 
 # Value Stream Overview {#sec-overview}
 
-The order assistant went live on 2 March 2026 in front of the old process. It answered well. Behind it, nothing had changed: six queues, three approval steps for a refund and a target of six minutes per contact [@wrk-handbook-7-6]. A customer who wanted money back now had a pleasant conversation and then waited four days, as before.
+The order assistant went live on 2 March 2026 in front of the old process. It answered well. Behind it, nothing had changed: six queues, three approval steps for a refund and a target of six minutes per contact [@crew-handbook-7-6]. A customer who wanted money back now had a pleasant conversation and then waited four days, as before.
 
-The chief operating officer asked for a redesign of the flow within ten weeks and without additional staff [@wrk-handbook-7-6]. This document describes the result. It starts with a sentence that all participants signed on the first day:
+The chief operating officer asked for a redesign of the flow within ten weeks and without additional staff [@crew-handbook-7-6]. This document describes the result. It starts with a sentence that all participants signed on the first day:
 
 > The customer knows where the order is, or the problem is solved, in a single contact.
 
-About 230 agents answer the contacts of this stream, 600,000 a year before the redesign [@wrk-handbook-7-6]. Two of its characteristics matter for what follows. Most contacts are simple questions, and most of the work lies in the few that are not.
+About 230 agents answer the contacts of this stream, 600,000 a year before the redesign [@crew-handbook-7-6]. Two of its characteristics matter for what follows. Most contacts are simple questions, and most of the work lies in the few that are not.
 
 <!-- standards -->
 
@@ -59,7 +59,7 @@ Five stages lead from a broken promise to a cause that has an owner. The first h
 
 ## Each reason gets the simplest treatment {#sec-reasons}
 
-The group sorted the contacts by reason and gave each the simplest solution that ends the problem [@wrk-handbook-7-6].
+The group sorted the contacts by reason and gave each the simplest solution that ends the problem [@crew-handbook-7-6].
 
 | Reason for contact | Share | New treatment | Highest authority of the assistant |
 | :--- | ---: | :--- | :--- |
@@ -69,7 +69,7 @@ The group sorted the contacts by reason and gave each the simplest solution that
 | Damaged or missing item | 10% | A person decides; the assistant collects facts and photos | 3 Acts after approval |
 | Other and sensitive topics | 6% | Straight to a person | None |
 
-: Reasons for contact and their treatment [@wrk-handbook-7-6] {#tbl-reasons}
+: Reasons for contact and their treatment [@crew-handbook-7-6] {#tbl-reasons}
 
 The largest group needs no intelligence. Nearly half of the customers ask where the order is, because we knew about the delay and did not say so. A message solves this better than any conversation.
 
@@ -107,13 +107,13 @@ flows:
   - {from: approve, to: pay}
 ```
 
-Three approval steps became one limit and one weekly sample [@wrk-handbook-7-6]. A second limit of 5,000 euros a day, from the AI principles, stops a mistake that repeats itself. Both limits sit in the payment service. A rule that exists only in the assistant's instructions is a request, and a conversation can talk it out of a request.
+Three approval steps became one limit and one weekly sample [@crew-handbook-7-6]. A second limit of 5,000 euros a day, from the AI principles, stops a mistake that repeats itself. Both limits sit in the payment service. A rule that exists only in the assistant's instructions is a request, and a conversation can talk it out of a request.
 
 # Capability Cross-Mapping {#sec-cross_map}
 
 <!-- capability-cross-map -->
 
-Customer Order Service enables four of the five stages, so the assistant and the agents need the same knowledge. The agents' copilot had the approved policies from its start in March. The redesign added the unwritten exceptions, and both now use one knowledge base, so a customer hears the same answer in every channel [@wrk-handbook-7-6].
+Customer Order Service enables four of the five stages, so the assistant and the agents need the same knowledge. The agents' copilot had the approved policies from its start in March. The redesign added the unwritten exceptions, and both now use one knowledge base, so a customer hears the same answer in every channel [@crew-handbook-7-6].
 
 # Assessment and Opportunities {#sec-assessment}
 
@@ -125,7 +125,7 @@ Customer Order Service enables four of the five stages, so the assistant and the
 | Copilot only | Extend the agents' copilot, in use since March | Accepted by everyone; customers wait as long as before |
 | **Redesigned flow** | Prevent, answer, act within limits, hand over | **Chosen:** 60% of cases need no second step |
 
-: Designs compared in April and May 2026 [@wrk-handbook-7-6] {#tbl-designs}
+: Designs compared in April and May 2026 [@crew-handbook-7-6] {#tbl-designs}
 
 The first design was what we already had. The second was the favourite of the first meeting, because it asked nobody to change a process. Both speed up one step. The refund did not wait for a slow agent. It waited in a queue for a second signature.
 
@@ -140,23 +140,23 @@ The first design was what we already had. The second was the favourite of the fi
 | Customers who needed a second contact | 27% | 16% |
 | Average handling time of an agent | 6 min | 9 min |
 
-: Results of the redesign [@wrk-handbook-7-6] {#tbl-results}
+: Results of the redesign [@crew-handbook-7-6] {#tbl-results}
 
-**The last line is a success.** The easy cases no longer reach the agents, so the average case is harder and takes longer. Under the old target of six minutes, this result would have been reported as a failure: each contact takes 50% longer. The target was abolished before the start and replaced by the third line of the table [@wrk-handbook-7-6].
+**The last line is a success.** The easy cases no longer reach the agents, so the average case is harder and takes longer. Under the old target of six minutes, this result would have been reported as a failure: each contact takes 50% longer. The target was abolished before the start and replaced by the third line of the table [@crew-handbook-7-6].
 
-The 27% and the 16% count customers who had to come back for the same problem, at any time and in any channel. The business case of the assistant reports another figure, 9%, which counts contacts repeated within seven days [@wrk-assumptions]. Both are correct, and they must not appear in the same chart.
+The 27% and the 16% count customers who had to come back for the same problem, at any time and in any channel. The business case of the assistant reports another figure, 9%, which counts contacts repeated within seven days [@crew-assumptions]. Both are correct, and they must not appear in the same chart.
 
-**How a refund can take one day.** About six returns in ten are handed in at a store, where the parcel is scanned at the counter, often on the day of the request. Parcels sent by carrier still take three to five days until the scan. The median therefore describes the store returns, and we report both groups separately from November [@wrk-assumptions].
+**How a refund can take one day.** About six returns in ten are handed in at a store, where the parcel is scanned at the counter, often on the day of the request. Parcels sent by carrier still take three to five days until the scan. The median therefore describes the store returns, and we report both groups separately from November [@crew-assumptions].
 
-**Why the messages came late.** The business case of October 2025 had recommended them at once. The carrier events reached the order system only with the spring release, and nobody had been named to push for them earlier [@wrk-assumptions].
+**Why the messages came late.** The business case of October 2025 had recommended them at once. The carrier events reached the order system only with the spring release, and nobody had been named to push for them earlier [@crew-assumptions].
 
 ## How the limit was raised {#sec-limit}
 
-From July to September an agent approved every refund that the assistant prepared. For 4,000 refunds of up to 20 euros, drawn by lot, the agent first decided without seeing the proposal. Both agreed in 98.6% [@wrk-handbook-7-2]. The head of customer operations then allowed refunds up to 20 euros without approval, from 1 October.
+From July to September an agent approved every refund that the assistant prepared. For 4,000 refunds of up to 20 euros, drawn by lot, the agent first decided without seeing the proposal. Both agreed in 98.6% [@crew-handbook-7-2]. The head of customer operations then allowed refunds up to 20 euros without approval, from 1 October.
 
-The rise was a decision with written conditions, and so is the fall. The limit goes back to zero on the same day if there is an incident, a new model, a new returns policy or a clear change in the type of cases. One supervisor is enough to do it [@wrk-handbook-7-2] [@wrk-assumptions].
+The rise was a decision with written conditions, and so is the fall. The limit goes back to zero on the same day if there is an incident, a new model, a new returns policy or a clear change in the type of cases. One supervisor is enough to do it [@crew-handbook-7-2] [@crew-assumptions].
 
-We looked at the 56 disagreements one by one. In 41 the agent had been more generous than the policy. That is no error of the assistant, and it told the policy owner where the policy is too strict. In the other 15 the assistant had missed a detail in the customer's message, for amounts of 12 euros on average. None met our definition of a serious error [@wrk-assumptions].
+We looked at the 56 disagreements one by one. In 41 the agent had been more generous than the policy. That is no error of the assistant, and it told the policy owner where the policy is too strict. In the other 15 the assistant had missed a detail in the customer's message, for amounts of 12 euros on average. None met our definition of a serious error [@crew-assumptions].
 
 ## What still falls short {#sec-gaps}
 
@@ -166,7 +166,7 @@ We looked at the 56 disagreements one by one. In 41 the agent had been more gene
 | Damaged items need photos twice in one case of six | Understand the Problem | Say at the start which photo is needed | Customer assistant team |
 | Causes are recorded, and buyers do not see them | Close and Learn | Monthly list per supplier | Policy owner for returns |
 
-: Gaps after four months [@wrk-assumptions] {#tbl-gaps}
+: Gaps after four months [@crew-assumptions] {#tbl-gaps}
 
 # Open Questions {#sec-questions}
 
