@@ -117,8 +117,8 @@ samples and the details of the roles are illustrative; `assumptions.yaml` lists 
 
 ## Trade-offs accepted
 
-- Agents take nine minutes per contact and no longer six. The old target would have shown the
-  redesign as a failure, so the target went first *(handbook 7.6)*.
+- Agents take six and a half minutes per order contact and no longer six. The old target would have
+  shown the redesign as a failure, so the target went first *(handbook 7.6)*.
 - The introduction in the stores cost more hours than money, and more hours than the calls it saved in
   the first month *(handbook 8.6; hours saved assumed)*.
 - Volunteers alone would have given a faster and nicer pilot. Half of the stores were drawn by lot
