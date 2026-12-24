@@ -90,7 +90,7 @@ Since then, each report begins with the weakest group and with the number of ans
 
 Performance passes per topic, which matters more than the average. The thresholds follow the cost of an error: 88% for promotions, 90% for returns and for cash, and 97% for food safety with no dangerous answer [@crew-systems-2-6]. Food safety was closed in the pilot, because its temperature tables had to be repaired first. It opens with step 1, eight weeks after the other topics [@crew-systems-6-6]. The pilot sample therefore proves nothing about it. The food safety specialist assessed the answers to 400 questions that pilot stores had asked on this topic, and 392 were correct [@crew-assumptions].
 
-Cost is the pillar with the surprise. At 0.9 cents per question, the technology costs about 30,000 euros a year at full use, half of its budget [@crew-systems-4-6]. The people cost more: 3,000 hours of training, and 720 hours a month for the contact persons once all stores take part [@crew-handbook-8-6]. Both are in the budget. A proposal that had shown only the technology would have been wrong by a multiple.
+Cost is the pillar with the surprise. At 0.9 cents per question, the technology costs about 30,000 euros a year at full use, half of its budget [@crew-systems-4-6]. The people cost more: 3,000 hours of training, and 720 hours a month for the contact persons once all stores take part [@crew-handbook-8-6]. Both are in the budget.
 
 # Open Items and Conditions {#sec-open_items}
 
@@ -98,7 +98,7 @@ Cost is the pillar with the surprise. At 0.9 cents per question, the technology 
 
 The panel attaches three conditions:
 
-1. **OE-03, missing rules.** The gaps do not block steps 1 and 2, because the assistant says so where a rule is missing and the regional office answers. Step 3 does not start before all 86 rules are signed. An assistant that says "I do not know" too often teaches people to stop asking.
+1. **OE-03, missing rules.** The gaps do not block steps 1 and 2, because the assistant says so where a rule is missing and the regional office answers. Step 3 does not start before all 86 rules are signed.
 2. **PE-03, rare languages.** Two hundred more answers are assessed by employees who speak these languages, in paid hours, before step 2. Below 90%, these languages receive only the official text and the offer of a call.
 3. **RE-03, regional offices.** No position in the regional offices is reduced on the basis of this introduction before a decision about 2027 exists.
 
@@ -126,7 +126,7 @@ Each step mixes regions, sizes and languages, and the stores that still wait ser
 - No serious error is open.
 - The contact persons of the last step agree.
 
-The third sentence is unusual, and it is the one that will be tested. A contact person who says no does not need to prove anything.
+A contact person who says no does not need to prove anything.
 
 **Rollback.** A topic can be blocked on all devices in seven minutes. A store can return to the telephone on the same day, because the regional offices keep their staff.
 

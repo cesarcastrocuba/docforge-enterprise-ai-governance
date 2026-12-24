@@ -14,7 +14,7 @@ examples, so the documents of one case are the context of the next.
 
 ## Cases
 
-The cases are being written; this table lists each one as it is merged.
+The repository holds six cases:
 
 | Case | The question | Documents |
 | --- | --- | --- |

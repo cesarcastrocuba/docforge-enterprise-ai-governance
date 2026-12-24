@@ -9,3 +9,4 @@ AI-07,"Invite the store manager who found the loop to the approval of new agents
 AI-09,Add two limits for growth of an article to the mandate of the order agent; verified by refused test orders,prevent,p0,Head of store replenishment,2027-06-04,done,STA-49
 AI-10,"Agree that either owner or the head of store operations stops an agent first and discusses afterwards; verified in the exercise of September with a limit of 30 minutes",mitigate,p1,Head of store operations,2027-06-30,open,STA-50
 AI-08,"Complete the field for the other twelve registered agents and search for pairs that read each other's results; verified by a map of shared data",detect,p1,Enterprise AI architect,2027-07-30,open,STA-48
+AI-11,"Propose a limit for losses by agents to the board of directors, beside the ceiling for orders; verified by a decision in the minutes",mitigate,p2,Chief operating officer,2027-10-15,open,STA-51

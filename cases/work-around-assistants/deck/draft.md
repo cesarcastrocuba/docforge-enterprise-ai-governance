@@ -28,11 +28,11 @@ The easy cases left, and the job changed
 
 <!-- layout: comparison -->
 Kicker: Four months after the redesign
-# Customers wait one day, not four, because refunds no longer queue
+# The median refund takes one day, not four; carrier parcels take longer
 
 | Measure | Before | October 2026 |
 | :--- | :--- | :--- |
-| Return request to refund | 4 days | 1 day {.highlight} |
+| Return request to refund, median (parcels by carrier: longer) | 4 days | 1 day {.highlight} |
 | Customers who needed a second contact | 27% | 16% |
 | Queues for agents | 6 | 2 |
 | Minutes per contact | 6 | 6.5 |
@@ -40,7 +40,7 @@ Kicker: Four months after the redesign
 Source: [@crew-handbook-7-6]
 
 Note:
-From March to June we had the assistant and the old process. Refunds still took four days. The improvement came in July with the new flow. The last line looks like a decline and is the opposite: the short cases are gone, so the average case is harder and takes half a minute longer. That is why we abolished the six-minute target before we started.
+From March to June we had the assistant and the old process. Refunds still took four days. The improvement came in July with the new flow. The one day is a median, and it describes the returns handed in at a store, about six in ten. Parcels sent by carrier still take three to five days until the scan that starts the refund. We have reported the two groups separately since November. The last line looks like a decline and is the opposite: the short cases are gone, so the average case is harder and takes half a minute longer. That is why we abolished the six-minute target before we started.
 
 ---
 
@@ -217,7 +217,7 @@ Kicker: What we ask you to decide
 Source: [@crew-assumptions]
 
 Note:
-Last week you decided that 60% of the released time in customer service reduces seasonal hiring in the 2027 staffing plan, and that 40% shortens waiting times. We carry that decision, and the works council heard it from us. One number is still missing: how many agents we need if the assistant is unavailable on a peak day. We ask you not to apply the cut before it is known. The second decision releases 360 hours a month. We ask for it only from April, because January and February bring the returns season. If you confirm the third point today, it goes into the policy and the device team, the planning system and the office tools follow the same rule.
+Last week the investment committee decided that 60% of the released time in customer service reduces seasonal hiring in the 2027 staffing plan, and that 40% shortens waiting times. We carry that decision, and the works council heard it from us. One number is still missing: how many agents we need if the assistant is unavailable on a peak day. We ask you not to apply the cut before it is known. The second decision releases 360 hours a month. We ask for it only from April, because January and February bring the returns season. If you confirm the third point today, it goes into the policy and the device team, the planning system and the office tools follow the same rule.
 
 ---
 

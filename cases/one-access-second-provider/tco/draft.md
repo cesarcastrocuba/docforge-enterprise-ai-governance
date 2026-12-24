@@ -36,7 +36,7 @@ document_control:
 
 # Executive Summary {#sec-executive_summary}
 
-Provider B for our six critical uses and provider C for two sensitive ones cost **333,000 euros over three years**. B alone accounts for 312,000. The outages that it avoids would cost us about 13,500 euros in the same time [@prov-assumptions]. The calculation is negative, and no assumption that we can support turns it around.
+Provider B for our six critical uses and provider C for two sensitive ones cost **333,000 euros over three years**, undiscounted. B alone accounts for 312,000 of them. Discounted at 3.5%, the present value is about 312,000 euros for both and 292,000 for B. The outages that it avoids would cost us about 13,500 euros in the same time, also undiscounted [@prov-assumptions]. The calculation is negative, and no assumption that we can support turns it around.
 
 We recommend it nevertheless. The finance partner asked that this be said on the first page: **it is insurance with a known price, not an investment.** What the money buys is a customer service that does not stop with one supplier, and the time to say no when that supplier changes its price or its terms.
 
@@ -114,9 +114,9 @@ We count only what we can measure, the additional work when the models are not a
 
 : Value of an avoided outage [@prov-assumptions] {#tbl-outage}
 
-To pay for itself, the alternative would have to avoid about 370 hours of outage a year, an hour of every day. If a provider were that bad, we would leave it. The 15 hours in the table are already cautious, since the first provider was silent for two hours in the first half of 2026 [@prov-assumptions].
+To pay for itself, provider B would have to avoid about 350 hours of outage a year: 312,000 euros over three years are 104,000 a year, at 300 euros an hour. That is almost an hour every day. Provider C is not in this comparison, because the uses of class A can wait and it avoids no outage of the critical ones. The 15 hours in the table are already cautious, since the first provider was silent for two hours in the first half of 2026 [@prov-assumptions].
 
-**What we do not count.** A customer who does not get through before Christmas may not order again. A provider that knows we cannot leave has no reason to negotiate. When a version ends, we can choose the date. The AI governance board weighed these three points, and none of them has a figure in this document. An invented one would have made the result look better and the decision worse.
+**What we do not count.** A customer who does not get through before Christmas may not order again. A provider that knows we cannot leave has no reason to negotiate. When a version ends, we can choose the date. The AI governance board weighed these three points, and none of them has a figure in this document, because we could only have invented one.
 
 # Sensitivity and Risks {#sec-sensitivity_and_risks}
 

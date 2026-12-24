@@ -71,7 +71,9 @@ The group sorted the contacts by reason and gave each the simplest solution that
 
 : Reasons for contact and their treatment [@crew-handbook-7-6] {#tbl-reasons}
 
-The largest group needs no intelligence. Nearly half of the customers ask where the order is, because we knew about the delay and did not say so. A message solves this better than any conversation.
+Nearly half of the customers ask where the order is, because we knew about the delay and did not say so. A message sent in time makes the question unnecessary.
+
+**How this fits the business case.** The case of October 2025 knew two topics, and its gates rest on them. "Order status and delivery", with 55% of the contacts, holds the first and the fourth row of the table. "Returns and refunds", with 45%, holds the other three [@crew-assumptions]. The finer list shows what the two halves had hidden: only 22% of the contacts concern a return, and at least 16% end with a person's decision, however good the assistant becomes. The refunds above 20 euros come on top. They are about two returns in three, or 15% of all contacts, and an agent approves each of them [@crew-assumptions].
 
 ## One return, one conversation {#sec-return}
 
@@ -107,7 +109,7 @@ flows:
   - {from: approve, to: pay}
 ```
 
-Three approval steps became one limit and one weekly sample [@crew-handbook-7-6]. A second limit of 5,000 euros a day, from the AI principles, stops a mistake that repeats itself. Both limits sit in the payment service. A rule that exists only in the assistant's instructions is a request, and a conversation can talk it out of a request.
+Three approval steps became one limit and one weekly sample [@crew-handbook-7-6]. A second limit of 5,000 euros a day, from the AI principles, stops a mistake that repeats itself. Both limits sit in the payment service, because a customer can talk an assistant out of a rule that exists only in its instructions.
 
 # Capability Cross-Mapping {#sec-cross_map}
 
@@ -154,7 +156,7 @@ The 27% and the 16% count customers who had to come back for the same problem, a
 
 From July to September an agent approved every refund that the assistant prepared. For 4,000 refunds of up to 20 euros, drawn by lot, the agent first decided without seeing the proposal. Both agreed in 98.6% [@crew-handbook-7-2]. The head of customer operations then allowed refunds up to 20 euros without approval, from 1 October.
 
-The rise was a decision with written conditions, and so is the fall. The limit goes back to zero on the same day if there is an incident, a new model, a new returns policy or a clear change in the type of cases. One supervisor is enough to do it [@crew-handbook-7-2] [@crew-assumptions].
+The way back is written down too. The limit goes back to zero on the same day if there is an incident, a new model, a new returns policy or a clear change in the type of cases. One supervisor is enough to do it [@crew-handbook-7-2] [@crew-assumptions].
 
 We looked at the 56 disagreements one by one. In 41 the agent had been more generous than the policy. That is no error of the assistant, and it told the policy owner where the policy is too strict. In the other 15 the assistant had missed a detail in the customer's message, for amounts of 12 euros on average. None met our definition of a serious error [@crew-assumptions].
 

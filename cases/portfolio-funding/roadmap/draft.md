@@ -28,7 +28,7 @@ document_control:
     - version: "1.1.0"
       date: "2026-03-13"
       author: "Enterprise AI architect"
-      changes: "Result of wave 1; section on scarce people added after the order assistant came seven weeks late; order of wave 2 changed"
+      changes: "Result of wave 1; section on scarce people added after the order assistant came seven weeks late; order of wave 2 changed; F-03 ends in 2026-Q1; product descriptions for home moved from wave 1 to wave 2"
 ---
 
 # Context and Drivers {#sec-context_and_drivers}
@@ -42,7 +42,7 @@ Four limits decide the order:
 - **The calendar.** The winter peak allows no change in production from mid-November until January [@prt-handbook-6-6]. Teams may build, and nothing goes live.
 - **The foundations.** Uses share a gateway, a policy knowledge base, an evaluation service and forecast data that are only beginning to exist.
 
-A limit on parallel work feels like a brake. It shortens the wait: ten uses that share six specialists spend most of their time waiting for each other [@prt-handbook-6-2].
+A limit on parallel work shortens the wait: ten uses that share six specialists spend most of their time waiting for each other [@prt-handbook-6-2].
 
 <!-- standards -->
 
@@ -59,7 +59,7 @@ After the strategy had been published, every AI proposal waiting anywhere in the
 
 : Where the proposals came from and how far they got [@prt-handbook-5-6] {#tbl-origin}
 
-A supplier's idea had about one chance in six of being funded. An idea found by walking through our own processes had five in six. Next year's search starts there.
+A supplier's idea had about one chance in six of being funded. An idea found by walking through our own processes had five in six, so next year's search starts with the processes.
 
 Thirteen proposals never reached a test. Five problems were solved without AI, three were merged with others, one was refused because it would have set prices for single customers, and four were deferred: two wait for data, one for the platform, and one was returned as incomplete [@prt-handbook-5-6].
 
@@ -82,7 +82,7 @@ The six cost 96,000 euros of the 310,000 spent on all tests [@prt-handbook-5-6].
 
 At the end of the horizon, twelve uses run on four shared foundations. No use has its own access to a model, its own copy of the policies or its own idea of a good answer.
 
-Today's position is different. Eight of the twelve uses need the same model supplier, and seven of them reach it through separate contracts [@prt-handbook-6-2]. A change of terms would mean seven negotiations. We keep the supplier, end the separate contracts, move the traffic to the gateway and test a second model for the order assistant [@prt-handbook-6-2]. That model passed its test before the launch in March [@prt-assumptions]. The dependence remains. It is now a decision with an owner.
+Today's position is different. Eight of the twelve uses need the same model supplier, and they reach it through five separate accesses under three contracts [@prt-handbook-6-2]. A change of terms would mean three negotiations, and no volume counts towards a discount. We keep the supplier, end the separate contracts, move the traffic to the gateway and test a second model for the order assistant [@prt-handbook-6-2]. That model passed its test before the launch in March [@prt-assumptions]. It comes from the same supplier, so the dependence remains, as a decision that the committee has taken knowingly.
 
 Each foundation is built in the size that its first two uses need, and what they do not need is left out [@prt-handbook-6-4]:
 
@@ -95,7 +95,7 @@ Each foundation is built in the size that its first two uses need, and what they
 
 : Foundations and their first two uses [@prt-handbook-6-4] {#tbl-pairs}
 
-The last column was the hard part. The platform team was already building the automatic choice of model. No use needed it. Four uses needed a spending limit, which was planned for later. The two were exchanged, and five weeks later three uses could start [@prt-handbook-6-4].
+The platform team was already building the automatic choice of model. No use needed it. Four uses needed a spending limit, which was planned for later. The two were exchanged, and five weeks later three uses could start [@prt-handbook-6-4].
 
 # Gap Analysis {#sec-gap_analysis}
 
@@ -107,7 +107,7 @@ Two people from different functions scored each use from 1 to 5, three questions
 | :--- | ---: | ---: | :--- | :--- |
 | Order assistant | 4.7 | 3.3 | Delivery is ready, returns are not | 1 and 2 |
 | Fresh-food forecast | 4.7 | 3.7 | Opens the way for order proposals | 1 |
-| Product descriptions | 3.3 | 3.7 | Clothing and home only | 1 |
+| Product descriptions | 3.3 | 3.7 | Clothing first; home needs a second sample | 1 and 2 |
 | Delivery-note matching | 2.7 | 4.7 | Seven weeks of work; garden season in April | 1 |
 | General assistant | 2.3 | 4.7 | Replaces nine tools nobody approved | 1 |
 | Store order proposals | 4.3 | 2.7 | Useless while the forecast is worse than the planner | 2 |
@@ -120,9 +120,9 @@ Two people from different functions scored each use from 1 to 5, three questions
 
 : The twelve uses, scored in November 2025 [@prt-assumptions] {#tbl-scores}
 
-The score starts the discussion and does not end it. Delivery-note matching and contract terms have the same total. The first is worth half as much per year, takes seven weeks and not five months, and is ready for the spring garden season [@prt-handbook-6-1]. It goes first, and the reason stands in the table.
+Delivery-note matching and contract terms have the same total. The first is worth half as much per year, takes seven weeks and not five months, and is ready for the spring garden season [@prt-handbook-6-1]. It goes first.
 
-Risk has no column on purpose. A use inside our red lines gets its tier, and the tier brings controls, time and cost. A high value cannot buy its way past a control [@prt-handbook-6-1].
+Risk has no column on purpose. A use inside our red lines gets its tier, and the tier brings controls, time and cost, whatever its value [@prt-handbook-6-1].
 
 ## Three ways to divide the money {#sec-options}
 
@@ -157,17 +157,17 @@ Only the first wave has firm dates. The second and the third have conditions, be
 type: timeline
 id: fig-waves
 title: "Three waves and what opens each one"
-alt: "Wave 1 is released from 12 January 2026, when the gateway and the evaluation service are available, with the order assistant for deliveries, the fresh-food forecast, product descriptions, delivery-note matching and the general assistant. Wave 2 starts from March 2026, when the returns policies are complete and the forecast error is below target, with returns questions, the copilot, store order proposals, policy search, call summaries and the invoice reader. Wave 3 starts in the second year, when the live stock view covers 60 percent of orders, with substitution suggestions and contract terms."
+alt: "Wave 1 is released from 12 January 2026, when the gateway and the evaluation service are available, with the order assistant for deliveries, the fresh-food forecast, product descriptions, delivery-note matching and the general assistant. Wave 2 starts from March 2026, when the returns policies are complete and the forecast error is below target, with returns questions, the copilot, store order proposals, policy search, call summaries and the invoice reader, and with product descriptions for home. Wave 3 starts in the second year, when the live stock view covers 60 percent of orders, with substitution suggestions and contract terms."
 items:
   - label: "Wave 1: 12 January 2026"
     text: "Five uses. Opens with the gateway and the evaluation service."
   - label: "Wave 2: from March 2026"
-    text: "Six uses. Opens with complete policies and a better forecast."
+    text: "Six uses, and texts for home. Opens with complete policies and a better forecast."
   - label: "Wave 3: second year"
     text: "Two uses. Substitutes open when live stock covers 60% of orders."
 ```
 
-Each wave has one result that somebody outside the project will notice. After the first, a customer can ask about a delivery at any hour. After the second, a store finds its order already proposed. After the third, a customer is offered a sensible substitute. The order assistant appears in two waves and counts once. A use moves from its test to a pilot, and from the pilot to everybody, through a gate with one accountable person, three possible answers and five working days to give one [@prt-handbook-6-3].
+Each wave has one result that somebody outside the project will notice. After the first, a customer can ask about a delivery at any hour. After the second, a store finds its order already proposed. After the third, a customer is offered a sensible substitute. The order assistant and the product descriptions appear in two waves and count once. A use moves from its test to a pilot, and from the pilot to everybody, through a gate with one accountable person, three possible answers and five working days to give one [@prt-handbook-6-3].
 
 ## Wave 1: what happened {#sec-wave1}
 
@@ -179,7 +179,7 @@ Wave 1 was built during the peak. Four of the five uses were released in January
 | :--- | :--- | :--- | :--- |
 | Fresh-food forecast | 12 January | 12 January | Runs beside the planners in the pilot stores; orders still follow the planner |
 | Delivery-note matching | 19 January | 19 January | Three carriers |
-| Product descriptions | 19 January | 19 January | Clothing only; home waits for an agreed definition of a usable text; electronics blocked |
+| Product descriptions | 19 January | 19 January | Clothing only; home moved to wave 2, because the definition of a usable text is agreed for clothing alone; electronics blocked |
 | General assistant | 26 January | 26 January | Nine unapproved tools closed two weeks later |
 | Order assistant, delivery | 12 January | **2 March** | Together with returns, planned for wave 2 |
 | Agents' copilot (wave 2) | March | 2 March | Same policies, same release |
@@ -194,7 +194,7 @@ Foundations carry an F, uses a U. The tables come from `data/work_packages.csv`.
 
 <!-- roadmap-plan -->
 
-Owners and quarters are ours [@prt-assumptions]. A package that is late moves the packages behind it, and it does not start them early on hope.
+Owners and quarters are ours [@prt-assumptions]. A package that is late moves the packages behind it. Version 1.1.0 shows this for F-03: it was planned to end in 2025-Q4 and ended in February 2026, because its specialist was missing (@sec-scarce_people), and the order assistant moved from 12 January to 2 March. In version 1.0.0 both U-01 and F-05 depended on F-03. The table records what a package needs to start, so U-01, which was built from November without the finished policies, does not list F-03: it needed them for its release. F-05's link to F-03 is gone, because the returns policies have their own owner and were finished while the delivery policies still waited.
 
 # Scarce People {#sec-scarce_people}
 
@@ -232,9 +232,9 @@ The evaluation service has its own plan, because its limit of three decides what
 | Quarter | Uses being tested |
 | :--- | :--- |
 | 2025 Q4 | Order assistant, product descriptions, fresh-food forecast |
-| 2026 Q1 | Order assistant with returns, copilot, product descriptions for home |
+| 2026 Q1 | Order assistant with returns, copilot |
 | 2026 Q2 | Copilot, order proposals, call summaries |
-| 2026 Q3 | Order proposals, policy search |
+| 2026 Q3 | Order proposals, policy search, product descriptions for home |
 | 2026 Q4 | Substitution suggestions, contract terms |
 
 : Places in the evaluation service [@prt-assumptions] {#tbl-slots}
@@ -248,7 +248,8 @@ Two rules follow [@prt-handbook-6-6]. Each policy area has two trained deputies.
 | Condition | Opens | Owner | If it is late |
 | :--- | :--- | :--- | :--- |
 | Forecast error at or below 15% in the pilot stores | Store order proposals beyond a pilot in 24 stores | Demand planning lead | No further store; planners keep the forecast as a second opinion |
-| Contract states what the supplier may do with recordings | Call summaries | Head of purchasing | The use stays off; no summary without the clause |
+| Definition of a usable text for home, and 55% usable in 200 more texts | Product descriptions for home | Head of product content | Home stays with the editors; clothing continues |
+| Contract states what the supplier may do with recordings | Call summaries | Purchasing director | The use stays off; no summary without the clause |
 | Live stock view covers 60% of orders | Substitution suggestions | Supply chain domain architect | Wave 3 starts with contract terms alone |
 | Attack exercise on the app channel closed | Order assistant in the app | Customer assistant team | The app waits; the web shop continues |
 

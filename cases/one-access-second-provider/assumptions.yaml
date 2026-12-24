@@ -1,5 +1,8 @@
-# Figures the handbook does not give. Each one is illustrative and needs the
-# author's approval before a document uses it (status: proposed -> approved).
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have. The status says nothing about the
+# documents, whose own status ("Approved") belongs to the story.
 case: one-access-second-provider
 assumptions:
   - id: client-profile
@@ -11,11 +14,6 @@ assumptions:
     value: "Reference architecture from 24 November 2025 to 16 January 2026; consolidation of model access from January to June 2026; selection of the provider from 2 March to 26 June 2026, with first access to provider B through the existing cloud contract in April; order proposals in 24 pilot stores in June; filter failure in August; exercises on 22 September, 13 and 14 October 2026"
     used_in: [case, reference-arch, adr, tco, bcdr]
     why: "The handbook gives eight weeks, six months, four months, the fourth month for the second provider, the third week of the pilot and the eighth month for the filter, without dates."
-    status: proposed
-  - id: contracts
-    value: "Three model contracts in the consolidation; the seven separate arrangements of the portfolio roadmap also count access inside purchased applications"
-    used_in: [case, reference-arch]
-    why: "Two sections of the handbook count different things."
     status: proposed
   - id: tested-second-model
     value: "The second model tested before the launch of the order assistant belongs to the same provider"

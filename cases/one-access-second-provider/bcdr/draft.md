@@ -92,7 +92,7 @@ items:
 
 **Provider B is awake.** Three per cent of the traffic of the six uses runs on it permanently [@prov-handbook-16-4]. This share shows on quiet days whether the way is open. Reserved capacity costs 1,900 euros a month [@prov-handbook-16-4]. The 71,000 euros a year for B contain it, but we had not activated it before September [@prov-assumptions].
 
-**The switch has a condition.** The gateway changes to B only for a use whose last passed test on B covers the present prompt and the present policies. A wrong answer to thousands of customers is worse than none. The price is clear: if a team changes a policy and does not test B again, its use falls to level 2.
+**The switch has a condition.** The gateway changes to B only for a use whose last passed test on B covers the present prompt and the present policies. A wrong answer to thousands of customers is worse than none. The rule has a price: if a team changes a policy and does not test B again, its use falls to level 2.
 
 | Use | Reduced mode | Manual mode |
 | :--- | :--- | :--- |
@@ -184,4 +184,4 @@ The result for the order assistant is "partial" for one reason. **We know what m
 
 Every activation leaves a record: the time of each step, who decided, the share of answers from B and the samples that were read. The business continuity manager keeps the records for three years. Findings become tasks with an owner and a date, and the open ones are read out at the next exercise. Two are open today, the calculation for a peak Saturday and the test of the invoice reader.
 
-The plan is reviewed each October before the peak, and within ten days after every use of level 2 or 3. Four events trigger an earlier review: a new critical use, a new provider, a change of the gateway's place of operation or a contract that ends. The owners confirm the tolerance of their use every year, because a use that could wait last year may not be able to wait today.
+The plan is reviewed each October before the peak, and within ten days after every use of level 2 or 3. Four events trigger an earlier review: a new critical use, a new provider, a change of the gateway's place of operation or a contract that ends. The owners confirm the tolerance of their use every year.

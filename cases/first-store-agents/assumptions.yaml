@@ -1,5 +1,8 @@
-# Figures the handbook does not give. Each one is illustrative and needs the
-# author's approval before a document uses it (status: proposed -> approved).
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have. The status says nothing about the
+# documents, whose own status ("Approved") belongs to the story.
 case: first-store-agents
 assumptions:
   - id: client-profile
@@ -11,6 +14,16 @@ assumptions:
     value: "Mandates approved on 22 January 2027; pilot from 1 February; event from 6 May, found on 27 May; proposals from 29 May to 7 June; review on 15 June; report for July to September 2027, meeting on 15 October; pilot extended to 30 September. The second year of the programme runs from October 2026 to September 2027"
     used_in: [case, agent-mandate, postmortem, board-report]
     why: "The handbook gives the fourth month, three weeks, nine days, a change of design in June and the fourth quarter of the second year, without dates."
+    status: proposed
+  - id: board-ceiling
+    value: "Decision of the board of directors on 20 January 2027, at the proposal of the AI governance board: a separate ceiling for the three store agents in at most 24 stores until 31 January 2028, with orders of 300 euros per article and day and 4,000 euros per store and day (96,000 euros a day in 24 stores, 336,000 in 84), price reductions of 1,500 euros per store and day and repairs of 200 euros each; the ceiling of 20 euros and 5,000 euros a day stays for every other agent"
+    used_in: [case, agent-mandate, postmortem, board-report]
+    why: "Section 2.2 of the handbook allows 20 euros per case and 5,000 euros a day, and Section 19.6 allows a store agent 300 euros per article and day; the handbook does not say who raised the ceiling. Only the 4,000 euros and the decision are illustrative; the other limits are those of Section 19.6."
+    status: proposed
+  - id: screening-outcome
+    value: "Found on 23 July 2027; class 3 with the chair of the board of directors informed on the same day; letters in August; conclusion of the data protection officer on 27 August that Article 22 applied without an exception; no complaint or claim by 7 October; opened files at 96% or more since August; decisions of the board of directors on 15 October"
+    used_in: [board-report, case]
+    why: "The handbook gives the 2,400, 640, 41, 17 and 1,760 people, the letter, the weekly measure and an examination under Article 22 whose result it does not state."
     status: proposed
   - id: mandate-details
     value: "Lower limit of 150 euros in February; limits per store, week, month and hour; answer by 18:00; weight of 30% for reduced sales; effect of the switch within five minutes; exercise of March 2027; thresholds of 10%, 15 points and 8%; manual check until 25 June; monthly manual day"
@@ -43,7 +56,7 @@ assumptions:
     why: "The handbook gives the correction, the joint simulation and the new measure."
     status: proposed
   - id: report-measures
-    value: "Cost per solved contact 1.80 euros in the previous quarter and target; regular use 55% and 57%; incidents 2 and 1; owners 98% and 100%; agents with described effects 40% and 100%; six of six critical uses"
+    value: "Cost per solved contact 1.80 euros in the previous quarter and 1.60 as target; regular use 55% and 57%; incidents 2 and 1, the second of the previous quarter with 40 customers; owners 98% and 100%; agents with described effects 40% and 100%; six of six critical uses"
     used_in: [board-report]
     why: "The handbook shows six of the twelve measures and the 1.64 euros."
     status: proposed
@@ -53,7 +66,7 @@ assumptions:
     why: "The handbook says that customers came back in a different channel, which nobody had connected."
     status: proposed
   - id: report-requests
-    value: "60 more stores for 140,000 euros; pilot without the control point for 105,000 (half of 210,000), of which 63,000 once and 1,750 per store; 35,000 for two trainers; mandates renewed for 24 stores until 31 January 2028; about 182,000 euros for 84 stores (52,000 times 84 divided by 24); waste 12% below the starting value since June; limit of 100,000 euros a quarter; two uses ended for 90,000 euros; contracts ending in summer 2028"
+    value: "60 more stores for 140,000 euros; pilot without the control point for 105,000 (half of 210,000), of which 63,000 once and 1,750 per store; 35,000 for two trainers; mandates renewed for 24 stores until 31 January 2028; about 182,000 euros for 84 stores (52,000 times 84 divided by 24); waste 12% below the starting value since June; limit of 100,000 euros a quarter; two uses ended for 90,000 euros, the IT help assistant (50,000, no fewer calls to the service desk since January) and the travel expenses assistant (40,000, 6% regular use); contracts ending in summer 2028"
     used_in: [board-report]
     why: "The handbook gives the form of the report and not its requests."
     status: proposed

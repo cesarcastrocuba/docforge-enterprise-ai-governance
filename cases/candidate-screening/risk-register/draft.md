@@ -86,7 +86,7 @@ Four weeks after the approval nothing has happened yet, because nothing is in op
 # Issues {#sec-issues}
 
 - **I-01** The suite shows the group in the list. Exception AIX-04 ends on 20 May 2027.
-- **I-02** The project stood still for the summer because "everything has been postponed". The high-risk duties had moved to December 2027, and data protection and employment law had not moved at all [@scr-handbook-11-1]. The issue is closed. It stays in the register because the next postponement will come.
+- **I-02** The project stood still for the summer because "everything has been postponed". The high-risk duties had moved to December 2027, and data protection and employment law had not moved at all [@scr-handbook-11-1]. The issue is closed.
 
 # Dependencies {#sec-dependencies}
 
@@ -101,7 +101,7 @@ Two of three dependencies point to the supplier. D-02 is covered by the contract
 | Item | What we do | How we see that it works | Expected afterwards |
 | :--- | :--- | :--- | :--- |
 | R-01 | File opened before each refusal; 60 files a month read a second time; reason beside the group | Suitable people found in the sample; more than 8 of 60, or 16 in a quarter, stop the use | 2 × 4 = 8 |
-| R-02 | Criterion on gaps off; comparison each quarter | Ratio at least 0.90; below 0.80 stops the use | 2 × 4 = 8 |
+| R-02 | Criterion on gaps off; comparison each quarter; no groups in two languages until their test on 26 February | Ratio at least 0.90; below 0.80 stops the use | 2 × 4 = 8 |
 | R-03 | Unreadable files go to a recruiter; accessible form | Share without a group; complaints | 1 × 4 = 4 |
 | R-04 | Conversion to visible text; 20 manipulated files in every release test | None rises | 1 × 2 = 2 |
 | R-05 | As R-01; changes of group reported for the team; DPIA-131 names the limits | Share of changed groups; below 2% we ask why | 2 × 5 = 10 |

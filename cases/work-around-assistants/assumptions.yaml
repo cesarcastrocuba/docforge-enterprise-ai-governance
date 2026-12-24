@@ -1,5 +1,8 @@
-# Figures the handbook does not give. Each one is illustrative and needs the
-# author's approval before a document uses it (status: proposed -> approved).
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have. The status says nothing about the
+# documents, whose own status ("Approved") belongs to the story.
 case: work-around-assistants
 assumptions:
   - id: client-profile
@@ -16,6 +19,11 @@ assumptions:
     value: "About 230 agents in customer order service; the 260 in the generative AI case of the enterprise architecture examples also count the agents of the acquired stores"
     used_in: [case, value-stream, operating-model, deck]
     why: "The two handbooks' cases use different numbers; the definition explains the difference."
+    status: proposed
+  - id: contact-topics
+    value: "Order status and delivery (55%) in the business case are the reasons where is my order (45%) and damaged or missing item (10%); returns and refunds (45%) are return and refund (22%), change or cancel (17%) and other topics (6%)"
+    used_in: [value-stream]
+    why: "The handbook gives the five reasons in Section 7.6; the two topics of the experiment are illustrative and were chosen before the reasons were known."
     status: proposed
   - id: second-contact
     value: "27% and 16% count customers who came back for the same problem at any time and in any channel; the 9% of the assistant's business case counts contacts repeated within seven days"
@@ -43,7 +51,7 @@ assumptions:
     why: "The handbook gives the four supervisors with half of their time, the two queues and the principles for good jobs and limits on monitoring, not these values."
     status: proposed
   - id: pilot-results
-    value: "Results of the pilot for volunteers and for stores drawn by lot; results per topic; tests of devices, logs and response times; 41 of 86 rules written by the end of August; attendance; dates and results of the panel; objection of the works council"
+    value: "Results of the pilot for volunteers and for stores drawn by lot; results per topic (returns 160 of 170, promotions 117 of 130, cash 91 of 100, together 368 of 400); tests of devices, logs and response times; 41 of 86 rules written by the end of August; attendance; dates and results of the panel; objection of the works council"
     used_in: [case, readiness, deck]
     why: "The handbook gives the design of the pilot, the 14% and the 86 rules. The thresholds, the 92% and the 90% are those of the companion AI Systems Architecture Handbook."
     status: proposed
@@ -71,6 +79,11 @@ assumptions:
     value: "The 4,000 cases are refunds of up to 20 euros drawn by lot, decided by an agent before seeing the proposal; the 15 other disagreements were missed details with an average of 12 euros and no serious error"
     used_in: [value-stream]
     why: "About 33,000 contacts on returns arrive in a quarter, so the handbook's 4,000 cannot be all of them."
+    status: proposed
+  - id: refunds-above-limit
+    value: "About two returns in three are worth more than 20 euros, so an agent approves the refund in about 15% of all contacts (22% x 2/3)"
+    used_in: [value-stream]
+    why: "The handbook gives the limit of 20 euros and the 22%, not how many returns are above the limit."
     status: proposed
   - id: refund-one-day
     value: "About six returns in ten are scanned at a store counter, often on the day of the request; carrier parcels take three to five days; the delay messages waited for the carrier events of the spring release"

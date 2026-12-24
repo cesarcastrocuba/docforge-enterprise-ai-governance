@@ -60,10 +60,10 @@ Twelve funded uses were waiting in three waves. The first two had begun on their
 # Principles Applied {#sec-principles_applied}
 
 - **Existing before new.** A block is created only if none of the four platforms can carry it.
-- **Two uses or none.** The first draft had 34 blocks. Nineteen were needed by one use or by none and were removed. Two that seven uses needed were missing: approved texts and the hand-over to a person [@prov-handbook-15-1].
+- **Two uses or none.** The first draft had 34 blocks. Twenty-one were needed by one use or by none; they were removed or moved to the pattern concerned. Two that seven uses needed were missing: approved texts and the hand-over to a person [@prov-handbook-15-1].
 - **The use never has more rights than the person.** Identity travels through all layers [@prov-handbook-15-4].
 - **Content from outside cannot act.** A use that reads e-mails or web pages starts no consequential action without a confirmation [@prov-handbook-15-4].
-- **An arrow is a promise.** New in this version: each connection states its values.
+- **Every connection states its values.** New in this version, after the order proposals in June.
 
 # Architecture Overview {#sec-architecture_overview}
 
@@ -107,7 +107,7 @@ The numbers V1 to V5 lead to the values in @tbl-values. The picture leaves out i
 
 The first version described the boxes on 40 pages and the arrows in no sentence [@prov-handbook-15-6]. In June, the order proposals for 24 pilot stores read stock from the data product, exactly as this architecture recommended. The stock was 14 hours old on average. The proposals at five in the morning did not see the deliveries of the evening, and ordered them again. Goods worth 38,000 euros could not be sold in time [@prov-handbook-15-6].
 
-Nobody had made a mistake. The age stood in the data catalogue, and the picture showed a simple arrow.
+The age stood in the data catalogue, and the picture showed a simple arrow.
 
 | Connection | Freshness | Response time | Availability | What is missing |
 | :--- | :--- | :--- | :--- | :--- |
@@ -192,7 +192,7 @@ Teams do not begin with layers. They say "we want something like the order assis
 
 Ten questions, seven of them answered automatically [@prov-assumptions]: does the use call models through the gateway, are its records complete, is every prompt linked to a test? For each block the result is "follows", "deviates with a reason" or "deviates without a reason". Only the third is a problem, and a conversation usually ends it [@prov-handbook-15-5].
 
-There is no score. A target of 100% would teach teams to hide their special cases.
+There is no score, because a target of 100% would lead teams to hide their special cases.
 
 # Governance {#sec-governance}
 
