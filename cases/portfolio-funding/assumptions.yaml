@@ -36,14 +36,14 @@ assumptions:
     why: "The handbook says that repeats stayed at the earlier level. The 9% is the level its Section 22.6 gives for another moment; the 40% is illustrative."
     status: proposed
   - id: assistant-details
-    value: "The purchased items and their terms; the refusal of the June supplier to deliver evaluation cases; the names of the role holders; the reporting months of the benefits owner"
+    value: "The purchased items and their terms; the refusal of the June supplier to deliver evaluation cases; the names of the role holders; the reporting months of the benefits owner; the review in December 2027, the proposal of June 2027 and the three ways to meet the condition, calculated from the handbook's figures"
     used_in: [business-case]
     why: "The handbook tells the story without these details."
     status: proposed
   - id: text-test
-    value: "100 products in clothing, 50 in home, 50 in electronics; the shares of the three other options and of home products; wrong facts; 28 euros for a text written by an editor and 2 to 3 euros for producing and reading a draft; the interval of about 52% to 78% for home (33 of 50, 95%); 23 disagreements; weights agreed on 10 October; about 140 product types"
+    value: "100 products in clothing, 50 in home, 50 in electronics; the shares of the three other options and of home products; wrong facts; 28 euros for a text written by an editor and 2 to 3 euros for producing and reading a draft, 2.50 for the writing tool; 9,500 new texts a year in clothing, 1,150 in home and 4,250 in electronics; a fixed cost of 12.90 euros a text for licences, training and samples, 137,400 euros a year for clothing and home; about 73,000 euros left after it; the interval of about 52% to 78% for home (33 of 50, 95%); 23 disagreements; weights agreed on 10 October; about 140 product types"
     used_in: [tech-eval]
-    why: "The handbook gives a two-week experiment with 200 products, 81% in clothing, 34% in electronics, the break-even of 55% and the approved saving, and names no other option."
+    why: "The handbook gives a two-week experiment with 200 products, 81% in clothing, 34% in electronics, the break-even of 55% and the approved saving, and names no other option, no number of texts and no fixed cost. The volumes were chosen so that the handbook's 380,000 and 210,000 euros and the 55% follow from them."
     status: proposed
   - id: use-scores
     value: "Value and feasibility scores of the twelve uses and the remarks beside them; amounts asked per use, which add up to the handbook's 2.6 million euros; what happens with the 50,000 euros not assigned"
@@ -51,7 +51,7 @@ assumptions:
     why: "The handbook describes the method, the total asked, the first-year amounts and the comparison of delivery-note matching with contract terms, not the scores."
     status: proposed
   - id: packages
-    value: "Owners and quarters of the work packages; release dates of the four uses that were on time; product descriptions released for clothing only, as in the first case; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15% and the pilot in 24 stores that it allows; home moved to wave 2, tested in the third quarter and released in October 2026, and the share of clothing in the launches"
+    value: "Owners and quarters of the work packages; the delivery policies finished in February 2026, one quarter late, and the returns policies independent of them; release dates of the four uses that were on time; product descriptions released for clothing only, as in the first case; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15% and the pilot in 24 stores that it allows; home moved to wave 2, tested in the third quarter and released in October 2026, and the share of clothing in the launches"
     used_in: [roadmap]
     why: "The handbook gives the uses per wave and the conditions. The 15% is the target of the strategy in the first case."
     status: proposed

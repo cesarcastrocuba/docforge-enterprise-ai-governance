@@ -40,12 +40,12 @@ document_control:
     - version: "1.2.0"
       date: "2026-12-04"
       author: "Finance partner"
-      changes: "Result after nine months at the start of the summary and in the management case; benefits owner, use of released time, gates decided by the chair of the committee; the other cases stay as approved in October 2025"
+      changes: "Result after nine months at the start of the summary and in the management case; benefits owner, use of released time, condition for the review of December 2027 and what would meet it, gates decided by the chair of the committee; the other cases stay as approved in October 2025"
 ---
 
 # Executive Summary {#sec-executive_summary}
 
-**Result on 4 December 2026.** Six months after its release, the assistant resolved 34% of order contacts, more than the 30% expected. On paper it earns 162,000 euros a year net. In the accounts it costs **217,000 euros a year more than it returns**, because only about 40% of the benefit has reached the budget and nobody had been named to answer for the released time [@prt-handbook-4-6]. The committee keeps the assistant, names a benefits owner, decides what happens with the released time and takes the gates away from the sponsor (@sec-check).
+**Result on 4 December 2026.** Six months after its release, the assistant resolved 34% of order contacts, more than the 30% expected. On paper it earns 162,000 euros a year net. In the accounts it costs **217,000 euros a year more than it returns**, because only about 40% of the benefit has reached the budget and nobody had been named to answer for the released time [@prt-handbook-4-6]. The committee keeps the assistant, names a benefits owner, decides what happens with the released time and takes the gates away from the sponsor. That decision returns about 379,000 of the 470,000 euros of running cost. The rest must be closed by the review of December 2027, or the scope is reduced (@sec-check).
 
 *The rest of this summary is the request as approved on 31 October 2025.*
 
@@ -270,7 +270,19 @@ On paper, the build is paid back in a little under three years. In the accounts,
 
 That was a sensible choice. It was also a decision on more than half of the benefit of this investment, and nobody had been asked to make it openly. The approved case named a sponsor and a system owner. It named no one who would answer for the released time, and three reviewers and this committee did not notice.
 
-**Decision of 4 December 2026.** Sixty per cent of the released time reduces seasonal hiring, and forty per cent shortens waiting times [@prt-handbook-4-6]. Both are written into the staffing plan of 2027. The first part brings about 379,000 euros a year into the accounts. The remaining gap of about 91,000 euros is what the committee now pays, knowingly, for shorter waiting times. The build of 450,000 euros is not recovered in the accounts either. The committee keeps the assistant because shorter waiting times serve the strategy, and sets a condition for the next yearly review: the money returned must cover the running cost, or the scope is reduced [@prt-handbook-4-6]. The head of customer operations signs as benefits owner and reports in March, June and December.
+**Decision of 4 December 2026.** Sixty per cent of the released time reduces seasonal hiring, and forty per cent shortens waiting times [@prt-handbook-4-6]. Both are written into the staffing plan of 2027. The first part brings about 379,000 euros a year into the accounts. The remaining gap of about 91,000 euros is what the committee now pays, knowingly, for shorter waiting times. The build of 450,000 euros is not recovered in the accounts either. The committee keeps the assistant because shorter waiting times serve the strategy. It accepts the gap for 2027 only and sets a condition for the next yearly review, in December 2027: the money returned must cover the running cost, or the scope is reduced [@prt-handbook-4-6].
+
+**What the condition asks for.** Today's figures do not meet it. With 34% of contacts resolved and the split of 60 to 40, the gap stays at 91,000 euros however well the staffing plan is carried out. One of three things has to change, or a mix of them:
+
+| What changes | Today | Needed to cover 470,400 euros | What it means |
+| :--- | :--- | :--- | :--- |
+| Contacts resolved, with 60% in the budget | 204,000 a year: 34% of contacts, 57% of the assistant's conversations | About 253,000: 42% of contacts, 70% of its conversations | Close to the high scenario of 45%; needs the further channels and better policies |
+| Share of the released time that reduces hiring, at 34% resolved | 60% | About 74% | Less time for shorter waiting times, which is the reason to keep the assistant |
+| Running cost, at 34% and 60% | 470,400 euros | About 379,000 euros, 19% less | Mostly people and platform; a cheaper model saves at most 50,000 |
+
+: Three ways to meet the condition of December 2027, each one alone {#tbl-condition}
+
+A smaller scope helps only if fixed cost leaves with it, because nine tenths of the cost do not depend on use. The head of customer operations signs as benefits owner for the 60% and for the staffing plan, not for a gap that the plan cannot close. In June 2027 they bring the committee a proposal for one of the three ways, or for the scope that would end, prepared with the system owner and the finance partner. The regular reports are due in March, June and December [@prt-assumptions].
 
 **Gates.** The sponsor presents the evidence and no longer decides. For the further channels of the assistant, and for every other funded use with a gate before this committee, its chair decides whether to proceed, repair or stop. The finance partner still leads the discussion [@prt-assumptions].
 

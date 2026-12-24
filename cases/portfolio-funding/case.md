@@ -136,7 +136,10 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
   The enterprise architecture examples hold the postmortem.
 - **The benefit was real and not in the accounts.** After nine months only about 40% of the
   assistant's benefit had reached the budget. The case had a sponsor and a system owner, and nobody
-  who answered for the released time *(handbook 4.6)*. The sponsor had also decided the gates of their own
+  who answered for the released time *(handbook 4.6)*. Even with 60% of that time
+  now in the staffing plan, about 91,000 euros a year are missing. The committee pays them for one
+  year. By December 2027 the assistant must cover its running cost, and nobody has shown yet how it
+  will *(handbook 4.6; date and options assumed)*. The sponsor had also decided the gates of their own
   project, and had released returns against the advice of the finance partner. Since December 2026 the
   chair of the investment committee decides them *(assumed)*.
 - **A good test asked too little.** The product texts were checked against the product data. A later

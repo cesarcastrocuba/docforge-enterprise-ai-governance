@@ -28,7 +28,7 @@ document_control:
     - version: "1.1.0"
       date: "2026-03-13"
       author: "Enterprise AI architect"
-      changes: "Result of wave 1; section on scarce people added after the order assistant came seven weeks late; order of wave 2 changed; product descriptions for home moved from wave 1 to wave 2"
+      changes: "Result of wave 1; section on scarce people added after the order assistant came seven weeks late; order of wave 2 changed; F-03 ends in 2026-Q1; product descriptions for home moved from wave 1 to wave 2"
 ---
 
 # Context and Drivers {#sec-context_and_drivers}
@@ -194,7 +194,7 @@ Foundations carry an F, uses a U. The tables come from `data/work_packages.csv`.
 
 <!-- roadmap-plan -->
 
-Owners and quarters are ours [@prt-assumptions]. A package that is late moves the packages behind it.
+Owners and quarters are ours [@prt-assumptions]. A package that is late moves the packages behind it. Version 1.1.0 shows this for F-03: it was planned to end in 2025-Q4 and ended in February 2026, because its specialist was missing (@sec-scarce_people), and the order assistant moved from 12 January to 2 March. In version 1.0.0 both U-01 and F-05 depended on F-03. The table records what a package needs to start, so U-01, which was built from November without the finished policies, does not list F-03: it needed them for its release. F-05's link to F-03 is gone, because the returns policies have their own owner and were finished while the delivery policies still waited.
 
 # Scarce People {#sec-scarce_people}
 

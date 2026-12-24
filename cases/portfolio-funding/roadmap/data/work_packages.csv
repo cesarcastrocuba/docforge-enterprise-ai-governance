@@ -1,14 +1,14 @@
 id,name,plateau,start,end,depends_on,owner
 F-01,Model gateway with a limit per use,Wave 1,2025-Q4,2025-Q4,,AI platform team
 F-02,Evaluation service for three uses at once,Wave 1,2025-Q4,2025-Q4,,Evaluation lead
-F-03,Policy knowledge base: delivery,Wave 1,2025-Q4,2025-Q4,,Customer policy lead
+F-03,Policy knowledge base: delivery (planned end 2025-Q4; U-01 cannot be released without it),Wave 1,2025-Q4,2026-Q1,,Customer policy lead
 F-04,Forecast data with substitutions,Wave 1,2025-Q4,2025-Q4,,Demand planning lead
-U-01,Order assistant: delivery questions,Wave 1,2025-Q4,2026-Q1,F-01;F-02;F-03,Customer assistant team
+U-01,Order assistant: delivery questions,Wave 1,2025-Q4,2026-Q1,F-01;F-02,Customer assistant team
 U-02,Fresh-food forecast in pilot stores,Wave 1,2025-Q4,2026-Q1,F-02;F-04,Forecasting team
 U-03,Product descriptions: clothing,Wave 1,2025-Q4,2026-Q1,F-01;F-02,Head of product content
 U-04,Delivery-note matching for three carriers,Wave 1,2025-Q4,2026-Q1,,Logistics systems
 U-05,General assistant for office staff,Wave 1,2025-Q4,2026-Q1,F-01,Workplace services
-F-05,Policy knowledge base: returns and refunds,Wave 2,2026-Q1,2026-Q1,F-03,Customer policy lead
+F-05,Policy knowledge base: returns and refunds,Wave 2,2026-Q1,2026-Q1,,Customer policy lead
 U-01R,Order assistant: returns questions,Wave 2,2026-Q1,2026-Q1,U-01;F-05,Customer assistant team
 U-06,Agents' copilot,Wave 2,2026-Q1,2026-Q2,F-02;F-05,Customer assistant team
 U-07,Store order proposals,Wave 2,2026-Q2,2026-Q3,F-02;U-02,Forecasting team

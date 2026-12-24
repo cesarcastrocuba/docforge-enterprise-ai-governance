@@ -99,6 +99,23 @@ The shares for clothing and electronics with the writing tool are the ones the f
 
 A text written by an editor costs 28 euros. The cost of the other options is 2 to 3 euros for producing and reading a draft, plus 28 euros for each draft that has to be rewritten [@prt-assumptions]. That is why templates, almost free to run, come out as expensive. Licences, training and the monthly samples are not in this table. They are fixed costs, and the 55% is the share at which the savings cover them.
 
+## From the share to the money {#sec-money}
+
+A usable draft saves the 28 euros of an editor's text, and every draft costs about 2.50 euros to produce and read. At a usable share of 55%, a text therefore saves 28 × 55% − 2.50 = 12.90 euros. That is also the fixed cost per text, since the tool is rented per editor and the samples grow with the number of texts. The table applies this to the texts we publish in a year [@prt-assumptions].
+
+| Per year | Clothing | Home | Clothing and home | Electronics |
+| :--- | ---: | ---: | ---: | ---: |
+| New texts | 9,500 | 1,150 | 10,650 | 4,250 |
+| Usable share | 81% | 66% | | 34% |
+| Saving per text, euros | 20.18 | 15.98 | | 7.02 |
+| **Saving in editors' work, euros** | 191,710 | 18,377 | **210,087** | 29,835 |
+| Fixed cost at 12.90 a text, euros | 122,550 | 14,835 | 137,385 | 54,825 |
+| Left after fixed cost, euros | 69,160 | 3,542 | 72,702 | −24,990 |
+
+: Yearly saving of the writing tool by category {#tbl-saving}
+
+The proposal's 380,000 euros are the same calculation for all 14,900 texts, with every draft usable. Both figures count the work saved and not the money left, which is about 73,000 euros a year for the two categories. Home adds little to it. It is funded because the tool, the definition and the samples exist already once clothing has them.
+
 ## Three things we did not expect {#sec-surprises}
 
 **The average would have misled us.** Across all 200 products, the winning option reaches 66%, well above 55%. Funded on the average, we would have bought the tool for the entire catalogue and rewritten two of every three texts in electronics.
@@ -146,7 +163,7 @@ The more the correctness of facts weighs, the closer templates come. That result
 
 # Recommendation {#sec-recommendation}
 
-Fund the **writing tool on our gateway for clothing and home**. Release clothing first, and home when a second sample confirms it. Decline electronics. The expected saving falls from 380,000 to **210,000 euros a year** [@prt-handbook-4-3], and this time there is a test behind it.
+Fund the **writing tool on our gateway for clothing and home**. Release clothing first, and home when a second sample confirms it. Decline electronics. The expected saving falls from 380,000 to **210,000 euros a year** [@prt-handbook-4-3], and this time there is a test behind it (@tbl-saving).
 
 Home needs the second sample because 33 usable texts of 50 are a thin proof. With so few cases, the true share may lie anywhere between about 52% and 78%, and the lower end is under our mark. Clothing, with 81 of 100, is safe.
 
