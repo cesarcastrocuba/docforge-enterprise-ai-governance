@@ -118,7 +118,7 @@ twelve measures are illustrative; `assumptions.yaml` lists them.
   *(handbook 19.5)*.
 - **The first line of the report was wrong.** The team of the order assistant was invited to the board
   meeting. In the same week the head of store operations reported that the service desks were busier
-  than ever. Of the customers whose contact counted as solved, 21% came back within seven days through
+  than ever. Of the customers whose contact counted as solved, 20% came back within seven days through
   another channel, usually a store. A year earlier it had been 9% *(handbook 22.6)*.
 - **The cause was a button.** The new design of June had moved "speak to a person" from the first level
   into a menu. The test for the button was still passed. Without repeated contacts, the assistant had
