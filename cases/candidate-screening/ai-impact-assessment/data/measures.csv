@@ -1,0 +1,11 @@
+id,measure,kind,owner,status,due,evidence
+M-01,"No score, no order inside a group and no automatic refusal; the reason stands beside the group",avoid,Head of recruiting,tested,,"Configuration check of 4 November 2026"
+M-02,"Criterion 'continuous employment' switched off",avoid,Head of recruiting,tested,,"Test T-2: ratio 0.93 after 0.71"
+M-03,"Files are converted to visible text before the system reads them",technical,HR systems manager,tested,,"Test T-2: 0 of 20 manipulated files rose"
+M-04,"Files that cannot be read reliably go to a recruiter without a group",technical,HR systems manager,tested,,"Separate routing step after test T-2: all 144 files"
+M-05,"A trained recruiter opens the file before every refusal",oversight,Head of recruiting,planned,2027-01-08,"Procedure RP-7, training in December"
+M-06,"Sixty files a month from the lowest group, drawn at random, are read a second time",organisational,Head of recruiting,planned,2027-01-29,"Sampling plan"
+M-07,"Comparison of groups each quarter with a value to examine and a value to stop",organisational,AI risk specialist,planned,2027-04-23,"Method note F-1"
+M-08,"Notice before the application is sent; the refusal names the reason, the part the system played and a person",information,Head of recruiting,planned,2027-01-08,"Text understood by nine of eleven applicants"
+M-09,"Contract excludes training with our files; processing in the EU; access for the recruiting team only",technical,HR systems manager,in-place,,"Contract amendment of 30 October 2026; access list"
+M-10,"Accessible short form, also by telephone and on paper in the store",organisational,Head of recruiting,planned,2027-01-08,"Form tested with a screen reader"

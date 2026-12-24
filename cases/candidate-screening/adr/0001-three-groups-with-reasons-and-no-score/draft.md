@@ -1,0 +1,121 @@
+---
+title: "Three Groups With Reasons and No Score"
+doc_type: "adr"
+adr_id: 1
+status: "accepted"
+date: "2026-11-20"
+decision_makers:
+  - "AI governance board"
+  - "Head of recruiting (owner of the use)"
+consulted:
+  - "AI risk specialist"
+  - "Data protection officer"
+  - "Works council"
+  - "Representative for employees with disabilities"
+  - "Four recruiters and eleven applicants"
+informed:
+  - "Store managers"
+  - "Supplier of the human resources suite"
+tags:
+  - "candidate-screening"
+  - "high-risk"
+  - "human-oversight"
+language: "en"
+---
+
+# Context and Problem Statement {#sec-context}
+
+Quillmere receives about 31,000 applications a year for stores and logistics, and 14 recruiters need 23 days on average for a first answer [@scr-handbook-13-6]. The human resources suite can rank applications. It did so in 2025 without our decision, and the function has been off since August 2025 [@scr-handbook-1-6]. The recruiting team wants it back.
+
+In which form, if any, may the system's opinion reach the person who decides? The form matters more than the quality of the model. A number, an order and a colour each tell a tired person where to stop reading.
+
+The decision covers applications for stores and logistics. Office positions and internal applications stay without the system.
+
+<!-- standards -->
+
+# Decision Drivers {#sec-drivers}
+
+- **A person decides.** Our first AI principle requires a named person who has read the case.
+- **The legal limit.** A score is itself an automated decision if the final decision draws strongly on it [@scr-schufa]. Tools that rank people for employment are high-risk under the AI Act, even if a person decides at the end. This is the reading of the Commission's draft guidelines [@scr-handbook-11-1].
+- **An honest and quick answer.** This was the greatest wish of the applicants [@scr-handbook-13-6].
+- **A reason that somebody can check.** The recruiter must be able to disagree in seconds, and the applicant must be able to understand it.
+- **Volume.** Reading alone takes about 2,600 hours a year [@scr-assumptions]. A solution that saves no time will be bypassed.
+- **We remain the deployer.** No change to the model and no training with our data [@scr-handbook-11-2].
+
+# Considered Options {#sec-options}
+
+- No AI, simpler application form
+- Score from 0 to 100 with an order
+- Check of stated requirements only
+- Three groups with reasons and no score
+
+# Decision Outcome {#sec-outcome}
+
+Chosen option: "Three groups with reasons and no score", because it is the only one that shortens the wait noticeably and still gives the recruiter something to examine. A group with a sentence can be wrong in a way that a person sees. A score of 61 cannot.
+
+The configuration consists of seven settings. Each can be checked in the suite.
+
+| Setting | Value | Reason |
+| :--- | :--- | :--- |
+| Score | Off, also for administrators | A hidden number finds its way into a report |
+| Order inside a group | Date of arrival | Otherwise the order is a score |
+| Reason | Requirement and sentence from the file | Recruiter can check it |
+| Criterion "continuous employment" | Off | It lowered people with gaps: ratio 0.71 with it, 0.93 without it [@scr-handbook-13-6] |
+| Conversion to visible text | On | Hidden text lifted 4 of 20 files [@scr-handbook-13-6] |
+| Unreadable files | To a recruiter, without a group | 6% of files, more often from older applicants [@scr-handbook-13-6] |
+| Automatic refusal | Off | Principle AIP-01 |
+
+The board approved the use until 19 November 2027, with a notice, a human decision on every refusal, a quarterly comparison and trained recruiters [@scr-handbook-13-6].
+
+## Consequences {#sec-consequences}
+
+- Good, because the first answer should arrive in about ten days and can name the missing requirement.
+- Good, because the reasons show us our own mistakes, such as a requirement that no store needs.
+- Good, because without a score there is no number that invites us to compare people across vacancies.
+- Neutral, because the suite still computes a value internally. We do not see it. It is personal data all the same: the supplier must deliver it if an applicant asks for access, and the notice says so.
+- Bad, because three groups lose information. Two people at the border of a group may be almost equal, and the recruiter does not learn it.
+- Bad, because three groups are still an order, only a coarser one. Whoever is read last may find the vacancy filled. No file may therefore wait for more than 15 working days.
+- Bad, because the lowest group carries a message of its own. In the test, 46 of its 840 files were suitable [@scr-assumptions].
+- Bad, because the group is visible in the list before the file is open. Exception AIX-04 allows this for six months.
+
+## Confirmation {#sec-confirmation}
+
+The HR systems manager compares the seven settings with this record every month and after each release. The evaluation team repeats the test with 2,400 files before a new model version is used. Group shares are compared every quarter, and 60 files a month from the lowest group are read a second time.
+
+The function that refuses several selected files in one step stays available, because withdrawn vacancies need it. Procedure RP-7 forbids it for any other reason.
+
+# Pros and Cons of the Options {#sec-pros-cons}
+
+## No AI, simpler application form {#sec-option-no-ai}
+
+- Good, because no new harm arises and applicants need eight minutes in place of twenty [@scr-assumptions].
+- Good, because complete forms shorten reading.
+- Bad, because it does not solve the volume: every file is still read in the order of arrival, and the autumn doubles the wait.
+- Neutral, because we introduce the form anyway. It is the way in for people whose files the system cannot read.
+
+## Score from 0 to 100 with an order {#sec-option-score}
+
+- Good, because it is fastest and already built.
+- Bad, because a number looks exact. In a trial with four recruiters, nobody opened a file below 40 [@scr-assumptions].
+- Bad, because the reason behind 61 or 64 cannot be explained to an applicant.
+- Bad, because an order is a decision about who is read while there is still time.
+
+## Check of stated requirements only {#sec-option-check}
+
+- Good, because it is simple to understand: licence yes or no, weekend yes or no.
+- Good, because the risk of unfair patterns is smallest.
+- Bad, because the saving is moderate. Experience described in other words is not recognized, and those files need a full reading.
+
+This is our fallback. If the ratio between groups falls below the stop value, the suite can be changed to this mode within a day.
+
+## Three groups with reasons and no score {#sec-option-groups}
+
+- Good, because the recruiter begins with the files most likely to lead to an appointment.
+- Good, because each group can be tested against the judgement of experienced recruiters.
+- Bad, because its safety depends on what people do with the lowest group.
+
+# More Information {#sec-more}
+
+The impact assessment AIIA-007 holds the evidence, the control matrix the state of the 31 controls and the risk register the open points. The board will look at this decision again when the approval ends, when the supplier can hide the group until a file is open, or when the monthly sample finds more than eight suitable people among sixty.
+
+The decision would be different for ten applications a week. There, a person who reads is faster than any system that must be watched.

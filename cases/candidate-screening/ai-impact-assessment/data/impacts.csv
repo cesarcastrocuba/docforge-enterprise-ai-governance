@@ -1,0 +1,13 @@
+id,party,category,effect,impact,severity,likelihood,reversible,evidence,measures,residual
+I-01,P-01 P-07,opportunity,benefit,"A first answer arrives in about ten days and not in 23, before another employer has hired the person",serious,likely,yes,"Estimate from the reading times in test T-1; to be measured from January 2027",,
+I-02,P-01,dignity,benefit,"A refusal names the missing requirement, so the person can correct it or apply elsewhere",noticeable,likely,yes,"Nine of eleven applicants asked for this in October 2026",,
+I-03,P-05,autonomy,benefit,"Recruiters spend their time on files that need judgement",noticeable,likely,yes,"Work study with four recruiters, October 2026",,
+I-04,P-01,fairness,harm,"A suitable person stands in the lowest group and is refused without a real reading",serious,likely,no,"Test T-2: three recruiters found 46 suitable people among the 840 files of the lowest group",M-01 M-05 M-06,serious
+I-05,P-02,fairness,harm,"A gap in employment lowers the group of people who cared for children or parents",serious,frequent,no,"Test T-1: share in the top group 0.71 of that of other applicants",M-02 M-07,noticeable
+I-06,P-03 P-04,fairness,harm,"An unusual format is read badly and a complete application looks incomplete",serious,likely,yes,"Test T-1: 144 of 2,400 files, more often from older applicants",M-04 M-10,noticeable
+I-07,P-01,fairness,harm,"Hidden text lifts a manipulated application above honest ones",noticeable,possible,yes,"Test T-1: 4 of 20 manipulated files rose by one group",M-03,slight
+I-08,P-01,autonomy,harm,"People do not know that a system took part and cannot object",noticeable,frequent,yes,"No notice on the career page before this assessment",M-08,slight
+I-09,P-01,privacy,harm,"Files are used to train the supplier's model or for another purpose in the company",serious,rare,no,"Contract review of October 2026",M-09,slight
+I-10,P-05 P-01,autonomy,harm,"Recruiters stop judging because the group is usually right",serious,likely,yes,"Expected from research; not yet measured at our company",M-01 M-05 M-06,serious
+I-11,P-08,society,harm,"The same suite sorts out the same people at many employers",serious,possible,no,"Supplier's list of customers; no study known to us",M-02 M-07,serious
+I-12,P-06 P-04,opportunity,harm,"Whoever cannot use the online form waits longer than the others",noticeable,possible,yes,"Conversation with an applicant with a visual impairment",M-10,slight

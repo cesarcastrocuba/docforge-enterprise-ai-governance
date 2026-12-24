@@ -1,0 +1,79 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: candidate-screening
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, with the calendar, the principles and the register of the earlier cases"
+    used_in: [case, ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "The cases of every repository share one enterprise."
+    status: proposed
+  - id: calendar
+    value: "Assessment from 28 September to 20 November 2026; tests T-1 in October and T-2 in early November; decision on 20 November 2026; first use on 11 January 2027; approval until 19 November 2027; training on 14 and 15 December 2026"
+    used_in: [case, ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "The handbook gives eight weeks, twelve months of approval, a restart in September 2026 and no change in production from mid-November until January. The dates respect all four."
+    status: proposed
+  - id: test-groups
+    value: "In test T-2, 608, 952 and 840 files in the three groups, with 73%, 31% and 5.5% (46) suitable people; 610 of 2,400 applicants with a gap; 117 and 146 of them in the top group in T-1 and T-2, 485 and 462 of the 1,790 others; 95% interval of the second ratio 0.79 to 1.09; 14 of 190 suitable applicants with a gap and 32 of 595 others in the lowest group; new model version delivered in September 2026; files kept until the approval ends, after information of the people concerned"
+    used_in: [ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "The handbook gives 2,400 files, three recruiters, 0.71 and 0.93, not the counts behind them. The interval follows from the counts."
+    status: proposed
+  - id: paired-test
+    value: "200 pairs of applications: 80 by name without a change of group, 60 by age with one, 60 by a gap with three; 0 of 80 is compatible with a rate of up to about 4%; a separate voluntary survey from January 2027"
+    used_in: [ai-impact-assessment, control-matrix]
+    why: "The handbook describes the method without results for this use."
+    status: proposed
+  - id: reading-time
+    value: "Five minutes per file, about 2,600 hours a year and 185 per recruiter; almost three times as many applications in September and October; two temporary readers; about 125 applications a working day; form of eight minutes in place of twenty; longer waiting in autumn"
+    used_in: [case, ai-impact-assessment, adr, risk-register]
+    why: "The board needs to know whether every file can be read; the handbook gives volume and recruiters only."
+    status: proposed
+  - id: expected-benefit
+    value: "First answer in about ten days as an estimate before the start; targets of ten days, 68% accepted offers and a ratio of 0.90"
+    used_in: [case, ai-impact-assessment, adr]
+    why: "The handbook gives the results after four months, not the estimate."
+    status: proposed
+  - id: applicants-heard
+    value: "Payment of 40 euros; nine of eleven could repeat the notice and asked for a reason; text of the notice"
+    used_in: [ai-impact-assessment, control-matrix]
+    why: "The handbook gives eleven conversations and the main wish."
+    status: proposed
+  - id: score-trial
+    value: "Trial of the score with four recruiters, none of whom opened a file below 40"
+    used_in: [adr]
+    why: "The handbook says that low scores are never read, without a source for the retailer."
+    status: proposed
+  - id: monitoring-values
+    value: "Values to examine and to stop for ratio, sample, waiting time, days and unreadable files; sample of 60 files a month; second reading within ten working days"
+    used_in: [ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "The handbook asks for two levels and gives four fifths as a familiar signal."
+    status: proposed
+  - id: control-names
+    value: "Names, numbers, states, evidence and owners of the 31 controls and three modules; seven states lowered by the specialist; four languages of vacancies, two of them tested, 300 more files; three controls performed automatically in the suite; definition of fairness; yearly test with 600 files"
+    used_in: [control-matrix]
+    why: "The handbook gives 4, 17 and 31 controls, twelve automatic ones on the platform and examples by subject."
+    status: proposed
+  - id: exceptions
+    value: "AIX-04 for the visible group and AIX-05 for the automatic switch-off, both until 20 May 2027; test of the manual switch-off in 14 minutes on 9 December 2026"
+    used_in: [ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "In the handbook, the groups were shown in order and an automatic switch-off came only later, while the principle and the high-risk profile ask for both."
+    status: proposed
+  - id: risk-scores
+    value: "All scores, residual scores, owners and dates; the impact scale of five levels derived from the handbook's four; findings of the training on unnecessary requirements; 60 of 140 vacancy texts read again; monthly releases of the supplier; 100 files without groups for beginners; work study with four recruiters"
+    used_in: [ai-impact-assessment, risk-register]
+    why: "The handbook gives four findings of the assessment and no register."
+    status: proposed
+  - id: group-refusal
+    value: "The function for refusing several files is known, left available for withdrawn vacancies and forbidden by procedure RP-7; the share of opened files is in the log and missing in the report"
+    used_in: [case, ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "The handbook says that the system had always permitted it and that nobody had reported the figure; the documents show how this could be known and still be overlooked."
+    status: proposed
+  - id: supplier-details
+    value: "Declared purpose, contract amendment of 30 October 2026, notice of 30 days, internal value treated as personal data and delivered on request"
+    used_in: [ai-impact-assessment, adr, control-matrix]
+    why: "The handbook gives the questions to the supplier and the quarterly reports."
+    status: proposed
+  - id: document-ids
+    value: "AIIA-007, DPIA-131, RP-7, F-1, dates and versions in document control"
+    used_in: [ai-impact-assessment, adr, control-matrix, risk-register]
+    why: "The handbook gives no document numbers."
+    status: proposed
