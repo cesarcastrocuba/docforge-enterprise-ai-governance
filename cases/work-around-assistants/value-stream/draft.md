@@ -138,11 +138,11 @@ The first design was what we already had. The second was the favourite of the fi
 | Contacts avoided by messages, share of all contacts | 0% | 8% |
 | Median time from return request to refund | 4 days | 1 day |
 | Customers who needed a second contact | 27% | 16% |
-| Average handling time of an agent | 6 min | 9 min |
+| Average handling time of an agent | 6 min | 6.5 min |
 
 : Results of the redesign [@crew-handbook-7-6] {#tbl-results}
 
-**The last line is a success.** The easy cases no longer reach the agents, so the average case is harder and takes longer. Under the old target of six minutes, this result would have been reported as a failure: each contact takes 50% longer. The target was abolished before the start and replaced by the third line of the table [@crew-handbook-7-6].
+**The last line is a success.** The short contacts no longer reach the agents, so the average case is harder and takes half a minute longer. Under the old target of six minutes, this result would have been reported as a failure. The target was abolished before the start and replaced by the third line of the table [@crew-handbook-7-6].
 
 The 27% and the 16% count customers who had to come back for the same problem, at any time and in any channel. The business case of the assistant reports another figure, 9%, which counts contacts repeated within seven days [@crew-assumptions]. Both are correct, and they must not appear in the same chart.
 
