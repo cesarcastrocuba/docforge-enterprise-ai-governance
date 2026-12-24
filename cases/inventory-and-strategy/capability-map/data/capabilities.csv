@@ -1,0 +1,16 @@
+id,name,level,parent,heat,owner,applications
+direct,Direct,1,,2,Chief operating officer,
+strategy-portfolio,Strategy and portfolio,2,direct,3,Chief architect,Portfolio Tool
+policy-tiers,Policy and risk tiers,2,direct,1,Chief risk officer,GRC Tool
+value-management,Value management,2,direct,1,Finance partner,Portfolio Tool
+sourcing,Sourcing,2,direct,2,Purchasing director,Contract Repository
+enable,Enable,1,,2,Chief information officer,
+data-knowledge,Data and knowledge,2,enable,2,Head of data,Data Warehouse; Intranet
+platform,Platform,2,enable,2,Head of the AI hub,Model Gateway
+evaluation,Evaluation,2,enable,1,Head of the AI hub,Spreadsheets
+engineering-delivery,Engineering and delivery,2,enable,3,Chief information officer,Developer Platform
+skills-change,Skills and change,2,enable,2,Human resources director,Learning Platform
+assure,Assure,1,,2,Chief risk officer,
+inventory,Inventory and classification,2,assure,3,Enterprise AI architect,Architecture Repository
+monitoring-incidents,Monitoring and incidents,2,assure,1,Head of service management,IT Service Management Suite
+audit-reporting,Audit and reporting,2,assure,1,Head of internal audit,GRC Tool

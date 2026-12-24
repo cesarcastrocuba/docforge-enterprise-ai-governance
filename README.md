@@ -18,3 +18,4 @@ The cases are being written; this table lists each one as it is merged.
 
 | Case | The question | Documents |
 | --- | --- | --- |
+| [From 12 known uses to 47, and a strategy on one page](cases/inventory-and-strategy/case.md) | What AI do we already run, where should it matter to our strategy, and which abilities must we raise first? | Architecture vision, principles, capability map, presentation |

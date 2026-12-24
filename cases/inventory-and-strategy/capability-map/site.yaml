@@ -1,0 +1,5 @@
+summary: "Twelve AI capabilities rated from evidence instead of claims: the average falls from 2.9 to 1.8, and the four that fell most explain the uses that wait."
+section: "3.1 to 3.6"
+shows:
+  - "An AI capability heat map and definitions generated from a CSV file"
+  - "Claimed, evidenced and target levels, with the evidence behind each change and a first customer for every increment"

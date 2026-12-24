@@ -1,3 +1,127 @@
 # Sources the example documents cite with [@id]. One registry for the repository,
 # with ids prefixed by case.
-sources: []
+sources:
+  - id: inv-handbook-1-2
+    title: "Enterprise AI Governance Handbook, Section 1.2: AI Systems, Models and Agents Defined"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
+  - id: inv-handbook-1-4
+    title: "Enterprise AI Governance Handbook, Section 1.4: Enterprise, System and Software Levels"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
+  - id: inv-handbook-1-5
+    title: "Enterprise AI Governance Handbook, Section 1.5: The Enterprise AI Lifecycle"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
+  - id: inv-handbook-1-6
+    title: "Enterprise AI Governance Handbook, Section 1.6: Worked Example — Scoping AI Governance for the Retailer"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
+  - id: inv-handbook-2-1
+    title: "Enterprise AI Governance Handbook, Section 2.1: From Business Strategy to AI Strategy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: inv-handbook-2-2
+    title: "Enterprise AI Governance Handbook, Section 2.2: Ambition, Horizons and Risk Appetite"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: inv-handbook-2-3
+    title: "Enterprise AI Governance Handbook, Section 2.3: Where AI Creates Advantage"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: inv-handbook-2-4
+    title: "Enterprise AI Governance Handbook, Section 2.4: Build, Buy, Partner and Wait"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: inv-handbook-2-5
+    title: "Enterprise AI Governance Handbook, Section 2.5: AI Principles and Strategic Guardrails"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: inv-handbook-2-6
+    title: "Enterprise AI Governance Handbook, Section 2.6: Worked Example — An AI Strategy on One Page"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch02-ai-strategy-and-ambition.qmd"
+  - id: inv-handbook-3-1
+    title: "Enterprise AI Governance Handbook, Section 3.1: The Enterprise AI Capability Map"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
+  - id: inv-handbook-3-2
+    title: "Enterprise AI Governance Handbook, Section 3.2: Assessing AI Maturity"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
+  - id: inv-handbook-3-3
+    title: "Enterprise AI Governance Handbook, Section 3.3: Data, Platform and Skill Readiness"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
+  - id: inv-handbook-3-4
+    title: "Enterprise AI Governance Handbook, Section 3.4: Target State and Gap Analysis"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
+  - id: inv-handbook-3-5
+    title: "Enterprise AI Governance Handbook, Section 3.5: Organizing AI Capabilities"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
+  - id: inv-handbook-3-6
+    title: "Enterprise AI Governance Handbook, Section 3.6: Worked Example — A Maturity Baseline and Its Gaps"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch03-ai-capability-model-and-maturity.qmd"
+  - id: inv-handbook-6-6
+    title: "Enterprise AI Governance Handbook, Section 6.6: Worked Example — From Thirty-One Proposals to Twelve Funded"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch06-portfolio-prioritization-and-roadmap.qmd"
+  - id: inv-handbook-9-6
+    title: "Enterprise AI Governance Handbook, Section 9.6: Worked Example — Setting Up the AI Governance Board"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch09-ai-governance-operating-model.qmd"
+  - id: inv-handbook-12-2
+    title: "Enterprise AI Governance Handbook, Section 12.2: Discovering Embedded and Shadow AI"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch12-ai-inventory-and-risk-tiering.qmd"
+  - id: inv-handbook-14-1
+    title: "Enterprise AI Governance Handbook, Section 14.1: From Principles to Controls"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch14-responsible-ai-policies-and-controls.qmd"
+  - id: inv-handbook-20-4
+    title: "Enterprise AI Governance Handbook, Section 20.4: Exceptions, Debt and Waivers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch20-architecture-governance-for-ai.qmd"
+  - id: inv-ai-act
+    title: "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)"
+    publisher: "European Union"
+    date: "2024-07-12"
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  - id: inv-ai-omnibus
+    title: "Regulation (EU) 2026/1744 amending the Artificial Intelligence Act (Digital Omnibus on AI)"
+    publisher: "European Union"
+    date: "2026-07"
+    url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+  - id: inv-oecd
+    title: "Recommendation of the Council on Artificial Intelligence (OECD AI Principles), as revised in 2024"
+    publisher: "OECD"
+    date: "2024-05-03"
+    url: "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+  - id: inv-assumptions
+    title: "Inventory and strategy case: illustrative assumptions (cases/inventory-and-strategy/assumptions.yaml)"
+    publisher: "DocForge enterprise AI governance examples"
+    date: "2026-12-24"

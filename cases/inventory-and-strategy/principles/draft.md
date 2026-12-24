@@ -1,0 +1,179 @@
+---
+title: "AI Principles: Quillmere Retail Group"
+subtitle: "What we hold to when we use AI, what we never do, and how anyone can check it"
+doc_type: principles
+scope: "Quillmere Retail Group: every AI use in the register, whether built, bought, embedded or adopted by employees"
+owner: "AI governance board"
+language: en
+date: "2026-03-13"
+diagram_style: classic
+data:
+  principles: "data/principles.yaml"
+document_control:
+  version: "1.1.0"
+  status: "Approved"
+  owner: "Enterprise AI architect"
+  reviewers:
+    - "Heads of customer operations, human resources, data, legal and privacy, and security"
+    - "Works council (AIP-01)"
+  approvers:
+    - "AI governance board"
+  history:
+    - version: "1.0.0"
+      date: "2025-09-26"
+      author: "Chief architect"
+      changes: "Seven principles and four red lines adopted at the board's first meeting; the risk appetite agreed with the strategy"
+    - version: "1.1.0"
+      date: "2026-03-13"
+      author: "Enterprise AI architect"
+      changes: "Controls behind each principle after the question 'what would disappear without it?'; AIP-07 reworded; record of the first five months"
+---
+
+# Purpose and Scope {#sec-purpose}
+
+Most companies have published AI principles, and most lists look alike. The words are right, and they decide nothing [@inv-handbook-2-5]. This document is written to be used in a meeting where somebody wants a yes. It holds seven principles, four red lines and five statements on risk, and says for each one who checks it.
+
+Every principle passed one test: **could a sensible competitor choose the opposite?** "We obey the law" fails, because nobody would choose otherwise. "We tell applicants that AI contributed to a decision, even when the law does not ask for it" passes. It has a cost, and it has already changed a design.
+
+The OECD AI Principles [@inv-oecd] served as the reference for content. We kept what we can act on and added what is specific to a retailer. The enterprise architecture principles continue to apply; where an AI use touches a system of record or an interface, they decide.
+
+<!-- standards -->
+
+# Principles {#sec-principles}
+
+The principles below are generated from the data file that also feeds the use record and the release checklist, so all three quote the same words.
+
+<!-- principles -->
+
+# Red Lines {#sec-red_lines}
+
+A red line is a use that we will not pursue, whatever its value. There is no exception route. Two lines come from the law, and two are our own choice, approved by the executive committee because they give up value on purpose.
+
+| Line | We do not | Source | How it is checked |
+| :--- | :--- | :--- | :--- |
+| RL-1 | Manipulate people, or exploit age, disability or a difficult situation, to change what they do | Law: Article 5(1)(a) and (b) [@inv-ai-act] | First question of the intake page |
+| RL-2 | Build face databases by collecting images at random, or sort people by sensitive traits from biometric data | Law: Article 5(1)(e) and (g) [@inv-ai-act] | Intake page; supplier questionnaire |
+| RL-3 | Set prices by person | Our choice; our data policy already said so [@inv-handbook-2-5] | Price engine accepts no customer attribute |
+| RL-4 | Analyse emotions in calls or in stores | Our choice; the law prohibits it for employees at work, not for customers [@inv-ai-act] | Supplier release notes, each quarter |
+
+: Red lines {#tbl-red-lines}
+
+**RL-4 was tested within five months.** A supplier of contact-centre software offered a mood score for each caller at no extra cost. The operations director turned it off in one afternoon and referred to this page instead of asking for a meeting [@inv-handbook-2-5]. The feature also scored the agents' voices, which Article 5(1)(f) prohibits [@inv-assumptions]. Free of charge was the most persuasive argument we have met so far.
+
+# Risk Appetite {#sec-appetite}
+
+The board that says only what must not go wrong has asked for inaction, so the last row limits caution [@inv-handbook-2-2].
+
+| What may go wrong | Statement |
+| :--- | :--- |
+| Harm to people | No AI system decides alone on hiring, dismissal or access to credit |
+| Wrong information to customers | Wrong answers on a policy stay below 0.5% of the daily sample per topic, or the topic goes to a person |
+| Loss of confidential data | No personal data to a model without an approved contract |
+| Financial loss | An agent may commit us to at most 20 euros per case and 5,000 euros a day |
+| Missed opportunity | Up to 15% of the AI budget goes to experiments that are allowed to fail |
+
+: Five statements on risk {#tbl-appetite}
+
+The values in the second and fourth rows are set per use at release and may only be lower [@inv-assumptions]. The second statement is the one that release meetings quote most.
+
+# Applying the Principles {#sec-applying}
+
+## From a principle to a check {#sec-path}
+
+A principle has an effect when somebody can point to the control that would disappear without it. @fig-principle-path shows the path, with AIP-01 as the example.
+
+```diagram
+type: steps
+id: fig-principle-path
+title: "From a principle to a check"
+alt: "Four steps. The principle is that people decide about people. The guardrail is no automated decision on employment. The control is that a recruiter opens each file and the tool hides the score until then. The check is a quarterly sample of files."
+items:
+  - label: "Principle"
+    text: "People decide about people"
+  - label: "Guardrail"
+    text: "No automated decision on employment"
+  - label: "Control"
+    text: "Score hidden until the file is open"
+  - label: "Check"
+    text: "Sample of files each quarter"
+```
+
+In February the enterprise AI architect asked of each principle: which control would disappear if we deleted this one? For two of the seven the answer was "none" [@inv-handbook-14-1]. AIP-07 had no content, and now it has a rule. AIP-05 had no control, because no contract mentioned test sets; it entered the supplier clauses that procurement has used since January.
+
+| Principle | Review question | Control | Check |
+| :--- | :--- | :--- | :--- |
+| AIP-01 | Who decides, and what do they see first? | Score hidden until the file is open | Quarterly sample of files |
+| AIP-02 | How does the person find out, and how do they reach us? | Notice at the start; hand-over in every channel | Test calls each month |
+| AIP-03 | Who answers for the harm? | Register refuses an entry without an owner | Owners confirmed each quarter |
+| AIP-04 | For which purpose was this collected? | Gateway policy per data class | Automated test and log review |
+| AIP-05 | What do we keep if the supplier leaves? | Contract clause on test sets, prompts and logs | Procurement review at signature |
+| AIP-06 | Which result would stop this release? | Release needs signed thresholds | Release record; daily sample afterwards |
+| AIP-07 | Which smaller model did you try? | Field in the release record | Release record |
+
+: The question, the control and the check behind each principle {#tbl-controls}
+
+## When principles pull against each other {#sec-conflicts}
+
+A list suggests that all principles can be satisfied together. Teams find out otherwise, and settle it silently in code. We record each conflict with who decided and why. A ranking would be shorter, and wrong in the next case [@inv-handbook-2-5].
+
+- **Fair treatment against AIP-04.** To see whether the candidate ranking treats groups equally, we need data that applicants gave for another purpose. *Decided by the board:* the test may use a voluntary, separate sample with its own notice; the attributes never enter the tool.
+- **AIP-01 against speed.** Applicants wait 23 days for a first answer, and automatic refusals would cut that to one. *Decided by the head of human resources with the works council:* no automatic refusal. Speed is sought in how files reach the recruiter.
+- **AIP-02 against fraud prevention.** An honest explanation of a refused refund can teach a fraudster the rule. *Decided by the head of customer operations:* the customer learns that an automated check took part and how to reach a person, not which signal decided.
+- **AIP-07 against AIP-06.** The smallest model that passes leaves little margin. *Decided by the board:* passing includes the margin that the owner signed. If the margin feels thin, the threshold is wrong and not the principle.
+
+## The record of the first five months {#sec-usage}
+
+From October to February the board and the portfolio meetings logged 24 decisions that cited a principle [@inv-assumptions].
+
+| Principle | Times cited | What it changed |
+| :--- | ---: | :--- |
+| AIP-03 Owner | 9 | Four proposals waited until a department named someone |
+| AIP-04 Purpose | 6 | Two uses lost a data source; one tool moved to the approved route |
+| AIP-06 Measured | 5 | Two launch dates moved; one pilot ended |
+| AIP-01 People decide | 2 | Automatic refusal of applicants rejected; ranking feature stays off |
+| AIP-02 People know | 2 | Notice text rewritten; hand-over added in the app |
+| AIP-05 Our test | 0 | No control behind it until January |
+| AIP-07 Smallest model | 0 | No content until this version |
+
+: Principles cited in decisions, October 2025 to February 2026 {#tbl-usage}
+
+The two zeros are the two principles without a control. A principle that is still at zero next March is merged or removed.
+
+# Standards and Guidelines {#sec-standards}
+
+The principles say what we hold to. Requirements live in documents that specialists can change without a decision of the executive committee.
+
+| Document | Principles | Status |
+| :--- | :--- | :--- |
+| Risk tiers and one page of controls per tier | AIP-01, AIP-02, AIP-06 | Mandatory; first version due in the second quarter |
+| Approved models and the data classes each may receive | AIP-04, AIP-07 | Mandatory; enforced at the gateway for the uses connected to it |
+| Supplier clauses: notice before activation, export of tests and logs | AIP-05 | Mandatory in new contracts |
+| Evaluation guideline: test sets, thresholds, margins | AIP-06 | Guideline until the evaluation service covers all elevated uses |
+| Rules for employees on one page | AIP-03, AIP-04 | Draft |
+
+: Documents that carry the detail {#tbl-standards}
+
+# Exceptions and Waivers Process {#sec-exceptions}
+
+1. The business owner asks, naming the principle, the use, the reason and the end date. A project cannot ask for itself.
+2. The AI governance board decides, since exceptions from controls are one of its nine decisions [@inv-handbook-9-6].
+3. An exception carries a compensating measure and ends on its date. An expired one is a finding.
+4. No exception exists for red lines or for legal duties [@inv-handbook-20-4].
+
+| Exception | Principle | Use | Compensating measure | Expires |
+| :--- | :--- | :--- | :--- | :--- |
+| AIX-01 | AIP-05 | Fraud score of the payment provider | Our own monthly sample of refused payments | 2026-12-31 |
+| AIX-02 | AIP-06 | Translation of internal notices | Reader feedback button; no customer text | 2026-06-30 |
+| AIX-03 | AIP-04 | Meeting notes tool in the legal department | No personal data; list of meetings kept | 2026-04-30 |
+
+: Open exceptions on 13 March 2026 (illustrative) {#tbl-exceptions}
+
+# Governance and Review {#sec-review}
+
+The board owns this document, and the enterprise AI architect maintains it. Three dates keep it alive:
+
+- **Every quarter:** open exceptions, and the checks in @tbl-controls that failed.
+- **Every March:** the count of uses. A principle that decided nothing is rewritten or removed.
+- **Every two to three years:** the question whether the list still says who we are.
+
+The principles are published to employees now. They go to customers when each of them has a working control, and not before: when a journalist asks how the fifth is applied, the answer should take one sentence. Anyone, employee or customer, may report a use that breaks a principle to the board's address, and receives an answer within ten working days.
