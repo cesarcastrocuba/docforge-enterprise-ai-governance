@@ -312,3 +312,62 @@ sources:
     title: "Candidate screening case: illustrative assumptions (cases/candidate-screening/assumptions.yaml)"
     publisher: "DocForge enterprise AI governance examples"
     date: "2026-12-24"
+  - id: prov-handbook-15-1
+    title: "Enterprise AI Governance Handbook, Section 15.1: Layers and Building Blocks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch15-enterprise-ai-reference-architecture.qmd"
+  - id: prov-handbook-15-2
+    title: "Enterprise AI Governance Handbook, Section 15.2: Shared and Local Responsibilities"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch15-enterprise-ai-reference-architecture.qmd"
+  - id: prov-handbook-15-3
+    title: "Enterprise AI Governance Handbook, Section 15.3: Integration with the Enterprise Landscape"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch15-enterprise-ai-reference-architecture.qmd"
+  - id: prov-handbook-15-4
+    title: "Enterprise AI Governance Handbook, Section 15.4: Security and Identity Anchors"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch15-enterprise-ai-reference-architecture.qmd"
+  - id: prov-handbook-15-5
+    title: "Enterprise AI Governance Handbook, Section 15.5: Using and Governing the Reference Architecture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch15-enterprise-ai-reference-architecture.qmd"
+  - id: prov-handbook-15-6
+    title: "Enterprise AI Governance Handbook, Section 15.6: Worked Example — The Retailer's AI Reference Architecture"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch15-enterprise-ai-reference-architecture.qmd"
+  - id: prov-handbook-16-2
+    title: "Enterprise AI Governance Handbook, Section 16.2: Model Access and Gateways"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch16-shared-ai-platform-strategy.qmd"
+  - id: prov-handbook-16-4
+    title: "Enterprise AI Governance Handbook, Section 16.4: Multi-Provider and Portability Strategy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch16-shared-ai-platform-strategy.qmd"
+  - id: prov-handbook-16-6
+    title: "Enterprise AI Governance Handbook, Section 16.6: Worked Example — Consolidating Five Model Accesses into One"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch16-shared-ai-platform-strategy.qmd"
+  - id: prov-handbook-18-4
+    title: "Enterprise AI Governance Handbook, Section 18.4: Concentration, Sovereignty and Exit"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch18-sourcing-models-and-vendors.qmd"
+  - id: prov-handbook-18-6
+    title: "Enterprise AI Governance Handbook, Section 18.6: Worked Example — Choosing a Second Model Provider"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch18-sourcing-models-and-vendors.qmd"
+  - id: prov-assumptions
+    title: "One access, second provider case: illustrative assumptions (cases/one-access-second-provider/assumptions.yaml)"
+    publisher: "DocForge enterprise AI governance examples"
+    date: "2026-12-24"

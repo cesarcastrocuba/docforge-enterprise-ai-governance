@@ -1,0 +1,31 @@
+id,name,kind,domain,realises,description,standard,lifecycle,owner
+ABB-01,Channel,abb,application,,"Place where a person meets an AI function: app, website or store device",,current,Digital channels
+ABB-02,Service workplace,abb,application,,"Place where an employee works with a case and an AI suggestion",,current,Customer operations
+ABB-03,Workflow,abb,application,,"Steps, approvals and timers around an AI result",,current,Integration platform team
+ABB-04,Hand-over to a person,abb,business,,"Passes facts, steps taken and the open question to an employee",,current,Customer operations
+ABB-05,Model gateway,abb,technology,,"One access to approved models, with limits, records and data rules",,current,AI platform team
+ABB-06,Approved texts,abb,data,,"Policies and fixed wordings with owner and validity",,current,Policy owners
+ABB-07,Search,abb,data,,"Finds passages the user may see",,current,Data platform team
+ABB-08,Business interface,abb,application,,"Reads facts and starts actions under the rules of the system that owns them",,current,Integration platform team
+ABB-09,Data product,abb,data,,"Described data with owner, age and purpose",,current,Data platform team
+ABB-10,Event stream,abb,data,,"Changes as they happen",,current,Integration platform team
+ABB-11,Identity,abb,technology,,"Identity of person, use and agent through all layers",,current,Security architecture
+ABB-12,Prompt storage,abb,technology,,"Versions of prompts, linked to test results",,current,AI platform team
+ABB-13,Evaluation,abb,technology,,"Tests before a release and samples in operation",,current,Evaluation lead
+ABB-14,Register of uses,abb,business,,"Purpose, owner, tier, data class and dependencies of each use",,current,AI governance board
+ABB-15,Website content,abb,application,,"Pages that show generated or retrieved content",,current,Digital channels
+SBB-01,Store app and staff devices,sbb,application,ABB-01,"Existing app with an assistant component",Web Content Accessibility Guidelines 2.2,current,Digital channels
+SBB-02,Service system with side panel,sbb,application,"ABB-02,ABB-04","Case, suggestion and hand-over package in one screen",,current,Customer operations
+SBB-03,Workflow engine,sbb,application,ABB-03,"Existing engine of the integration platform",BPMN 2.0,current,Integration platform team
+SBB-04,Gateway service 1.3,sbb,technology,ABB-05,"Own thin service on the developer platform in two zones",OpenAPI 3.1,current,AI platform team
+SBB-05,Policy knowledge base,sbb,data,ABB-06,"45 returns rules and 140 merged documents",,current,Policy owners
+SBB-06,Enterprise search index,sbb,data,ABB-07,"Index with the user's rights and own filters",,current,Data platform team
+SBB-07,Order and stock interfaces,sbb,application,ABB-08,"Versioned interfaces with limits per caller",OpenAPI 3.1,current,Integration platform team
+SBB-08,Stock and sales data products,sbb,data,ABB-09,"Daily data for analyses",,current,Data platform team
+SBB-09,Order and delivery events,sbb,data,ABB-10,"Delay under five minutes",CloudEvents 1.0,current,Integration platform team
+SBB-10,Company identity service,sbb,technology,ABB-11,"Short-lived tokens for people and uses",OpenID Connect,current,Security architecture
+SBB-11,Prompt folders in the code repository,sbb,technology,ABB-12,"Versions yes, two versions side by side no",,containment,AI platform team
+SBB-12,Prompt service,sbb,technology,ABB-12,"Adds two versions side by side with their results",,current,AI platform team
+SBB-13,Evaluation service,sbb,technology,ABB-13,"Runs the test cases of every use in one night",,current,Evaluation lead
+SBB-14,Register in the architecture repository,sbb,business,ABB-14,"One entry per use",,current,AI governance board
+SBB-15,Web shop content service,sbb,application,ABB-15,"Existing service with a mark for generated text",,current,Digital channels

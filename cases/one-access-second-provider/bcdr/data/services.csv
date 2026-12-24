@@ -1,0 +1,9 @@
+service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
+Model gateway,1,2h,15m,5m,warm-standby,,2026-10-13,pass
+Access to models,1,2h,1h,0m,warm-standby,,2026-10-13,pass
+Order assistant,1,4h,1h,15m,warm-standby,Model gateway;Access to models,2026-10-14,partial
+Agents' copilot,2,8h,1h,15m,warm-standby,Model gateway;Access to models,2026-10-13,pass
+Store assistant,2,8h,1h,1h,warm-standby,Model gateway;Access to models,2026-10-13,pass
+Delivery-note matching,2,1d,4h,1h,warm-standby,Model gateway;Access to models,2026-10-13,pass
+Call summaries,3,3d,1d,1d,warm-standby,Model gateway;Access to models,2026-10-13,pass
+Invoice reader,3,5d,2d,1d,warm-standby,Model gateway;Access to models,2026-10-13,fail

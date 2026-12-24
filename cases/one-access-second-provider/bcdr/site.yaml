@@ -1,0 +1,5 @@
+summary: "Three levels for the day when a model does not answer, two exercises that found gaps, and one assumption about two providers that was true and not enough."
+section: "16.2, 16.4, 16.6, 18.6"
+shows:
+  - "An ISO 22301 continuity plan for AI uses with tolerances and exercises generated from a data file"
+  - "A switch that depends on a valid test"

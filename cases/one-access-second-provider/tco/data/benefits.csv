@@ -1,0 +1,13 @@
+scenario,item,year,amount
+A direct,Avoided cost of outages,1,4500
+A direct,Avoided cost of outages,2,4500
+A direct,Avoided cost of outages,3,4500
+B on the cloud platform,Avoided cost of outages,1,4500
+B on the cloud platform,Avoided cost of outages,2,4500
+B on the cloud platform,Avoided cost of outages,3,4500
+C European,Avoided cost of outages,1,4500
+C European,Avoided cost of outages,2,4500
+C European,Avoided cost of outages,3,4500
+D own operation,Avoided cost of outages,1,4500
+D own operation,Avoided cost of outages,2,4500
+D own operation,Avoided cost of outages,3,4500

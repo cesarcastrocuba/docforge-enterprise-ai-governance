@@ -1,0 +1,56 @@
+scenario,category,item,year,amount,kind
+One provider,Usage,Models of the first provider,1,182000,opex
+One provider,Usage,Models of the first provider,2,182000,opex
+One provider,Usage,Models of the first provider,3,182000,opex
+A direct,Usage,Models of the first provider,1,182000,opex
+A direct,Usage,Second model for six critical uses,1,84000,opex
+A direct,Usage,Provider C for two class A uses,1,7000,opex
+A direct,People,Second prompts and tests,1,23000,opex
+A direct,People,Switch and monitoring in the gateway,1,30000,capex
+A direct,Usage,Models of the first provider,2,182000,opex
+A direct,Usage,Second model for six critical uses,2,84000,opex
+A direct,Usage,Provider C for two class A uses,2,7000,opex
+A direct,People,Second prompts and tests,2,23000,opex
+A direct,Usage,Models of the first provider,3,182000,opex
+A direct,Usage,Second model for six critical uses,3,84000,opex
+A direct,Usage,Provider C for two class A uses,3,7000,opex
+A direct,People,Second prompts and tests,3,23000,opex
+B on the cloud platform,Usage,Models of the first provider,1,182000,opex
+B on the cloud platform,Usage,Second model for six critical uses,1,71000,opex
+B on the cloud platform,Usage,Provider C for two class A uses,1,7000,opex
+B on the cloud platform,People,Second prompts and tests,1,23000,opex
+B on the cloud platform,People,Switch and monitoring in the gateway,1,30000,capex
+B on the cloud platform,Usage,Models of the first provider,2,182000,opex
+B on the cloud platform,Usage,Second model for six critical uses,2,71000,opex
+B on the cloud platform,Usage,Provider C for two class A uses,2,7000,opex
+B on the cloud platform,People,Second prompts and tests,2,23000,opex
+B on the cloud platform,Usage,Models of the first provider,3,182000,opex
+B on the cloud platform,Usage,Second model for six critical uses,3,71000,opex
+B on the cloud platform,Usage,Provider C for two class A uses,3,7000,opex
+B on the cloud platform,People,Second prompts and tests,3,23000,opex
+C European,Usage,Models of the first provider,1,182000,opex
+C European,Usage,Second model for six critical uses,1,66000,opex
+C European,Usage,Provider C for two class A uses,1,7000,opex
+C European,People,Second prompts and tests,1,23000,opex
+C European,People,Switch and monitoring in the gateway,1,30000,capex
+C European,Usage,Models of the first provider,2,182000,opex
+C European,Usage,Second model for six critical uses,2,66000,opex
+C European,Usage,Provider C for two class A uses,2,7000,opex
+C European,People,Second prompts and tests,2,23000,opex
+C European,Usage,Models of the first provider,3,182000,opex
+C European,Usage,Second model for six critical uses,3,66000,opex
+C European,Usage,Provider C for two class A uses,3,7000,opex
+C European,People,Second prompts and tests,3,23000,opex
+D own operation,Usage,Models of the first provider,1,182000,opex
+D own operation,Infrastructure,Second model for six critical uses,1,210000,opex
+D own operation,Usage,Provider C for two class A uses,1,7000,opex
+D own operation,People,Second prompts and tests,1,23000,opex
+D own operation,People,Switch and monitoring in the gateway,1,30000,capex
+D own operation,Usage,Models of the first provider,2,182000,opex
+D own operation,Infrastructure,Second model for six critical uses,2,210000,opex
+D own operation,Usage,Provider C for two class A uses,2,7000,opex
+D own operation,People,Second prompts and tests,2,23000,opex
+D own operation,Usage,Models of the first provider,3,182000,opex
+D own operation,Infrastructure,Second model for six critical uses,3,210000,opex
+D own operation,Usage,Provider C for two class A uses,3,7000,opex
+D own operation,People,Second prompts and tests,3,23000,opex
