@@ -8,7 +8,7 @@ assumptions:
     why: "The cases of every repository share one enterprise."
     status: proposed
   - id: calendar
-    value: "Redesign of the order service from 13 April to 12 June 2026, in operation from 1 July; refund limit of 20 euros from 1 October 2026; store assistant in twelve pilot stores from 6 July to 28 August 2026; six steps of 28 stores from 31 August to 9 November 2026; ranking in the fourth step in October; presentation on 11 December 2026"
+    value: "Redesign of the order service from 13 April to 12 June 2026, in operation from 1 July; refund limit of 20 euros from 1 October 2026; store assistant in twelve pilot stores from 6 July to 28 August 2026; six steps of 28 stores from 31 August to 9 November 2026; ranking in the fourth step in October; presentation on 11 December 2026; outage on Saturday 19 December 2026, with fewer seasonal staff hired for that winter"
     used_in: [case, value-stream, operating-model, readiness, deck]
     why: "The handbook gives nine weeks for the redesign, steps every two weeks, five weeks and three weeks in the pilot, and the order of events. The dates respect them, the launch of the order assistant on 2 March 2026, the portfolio roadmap and the winter peak."
     status: proposed

@@ -1,0 +1,69 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: first-store-agents
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, with the portfolio, the calendar and the figures of the earlier cases"
+    used_in: [case, agent-mandate, postmortem, board-report]
+    why: "The cases of every repository share one enterprise."
+    status: proposed
+  - id: calendar
+    value: "Mandates approved on 22 January 2027; pilot from 1 February; event from 6 May, found on 27 May; proposals from 29 May to 7 June; review on 15 June; report for July to September 2027, meeting on 15 October; pilot extended to 30 September. The second year of the programme runs from October 2026 to September 2027"
+    used_in: [case, agent-mandate, postmortem, board-report]
+    why: "The handbook gives the fourth month, three weeks, nine days, a change of design in June and the fourth quarter of the second year, without dates."
+    status: proposed
+  - id: mandate-details
+    value: "Lower limit of 150 euros in February; limits per store, week, month and hour; answer by 18:00; weight of 30% for reduced sales; effect of the switch within five minutes; exercise of March 2027; thresholds of 10%, 15 points and 8%; manual check until 25 June; monthly manual day"
+    used_in: [agent-mandate, postmortem]
+    why: "The handbook gives 300 euros per article and day, approval for new articles, the store manager's switch and a lower weight without a value."
+    status: proposed
+  - id: orders-in-may
+    value: "Every single order of May was within 300 euros while weekly quantities grew"
+    used_in: [agent-mandate]
+    why: "The handbook says that each agent worked within its limits."
+    status: proposed
+  - id: loss-parts
+    value: "52,000 euros divided into 39,000 for goods and 13,000 for reductions; 11 hours a week per affected store; limit of 100,000 euros for class 3; about 390,000 euros for 180 stores (52,000 times 180 divided by 24)"
+    used_in: [postmortem]
+    why: "The handbook gives the total."
+    status: proposed
+  - id: average-of-stores
+    value: "The other fifteen stores stayed at 14% below the starting value, so the average of 24 stores was plus 3%; minus 14% at the end of April; report without trend that marks values from 5%"
+    used_in: [postmortem]
+    why: "The handbook gives 14% less waste after three months and 31% more in nine stores; the average is calculated."
+    status: proposed
+  - id: store-conditions
+    value: "One large fish delivery a week in the nine stores; warm weather on 6 May; other managers had noticed the salmon; one day between finding and decision"
+    used_in: [postmortem]
+    why: "The handbook gives nine of 24 stores without a reason."
+    status: proposed
+  - id: correction-results
+    value: "Options of 28 May; one percentage point more empty shelves in the simulation; replay of the new threshold (20 May in the first store, 24 to 27 May in the others); 15 registered agents and three in stores; no new agent on shared data until 30 July; tickets and due dates"
+    used_in: [postmortem, agent-mandate]
+    why: "The handbook gives the correction, the joint simulation and the new measure."
+    status: proposed
+  - id: report-measures
+    value: "Cost per solved contact 1.80 euros in the previous quarter and target; regular use 55% and 57%; incidents 2 and 1; owners 98% and 100%; agents with described effects 40% and 100%; six of six critical uses"
+    used_in: [board-report]
+    why: "The handbook shows six of the twelve measures and the 1.64 euros."
+    status: proposed
+  - id: report-definition
+    value: "A contact counts as solved if the customer does not write or call again within a day; stores are not included; the rule of seven days comes with the correction"
+    used_in: [board-report, case]
+    why: "The handbook says that customers came back in a different channel, which nobody had connected."
+    status: proposed
+  - id: report-requests
+    value: "60 more stores for 140,000 euros; pilot without the control point for 105,000 (half of 210,000), of which 63,000 once and 1,750 per store; 35,000 for two trainers; mandates renewed for 24 stores until 31 January 2028; about 182,000 euros for 84 stores (52,000 times 84 divided by 24); waste 12% below the starting value since June; limit of 100,000 euros a quarter; two uses ended for 90,000 euros; contracts ending in summer 2028"
+    used_in: [board-report]
+    why: "The handbook gives the form of the report and not its requests."
+    status: proposed
+  - id: report-appendix
+    value: "Weaknesses of the measures; about 50 planted errors a quarter; forecast error for fish at 21%; measured benefit of 0.6 and estimated benefit of 0.9 million euros; running costs of 1.9 million euros"
+    used_in: [board-report]
+    why: "The handbook asks for definitions, sources and weaknesses, and gives the confirmed benefit."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [agent-mandate, postmortem, board-report]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed

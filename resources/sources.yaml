@@ -376,3 +376,52 @@ sources:
     title: "One access, second provider case: illustrative assumptions (cases/one-access-second-provider/assumptions.yaml)"
     publisher: "DocForge enterprise AI governance examples"
     date: "2026-12-24"
+  - id: sta-handbook-11-1
+    title: "Enterprise AI Governance Handbook, Section 11.1: The EU AI Act and Its Timeline"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch11-ai-regulatory-landscape.qmd"
+  - id: sta-handbook-13-6
+    title: "Enterprise AI Governance Handbook, Section 13.6: Worked Example — Assessing Candidate Screening"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: sta-handbook-19-1
+    title: "Enterprise AI Governance Handbook, Section 19.1: Agents as Enterprise Actors"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: sta-handbook-19-3
+    title: "Enterprise AI Governance Handbook, Section 19.3: Mandates, Limits and Approvals"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: sta-handbook-19-6
+    title: "Enterprise AI Governance Handbook, Section 19.6: Worked Example — Registering the First Store Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: sta-handbook-21-5
+    title: "Enterprise AI Governance Handbook, Section 21.5: Post-Market Monitoring and Incidents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch21-assurance-audit-and-certification.qmd"
+  - id: sta-handbook-22-2
+    title: "Enterprise AI Governance Handbook, Section 22.2: Value and Adoption Indicators"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch22-metrics-and-board-reporting.qmd"
+  - id: sta-handbook-22-6
+    title: "Enterprise AI Governance Handbook, Section 22.6: Worked Example — The Quarterly AI Report"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch22-metrics-and-board-reporting.qmd"
+  - id: sta-assumptions
+    title: "First store agents case: illustrative assumptions (cases/first-store-agents/assumptions.yaml)"
+    publisher: "DocForge enterprise AI governance examples"
+    date: "2026-12-24"
+  - id: scr-omnibus
+    title: "Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 (Digital Omnibus on AI)"
+    publisher: "European Union"
+    date: "2026-07-24"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"

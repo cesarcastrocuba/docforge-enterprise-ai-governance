@@ -53,8 +53,8 @@ assumptions:
     why: "The handbook gives 4, 17 and 31 controls, twelve automatic ones on the platform and examples by subject."
     status: proposed
   - id: exceptions
-    value: "AIX-04 for the visible group and AIX-05 for the automatic switch-off, both until 20 May 2027; test of the manual switch-off in 14 minutes on 9 December 2026"
-    used_in: [ai-impact-assessment, adr, control-matrix, risk-register]
+    value: "AIX-04 for the visible group and AIX-05 for the automatic switch-off, both until 20 May 2027 and then extended by six months; test of the manual switch-off in 14 minutes on 9 December 2026"
+    used_in: [case, ai-impact-assessment, adr, control-matrix, risk-register]
     why: "In the handbook, the groups were shown in order and an automatic switch-off came only later, while the principle and the high-risk profile ask for both."
     status: proposed
   - id: risk-scores

@@ -119,7 +119,7 @@ At 3.10 euros per contact, the assistant must resolve about 152,000 contacts a y
 | Scenario | Of all contacts | Of its conversations | Yearly net | Net present value |
 | :--- | ---: | ---: | ---: | ---: |
 | Low | 20% | 33% | −98 | −944 |
-| Break-even | 25% | 42% | 0 | −427 |
+| Break-even | 25% | 42% | 0 | −462 |
 | Expected | 30% | 50% | 88 | −30 |
 | High | 45% | 75% | 367 | 1,342 |
 

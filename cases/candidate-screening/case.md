@@ -134,6 +134,9 @@ scores of the risks are illustrative; `assumptions.yaml` lists them.
 - **The documents had named it.** The assumption stands in the register, the missing figure in the
   control matrix and the function in the decision record. Each entry had an owner. Nobody had put the
   three together, and the figure had waited for the supplier's report *(link assumed)*.
+- **The exceptions had been extended.** Both ended on 20 May 2027. The supplier could still not hide the
+  group. The board, which had promised nothing, extended them by six months, because every
+  figure looked good *(assumed)*. It asked for no new figure.
 - **What was done.** The group refusal was stopped on the same day. Of 640 applications examined
   again, 41 led to an invitation and 17 people were hired. Files of the lowest group now appear at
   random between the others, without a label. The share of opened files is measured every week, and

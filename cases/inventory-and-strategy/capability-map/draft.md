@@ -120,7 +120,7 @@ The generated table gives the home, the owner and the tools of each one. The AI 
 | Sourcing | 4 | 2 | Good contracts on price; no duty to announce new AI features |
 | Data and knowledge | 4 | 2 | Good order and stock data; 140 policy documents, several in conflict, few with an owner |
 | Platform | 3 | 2 | Two teams on the gateway, the others with their own keys |
-| Evaluation | 3 | 1 | Of three elevated uses, one had a test set, one had ten questions in a spreadsheet, one had nothing |
+| Evaluation | 3 | 1 | Of four elevated uses, one had a test set, one had ten questions in a spreadsheet, two had nothing |
 | Engineering and delivery | 3 | 3 | Releases are automated and can be reversed |
 | Skills and change | 3 | 2 | Training covers the tool, not when to overrule it |
 | Inventory and classification | 3 | 3 | All nine entries matched reality; an outside check found one use that was missing |

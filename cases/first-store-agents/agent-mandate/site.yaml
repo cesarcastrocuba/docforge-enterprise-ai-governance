@@ -1,0 +1,5 @@
+summary: "What the order agent may do alone, what it must ask and what it must never do, rewritten after it met another agent."
+section: "19.1, 19.3, 19.6"
+shows:
+  - "An agent mandate with actions, limits and effects generated from data files"
+  - "Automatic withdrawal of authority when a business measure worsens"

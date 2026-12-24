@@ -1,0 +1,6 @@
+id,actions,per,value,unit,enforced_by,when_reached
+L-01,A-02,case,300,euros per article and day,Control point,Order waits for the store manager
+L-02,A-02,day,4000,euros per store,Control point,Remaining orders become proposals
+L-03,A-02,week,20,% above the average quantity of the last four weeks for an article,Control point,The article becomes a proposal
+L-04,A-02,month,25,% above the quantity of the same weeks last year for an article,Control point,The article becomes a proposal and the owner is informed
+L-05,A-02,hour,120,order lines per store,Control point,Agent pauses in this store; on-call service is informed

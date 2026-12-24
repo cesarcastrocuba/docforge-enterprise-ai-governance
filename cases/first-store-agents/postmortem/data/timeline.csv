@@ -1,0 +1,13 @@
+time,event,source
+2027-01-22T14:00:00+01:00,The AI governance board approves three mandates; two examiners checked the order agent and the price agent in the same week,Minutes of the board
+2027-02-01T05:00:00+01:00,The pilot starts in 24 stores with lower limits; full limits follow in March,Control point record
+2027-04-30T18:00:00+02:00,Review after three months: waste 14% lower on average and 5.5 hours less work a week per store,Pilot report
+2027-05-06T06:00:00+02:00,"The price agent reduces salmon by 40% in the first of the nine stores, and it sells out",Price record
+2027-05-13T06:00:00+02:00,"The order agent has ordered more salmon; stock is too high, and the price falls again",Order and price records
+2027-05-20T06:00:00+02:00,"The pattern repeats and reaches salads; both agents stay within their limits, and no alarm is raised",Order and price records
+2027-05-24T09:00:00+02:00,"The weekly waste report shows plus 3% against the starting value for the 24 stores together; it shows no trend, and nobody asks a question",Waste report
+2027-05-27T09:40:00+02:00,A store manager calls the owner of the order agent with four weeks of salmon in a pencil table,Call note
+2027-05-27T15:30:00+02:00,"Both owners compare their data for the first time and find the pattern in nine stores, with waste 31% above the starting value in the week to 23 May",Meeting note
+2027-05-28T16:00:00+02:00,"The order agent is switched back to proposals in all 24 stores, from the order run of 29 May at 05:00",Control point record
+2027-06-04T11:00:00+02:00,"The board approves version 1.1 of both mandates after a joint simulation with six months of data",Minutes of the board
+2027-06-07T05:00:00+02:00,The order agent orders within limits again; reduced sales carry a mark,Control point record
