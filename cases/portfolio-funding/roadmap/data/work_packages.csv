@@ -13,7 +13,7 @@ U-01R,Order assistant: returns questions,Wave 2,2026-Q1,2026-Q1,U-01;F-05,Custom
 U-06,Agents' copilot,Wave 2,2026-Q1,2026-Q2,F-02;F-05,Customer assistant team
 U-07,Store order proposals,Wave 2,2026-Q2,2026-Q3,F-02;U-02,Forecasting team
 U-08,Policy search for stores,Wave 2,2026-Q3,2026-Q3,F-02;F-05,Store operations
-U-09,Call summaries,Wave 2,2026-Q2,2026-Q3,F-02,Customer operations
+U-09,Call summaries,Wave 2,2026-Q2,2026-Q2,F-02,Customer operations
 U-10,Invoice reader,Wave 2,2026-Q2,2026-Q3,,Finance systems
 U-11,Substitution suggestions,Wave 3,2026-Q4,2027-Q1,F-02;U-02,Supply chain domain
 U-12,Contract terms,Wave 3,2026-Q4,2027-Q1,F-02,Purchasing

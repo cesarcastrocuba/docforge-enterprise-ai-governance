@@ -234,7 +234,7 @@ The evaluation service has its own plan, because its limit of three decides what
 | 2025 Q4 | Order assistant, product descriptions, fresh-food forecast |
 | 2026 Q1 | Order assistant with returns, copilot, product descriptions for home |
 | 2026 Q2 | Copilot, order proposals, call summaries |
-| 2026 Q3 | Order proposals, call summaries, policy search |
+| 2026 Q3 | Order proposals, policy search |
 | 2026 Q4 | Substitution suggestions, contract terms |
 
 : Places in the evaluation service [@prt-assumptions] {#tbl-slots}
