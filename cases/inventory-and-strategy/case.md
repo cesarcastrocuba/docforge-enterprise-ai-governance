@@ -38,14 +38,14 @@ acquisition is absorbing management attention *(handbook 2.6)*.
 
 ## 3. Current state
 
-| Area | June 2025 |
+| Area | 2025, before the strategy |
 | --- | --- |
 | Known AI systems | 12, from IT; 5 of them with a named business owner *(handbook 1.6)* |
 | Pilots running | 26, in every function *(handbook 2.6)* |
 | AI spend on what later became the focus | About 20% *(handbook 2.6)* |
-| Writing assistant | 400 licences, "adoption of 71%" and no baseline *(handbook 1.5)* |
+| Writing assistant | 400 licences, "adoption of 71%" and no baseline *(handbook 1.3)* |
 | Rules for employees | None specific to AI *(handbook 1.6)* |
-| Self-declared maturity | 2.9 of 5, from eleven managers, in autumn *(handbook 3.2)* |
+| Self-declared maturity | 2.9 of 5, from eleven managers, once asked in autumn *(handbook 3.2)* |
 
 ## 4. The problem
 
@@ -145,13 +145,14 @@ split of the foundation budget are illustrative; `assumptions.yaml` lists them.
 - **Nobody watched the triggers.** The strategy had made the shopping assistant wait for two
   triggers, and the marketing director who was to watch them left the company. In the second year a
   competitor launched one. Only the review of a hurried project showed that both triggers had been
-  met four months earlier *(handbook 2.6)*. The presentation of September 2026 lists the wait and
-  says nothing about its triggers, which was the last chance to notice. A wait now belongs to a
+  met four months earlier *(handbook 2.6)*. The presentation of September 2026 names the
+  two triggers and does not say that nobody has checked them, which was the last chance to
+  notice. A wait now belongs to a
   role, and each quarterly review opens with the state of all triggers.
 
 ## Provenance
 
-The facts come from Sections 1.5, 1.6, 2.1 to 2.6, 3.1 to 3.6, 5.3, 6.6 and 14.1 of the
+The facts come from Sections 1.2, 1.3, 1.6, 2.1 to 2.6, 3.1 to 3.6, 4.3, 5.3, 6.6, 9.6, 13.6, 14.1 and 20.4 of the
 *Enterprise AI Governance Handbook*. Quillmere, its strategy and its calendar are those of the
 [enterprise architecture examples](https://github.com/cesarcastrocuba/docforge-enterprise-architecture),
 where the generative AI case follows the order assistant into production.

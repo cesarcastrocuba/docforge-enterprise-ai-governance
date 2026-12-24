@@ -123,13 +123,13 @@ The generated table gives the home, the owner and the tools of each one. The AI 
 | Evaluation | 3 | 1 | Of three elevated uses, one had a test set, one had ten questions in a spreadsheet, one had nothing |
 | Engineering and delivery | 3 | 3 | Releases are automated and can be reversed |
 | Skills and change | 3 | 2 | Training covers the tool, not when to overrule it |
-| Inventory and classification | 3 | 3 | All nine entries matched reality, two after small corrections |
+| Inventory and classification | 3 | 3 | All nine entries matched reality; an outside check found one use that was missing |
 | Monitoring and incidents | 3 | 1 | Availability is watched; nobody would notice a wrong answer |
 | Audit and reporting | 2 | 1 | No AI use has been audited |
 
 : Claimed and evidenced levels, December 2025 {#tbl-claims}
 
-The levels and the evaluation finding come from the review [@inv-handbook-3-6] [@inv-handbook-3-2]; the wording of the other findings is illustrative [@inv-assumptions]. Nobody lied. A manager remembers the policy that was approved and not the project that ignored it. The manager responsible for evaluation thanked us for the 1: two budgets in a row had refused the role that this level explains.
+The levels and the evaluation finding come from the review [@inv-handbook-3-6] [@inv-handbook-3-2]; the notes of the visits support the other findings [@inv-assumptions]. Nobody lied. A manager remembers the policy that was approved and not the project that ignored it. The manager responsible for evaluation thanked us for the 1: two budgets in a row had refused the role that this level explains.
 
 ## The four that fell by two {#sec-fell}
 
@@ -137,8 +137,8 @@ Sourcing, data and knowledge, evaluation, and monitoring lost two levels each. T
 
 | Waiting use | Waits for | Why it cannot go around it |
 | :--- | :--- | :--- |
-| Order assistant, topic returns | Data and knowledge; evaluation | It would quote whichever of four return policies it finds, and nobody could measure how often |
-| Agent copilot | Monitoring and incidents | A wrong suggestion reaches a customer through a person, so no alarm would sound |
+| Order assistant, topic returns | Data and knowledge; evaluation | It would quote whichever return policy it finds. Its test set covers returns but not refunds, and nobody has signed a threshold |
+| Agent copilot | Monitoring and incidents | A wrong suggestion reaches a customer through a person, and no agreed route says who switches it off |
 | Call summaries from a supplier | Sourcing | The contract does not say what the supplier may do with the recordings |
 | Product texts | Evaluation | Nobody has defined a usable text, so every reviewer decides anew |
 
@@ -149,6 +149,8 @@ The average hides this. An enterprise with 1.8 everywhere would have a slow, eve
 ## What the map does not say {#sec-limits}
 
 A low level is no reason to invest. Audit and reporting is at 1 and gets a target of 2, because 47 uses do not need the apparatus of a bank. Neither does the map prove that higher is better: from now on it is shown next to the number of waiting uses and the time to first release, and if those do not move, the levels are worth nothing.
+
+The architect who led this review also owns the inventory, and entries drawn from a register cannot reveal what the register lacks. The head of internal audit therefore checked it from outside, with 30 contracts and one week of network records. One use was missing, a translation tool in logistics, and is now registered [@inv-assumptions]. The level stands, with that remark.
 
 The sample is small. Nine of 47 uses can miss a weakness that only a tenth would show, and the three minimal uses told us little about monitoring. The yearly review will draw other uses.
 
@@ -207,12 +209,12 @@ items:
 | Owners for customer policies | One valid text each for returns, delivery and refunds, with a named owner | Order assistant |
 | Notice clause | The first supplier announces an AI feature before activating it | Human resources director |
 | Gateway for customer-facing uses | No customer-facing use calls a model with its own key | Agent copilot |
-| AI incident route | A wrong answer reported on a Saturday reaches a person who can switch the use off | Agent copilot |
+| AI incident route for all uses | A wrong answer reported on a Saturday reaches a person who can switch the use off | Agent copilot |
 | Training for supervisors | A team leader can say when to overrule a suggestion, with an example | Agent copilot |
 
 : How we will know that an increment works {#tbl-increments}
 
-The copilot will launch in March, before wave 2 is complete. Until then it runs with a manual measure: two experienced agents read 50 suggestions a day. Waiting would have cost more than reading.
+The order assistant and the copilot launch in March, before wave 2. The architecture review of 10 December therefore made an incident definition and a tested switch a condition of their launch, due on 13 February and delivered by their own project. Wave 2 turns that local answer into a route for every use. Until the evaluation service watches the copilot, two experienced agents also read 50 of its suggestions a day.
 
 **An objection on the record.** The data science lead wanted the feature store first. Only forecasting would use it, and forecasting works well enough today, so it stays in wave 3. The written objection is kept with this decision [@inv-handbook-3-4].
 

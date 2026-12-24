@@ -16,7 +16,7 @@ Kicker: Executive committee · 25 September 2026
 First year of the AI strategy
 
 Note:
-You approved the strategy on 12 September 2025. Today: what we knew then and know now, what moved, one figure we reported too high, and three decisions for the second year.
+You approved the strategy on 12 September 2025. Today: what we knew then and know now, what moved, one incident, one figure we reported too high, and three decisions for the second year.
 
 ---
 
@@ -47,7 +47,7 @@ items:
 Source: [@inv-handbook-1-6]
 
 Note:
-The remaining 19 were our own. A recruiter found the most serious one for us: a ranking of applicants that a supplier had switched on in a normal release. That is why the register counts uses and not products, and why new contracts require notice before activation. The number of pilots comes from the strategy work of the same summer.
+The remaining 19 were our own, and the 26 pilots are counted in the strategy. A recruiter found the most serious one for us: a ranking of applicants that a supplier had switched on in a normal release. That is why the register counts uses and not products, and why new contracts require notice before activation.
 
 ---
 
@@ -79,7 +79,24 @@ Sixty per cent of the money for the focus, 25 for foundations, 15 for literacy a
 
 <!-- layout: section -->
 # What moved in a year
-Money, pilots and waiting time
+Results for customers, and the money behind them
+
+---
+
+<!-- layout: comparison -->
+Kicker: Results for customers and stores
+# Order service met its target; the other two are close
+
+| Measure | Before | Now | Target |
+| :--- | :--- | :--- | :--- |
+| Order contacts solved without staff | 0 | 34% | One third {.highlight} |
+| Forecast error, fresh food | 22% | 17%, pilot stores | 15% |
+| Hours per product launch | 14 | 10, clothing only | 9 |
+
+Source: [@inv-assumptions]
+
+Note:
+The 34% is six months after launch. It had a price. In March the assistant told 214 customers a return period that no longer applied. We honoured all of them, and the policy it had quoted now has an owner. The forecast figure comes from the pilot stores and the clothing figure from one category, so neither is a result for the company yet.
 
 ---
 
@@ -98,6 +115,12 @@ Source: [@inv-handbook-2-6]
 
 Note:
 In the first six months, 14 proposals were answered by pointing to the Not now list. That row caused the longest discussion in this room and has saved the most time since. The nine weeks were measured before the new intake opened.
+
+---
+
+<!-- layout: section -->
+# Why uses reach production sooner
+Four abilities that were missing
 
 ---
 
@@ -163,13 +186,13 @@ Kicker: What changed because of it
 - Invented sets marked, not deleted
 
 ## Consequence
-- Releases on invented sets are repeated
+- Two internal assistants repeat their release
 - Target of level 4 by June 2027 is at risk
 
-Source: [@inv-assumptions]
+Source: [@inv-handbook-3-6]
 
 Note:
-We tell you in the same meeting as the good results. If this had come out in an audit, you would rightly doubt the other figures too.
+The order assistant and the copilot are not affected: their cases come from real contacts and their owner has signed. The two assistants that repeat their release serve employees only. We tell you in the same meeting as the good results. If this had come out in an audit, you would rightly doubt the other figures too.
 
 ---
 

@@ -6,13 +6,8 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
-  - id: inv-handbook-1-4
-    title: "Enterprise AI Governance Handbook, Section 1.4: Enterprise, System and Software Levels"
-    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
-    date: "2026-12-24"
-    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
-  - id: inv-handbook-1-5
-    title: "Enterprise AI Governance Handbook, Section 1.5: The Enterprise AI Lifecycle"
+  - id: inv-handbook-1-3
+    title: "Enterprise AI Governance Handbook, Section 1.3: AI as a General-Purpose Technology"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch01-enterprise-ai-foundations.qmd"
@@ -91,11 +86,11 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch09-ai-governance-operating-model.qmd"
-  - id: inv-handbook-12-2
-    title: "Enterprise AI Governance Handbook, Section 12.2: Discovering Embedded and Shadow AI"
+  - id: inv-handbook-13-6
+    title: "Enterprise AI Governance Handbook, Section 13.6: Worked Example — Assessing Candidate Screening"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
-    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch12-ai-inventory-and-risk-tiering.qmd"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
   - id: inv-handbook-14-1
     title: "Enterprise AI Governance Handbook, Section 14.1: From Principles to Controls"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
@@ -111,11 +106,6 @@ sources:
     publisher: "European Union"
     date: "2024-07-12"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
-  - id: inv-ai-omnibus
-    title: "Regulation (EU) 2026/1744 amending the Artificial Intelligence Act (Digital Omnibus on AI)"
-    publisher: "European Union"
-    date: "2026-07"
-    url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
   - id: inv-oecd
     title: "Recommendation of the Council on Artificial Intelligence (OECD AI Principles), as revised in 2024"
     publisher: "OECD"

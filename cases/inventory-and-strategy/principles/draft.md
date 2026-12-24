@@ -18,11 +18,12 @@ document_control:
     - "Works council (AIP-01)"
   approvers:
     - "AI governance board"
+    - "Board of directors (risk appetite, RL-3 and RL-4, 19 September 2025)"
   history:
     - version: "1.0.0"
       date: "2025-09-26"
       author: "Chief architect"
-      changes: "Seven principles and four red lines adopted at the board's first meeting; the risk appetite agreed with the strategy"
+      changes: "Seven principles and four red lines adopted at the board's first meeting; the risk appetite as agreed by the board of directors on 19 September"
     - version: "1.1.0"
       date: "2026-03-13"
       author: "Enterprise AI architect"
@@ -47,22 +48,22 @@ The principles below are generated from the data file that also feeds the use re
 
 # Red Lines {#sec-red_lines}
 
-A red line is a use that we will not pursue, whatever its value. There is no exception route. Two lines come from the law, and two are our own choice, approved by the executive committee because they give up value on purpose.
+A red line is a use that we will not pursue, whatever its value. There is no exception route. Two lines come from the law, and two are our own choice, agreed by the board of directors because they give up value on purpose.
 
 | Line | We do not | Source | How it is checked |
 | :--- | :--- | :--- | :--- |
 | RL-1 | Manipulate people, or exploit age, disability or a difficult situation, to change what they do | Law: Article 5(1)(a) and (b) [@inv-ai-act] | First question of the intake page |
-| RL-2 | Build face databases by collecting images at random, or sort people by sensitive traits from biometric data | Law: Article 5(1)(e) and (g) [@inv-ai-act] | Intake page; supplier questionnaire |
+| RL-2 | Build face databases by scraping images from the internet or cameras without a target, or sort people by sensitive traits from biometric data | Law: Article 5(1)(e) and (g) [@inv-ai-act] | Intake page; supplier questionnaire |
 | RL-3 | Set prices by person | Our choice; our data policy already said so [@inv-handbook-2-5] | Price engine accepts no customer attribute |
-| RL-4 | Analyse emotions in calls or in stores | Our choice; the law prohibits it for employees at work, not for customers [@inv-ai-act] | Supplier release notes, each quarter |
+| RL-4 | Analyse emotions in calls or in stores | Our choice; the law prohibits it for employees at work, medical and safety reasons apart, and not for customers [@inv-ai-act] | Supplier release notes, each quarter |
 
 : Red lines {#tbl-red-lines}
 
-**RL-4 was tested within five months.** A supplier of contact-centre software offered a mood score for each caller at no extra cost. The operations director turned it off in one afternoon and referred to this page instead of asking for a meeting [@inv-handbook-2-5]. The feature also scored the agents' voices, which Article 5(1)(f) prohibits [@inv-assumptions]. Free of charge was the most persuasive argument we have met so far.
+**RL-4 was tested within five months.** A supplier of contact-centre software offered a mood score for each caller at no extra cost. The operations director turned it off in one afternoon and referred to this page instead of asking for a meeting [@inv-handbook-2-5]. The feature also scored the agents' voices, which Article 5(1)(f) prohibits at work [@inv-ai-act]. Free of charge was the most persuasive argument we have met so far.
 
 # Risk Appetite {#sec-appetite}
 
-The board that says only what must not go wrong has asked for inaction, so the last row limits caution [@inv-handbook-2-2].
+The board of directors agreed five statements with the strategy. The AI governance board may propose changes and may not make them [@inv-handbook-9-6]. The last row limits caution, because a board that says only what must not go wrong has asked for inaction [@inv-handbook-2-2].
 
 | What may go wrong | Statement |
 | :--- | :--- |
@@ -98,7 +99,7 @@ items:
     text: "Sample of files each quarter"
 ```
 
-In February the enterprise AI architect asked of each principle: which control would disappear if we deleted this one? For two of the seven the answer was "none" [@inv-handbook-14-1]. AIP-07 had no content, and now it has a rule. AIP-05 had no control, because no contract mentioned test sets; it entered the supplier clauses that procurement has used since January.
+In December the enterprise AI architect asked of each principle: which control would disappear if we deleted this one? For two of the seven the answer was "none" [@inv-handbook-14-1]. AIP-07 had no content, and with this version it has a rule. AIP-05 had no control, because no contract mentioned test sets; one entered the supplier clauses that procurement has used since January.
 
 | Principle | Review question | Control | Check |
 | :--- | :--- | :--- | :--- |
@@ -117,7 +118,7 @@ In February the enterprise AI architect asked of each principle: which control w
 A list suggests that all principles can be satisfied together. Teams find out otherwise, and settle it silently in code. We record each conflict with who decided and why. A ranking would be shorter, and wrong in the next case [@inv-handbook-2-5].
 
 - **Fair treatment against AIP-04.** To see whether the candidate ranking treats groups equally, we need data that applicants gave for another purpose. *Decided by the board:* the test may use a voluntary, separate sample with its own notice; the attributes never enter the tool.
-- **AIP-01 against speed.** Applicants wait 23 days for a first answer, and automatic refusals would cut that to one. *Decided by the head of human resources with the works council:* no automatic refusal. Speed is sought in how files reach the recruiter.
+- **AIP-01 against speed.** Applicants wait 23 days for a first answer [@inv-handbook-13-6], and automatic refusals would cut that to one. *Decided by the head of human resources with the works council:* no automatic refusal. Speed is sought in how files reach the recruiter.
 - **AIP-02 against fraud prevention.** An honest explanation of a refused refund can teach a fraudster the rule. *Decided by the head of customer operations:* the customer learns that an automated check took part and how to reach a person, not which signal decided.
 - **AIP-07 against AIP-06.** The smallest model that passes leaves little margin. *Decided by the board:* passing includes the margin that the owner signed. If the margin feels thin, the threshold is wrong and not the principle.
 
@@ -145,7 +146,7 @@ The principles say what we hold to. Requirements live in documents that speciali
 
 | Document | Principles | Status |
 | :--- | :--- | :--- |
-| Risk tiers and one page of controls per tier | AIP-01, AIP-02, AIP-06 | Mandatory; first version due in the second quarter |
+| Risk tiers and one page of controls per tier | AIP-01, AIP-02, AIP-06 | Mandatory since January 2026 |
 | Approved models and the data classes each may receive | AIP-04, AIP-07 | Mandatory; enforced at the gateway for the uses connected to it |
 | Supplier clauses: notice before activation, export of tests and logs | AIP-05 | Mandatory in new contracts |
 | Evaluation guideline: test sets, thresholds, margins | AIP-06 | Guideline until the evaluation service covers all elevated uses |
@@ -157,16 +158,18 @@ The principles say what we hold to. Requirements live in documents that speciali
 
 1. The business owner asks, naming the principle, the use, the reason and the end date. A project cannot ask for itself.
 2. The AI governance board decides, since exceptions from controls are one of its nine decisions [@inv-handbook-9-6].
-3. An exception carries a compensating measure and ends on its date. An expired one is a finding.
+3. An exception carries a compensating measure and lasts six months at most, with one extension [@inv-handbook-20-4]. An expired one is a finding.
 4. No exception exists for red lines or for legal duties [@inv-handbook-20-4].
+
+The register holds three open exceptions [@inv-assumptions]. The first has no second extension: the payment provider signs the clause or the use returns to the portfolio meeting.
 
 | Exception | Principle | Use | Compensating measure | Expires |
 | :--- | :--- | :--- | :--- | :--- |
-| AIX-01 | AIP-05 | Fraud score of the payment provider | Our own monthly sample of refused payments | 2026-12-31 |
+| AIX-01 | AIP-05 | Fraud score of the payment provider | Our own monthly sample of refused payments | 2026-08-31 |
 | AIX-02 | AIP-06 | Translation of internal notices | Reader feedback button; no customer text | 2026-06-30 |
-| AIX-03 | AIP-04 | Meeting notes tool in the legal department | No personal data; list of meetings kept | 2026-04-30 |
+| AIX-03 | AIP-07 | Contract comparison in procurement, on the largest model | Smaller model tested again at the next release | 2026-07-31 |
 
-: Open exceptions on 13 March 2026 (illustrative) {#tbl-exceptions}
+: Open exceptions on 13 March 2026 {#tbl-exceptions}
 
 # Governance and Review {#sec-review}
 

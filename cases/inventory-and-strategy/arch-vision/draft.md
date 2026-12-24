@@ -29,14 +29,14 @@ document_control:
     - version: "1.1.0"
       date: "2025-09-12"
       author: "Chief architect"
-      changes: "Direction C chosen; the Not now list and its triggers added at the committee's request; approved"
+      changes: "Direction C chosen; the Not now list, its triggers and the risk statements added at the committee's request; approved"
 ---
 
 # Problem and Opportunity {#sec-problem_and_opportunity}
 
-In June, internal audit asked which AI systems Quillmere uses. The answer had 12 entries. Six weeks of discovery found 47: 19 built or commissioned by us, 19 embedded in products we had bought, and 9 tools that employees used without approval [@inv-handbook-1-6]. We were not short of AI. We were short of a reason for each use, and of anybody who answered for it: 5 of the 12 systems had a named business owner.
+In June, internal audit asked which AI systems Quillmere uses. The answer had 12 entries. Discovery found 47: 19 built or commissioned by us, 19 embedded in products we had bought, and 9 tools that employees used without approval [@inv-handbook-1-6]. We were not short of AI. We were short of a reason for each use, and of anybody who answered for it: 5 of the 12 systems had a named business owner.
 
-The scoping also corrected itself. The first register listed products, so our human resources suite appeared as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and nobody on this committee needs convincing that the difference matters.
+The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and the ranking became the 47th. Nobody on this committee needs convincing that the difference matters.
 
 @fig-vision-discovery gives the position on 5 September, after the register had been rebuilt.
 
@@ -85,7 +85,7 @@ This vision adds no goal of its own. It serves the three goals of the business s
 Three drivers explain the timing:
 
 - **AI arrives without a decision.** Nineteen of 47 uses came inside a product. Suppliers will add more with each release.
-- **The law has started.** The AI Act's prohibited practices and the duty of AI literacy have applied since 2 February 2025. The duties for high-risk systems listed in Annex III, such as candidate selection, are set for 2 August 2026 [@inv-ai-act].
+- **The law has started.** The AI Act's prohibited practices and the duty of AI literacy have applied since 2 February 2025. The duties for high-risk systems listed in Annex III, such as candidate selection, are set for 2 August 2026, together with the duty to tell people that they are dealing with an AI system, which concerns the order assistant [@inv-ai-act].
 - **Attention is scarce.** The acquisition absorbs the management time that 26 pilots would need [@inv-handbook-2-6].
 
 # Scope {#sec-scope}
@@ -96,7 +96,7 @@ Three drivers explain the timing:
 
 # Stakeholders and Concerns {#sec-stakeholders_and_concerns}
 
-Twelve interviews were held between the two sessions of the committee [@inv-handbook-2-6]. The table groups the stakeholders by power and interest.
+Twelve interviews fed this vision [@inv-handbook-2-6]. The table groups the stakeholders by power and interest.
 
 <!-- vision-stakeholder-map -->
 
@@ -148,7 +148,7 @@ items:
     text: "Order service, forecasting, product content. Direct link to the goals; no to most functions."
 ```
 
-**Direction C** was chosen, with a small part of A: basic literacy for everyone and one approved writing tool. Direction A had a precedent that spoke against it. We had bought 400 licences for a writing assistant and reported an adoption of 71%, and nobody could say what had changed [@inv-handbook-1-5].
+**Direction C** was chosen, with a small part of A: basic literacy for everyone and one approved writing tool. Direction A had a precedent that spoke against it. We had bought 400 licences for a writing assistant and reported an adoption of 71%, and nobody could say what had changed [@inv-handbook-1-3].
 
 Ambition is set per capability, because the same company can be ready in one place and not in another [@inv-handbook-2-2]:
 
@@ -191,6 +191,18 @@ relations:
 ```
 
 Models are the part that changes fastest, so the vision makes them replaceable: a customer-facing use must be able to change its model within four weeks. The evaluation set makes that possible. With it, a replacement is a comparison. Without it, nobody knows whether the new model works [@inv-handbook-2-4].
+
+## How much risk we accept {#sec-vision_appetite}
+
+Ambition without a stated appetite leaves every reviewer to apply a private one. Five sentences go to the board of directors with this vision [@inv-handbook-2-2]:
+
+1. No AI system decides alone on hiring, dismissal or access to credit.
+2. Wrong answers on a policy stay below an agreed rate per topic, or the topic goes to a person.
+3. No personal data reaches a model without an approved contract.
+4. An agent may commit the company only up to a fixed amount per case and per day.
+5. Up to 15% of the AI budget may go to experiments that can fail.
+
+The last one matters as much as the others. A board that states only what must not go wrong has asked for inaction.
 
 ## What we will not do now {#sec-vision_not_now}
 
@@ -239,7 +251,7 @@ The AI budget is 3.0 million euros a year and comes from the existing change bud
 | :--- | :--- | :--- | :--- |
 | 1 Order service first | October 2025 to March 2026 | Policies on returns, delivery and refunds get owners; order assistant and agent copilot use the first gateway and the evaluation service | Order status and delivery questions are answered in production with a hand-over to a person |
 | 2 Forecasting follows | April to December 2026 | Fresh-food forecast feeds order proposals; planners handle exceptions | Forecast error at target in the pilot stores |
-| 3 Content and options | From autumn 2026 | Product texts for categories whose data is good enough; first option paper on *reinvent* | Hours per launch at target in two categories |
+| 3 Content and options | Clothing first, in spring 2026; other categories from autumn | Product texts for categories whose data is good enough; first option paper on *reinvent* | Hours per launch at target in two categories |
 
 : Transition steps {#tbl-vision-steps}
 
@@ -252,9 +264,9 @@ The executive committee is asked to:
 1. Approve direction C and the ambition per capability in @tbl-vision-ambition.
 2. Approve the Not now list and its triggers.
 3. Name the chief operating officer as accountable for the AI strategy.
-4. Approve the two red lines that are our own choice: no personalized prices, and no analysis of emotions in calls or stores. They give up value on purpose, so they are the committee's to decide.
+4. Submit the five statements on risk to the board of directors, together with the two red lines that are our own choice: no personalized prices, and no analysis of emotions in calls or stores. They give up value on purpose, so management should not decide them alone.
 
-**Decision of 12 September 2025:** all four approved.
+**Decision of 12 September 2025:** 1 to 3 approved, 4 submitted. The board of directors agreed to the statements and the red lines on 19 September.
 
 # Next Steps {#sec-next_steps}
 
