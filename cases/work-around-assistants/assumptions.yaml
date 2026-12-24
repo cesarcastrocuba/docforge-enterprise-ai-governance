@@ -83,7 +83,7 @@ assumptions:
     why: "The handbook gives the half time and no additional staff."
     status: proposed
   - id: readiness-evidence
-    value: "63 error reports; 120 and 200 test questions; 400 additional answers on food safety with 392 correct; 14 regional managers; agreement of 24 June 2026; impact assessment of 2 July 2026"
+    value: "63 error reports; 120 and 200 test questions; answers to 400 questions on food safety from pilot stores, assessed before the topic opened, with 392 correct; 14 regional managers; agreement of 24 June 2026; impact assessment of 2 July 2026"
     used_in: [readiness]
     why: "Evidence a review of this kind would open; the handbook does not list it."
     status: proposed

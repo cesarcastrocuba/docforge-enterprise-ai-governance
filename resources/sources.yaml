@@ -219,6 +219,11 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-24"
     url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch04-model-selection-and-sourcing.qmd"
+  - id: crew-systems-6-6
+    title: "AI Systems Architecture Handbook, Section 6.6: Worked Example — Retrieval for Store Procedures"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/blob/main/manuscript/chapters/ch06-retrieval-and-knowledge-architecture.qmd"
   - id: crew-assumptions
     title: "Work around assistants case: illustrative assumptions (cases/work-around-assistants/assumptions.yaml)"
     publisher: "DocForge enterprise AI governance examples"
