@@ -1,0 +1,40 @@
+- id: prevent
+  name: Tell First
+  description: "A delay, a partial delivery or a refund is announced before the customer asks."
+  stakeholders: [Customer, E-commerce operations]
+  entrance: "An event changes what the customer was promised"
+  exit: "The customer knows what happened and what comes next"
+  value_item: "A question that need not be asked"
+  capabilities: [Customer Communication, Order Orchestration]
+- id: understand
+  name: Understand the Problem
+  description: "The assistant finds the order, names the problem and shows the facts with their source."
+  stakeholders: [Customer]
+  entrance: "The customer writes or calls about an order"
+  exit: "The problem and the order are confirmed by the customer"
+  value_item: "A problem understood once"
+  capabilities: [Customer Order Service, Stock Visibility]
+- id: act
+  name: Act Within Limits
+  description: "The assistant changes, cancels or starts a return, up to a limit that the system enforces."
+  stakeholders: [Customer, Warehouse]
+  entrance: "The problem is one the assistant may solve"
+  exit: "The action is done and confirmed, or a limit is reached"
+  value_item: "A problem solved in the same conversation"
+  capabilities: [Customer Order Service, Returns Management, Order Payment Handling]
+- id: decide
+  name: Decide the Hard Case
+  description: "An agent receives the facts, the steps taken and the open question, and decides."
+  stakeholders: [Customer, Service agent]
+  entrance: "A limit, a sensitive topic, a third attempt or the customer's wish"
+  exit: "The decision is made and explained to the customer"
+  value_item: "A fair decision by a person"
+  capabilities: [Customer Order Service]
+- id: learn
+  name: Close and Learn
+  description: "The case is closed; supervisors read a sample and change a rule, a text or a message."
+  stakeholders: [Supervisor, Policy owner]
+  entrance: "The case is solved"
+  exit: "The cause is recorded and an owner has it"
+  value_item: "A problem that will not come back"
+  capabilities: [Customer Feedback Management, Customer Order Service]

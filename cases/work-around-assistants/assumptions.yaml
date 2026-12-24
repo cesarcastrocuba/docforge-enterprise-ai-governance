@@ -1,0 +1,109 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: work-around-assistants
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, with the calendar of the two earlier cases"
+    used_in: [case, value-stream, operating-model, readiness, deck]
+    why: "The cases of every repository share one enterprise."
+    status: proposed
+  - id: calendar
+    value: "Redesign of the order service from 13 April to 12 June 2026, in operation from 1 July; refund limit of 20 euros from 1 October 2026; store assistant in twelve pilot stores from 6 July to 28 August 2026; six steps of 28 stores from 31 August to 9 November 2026; ranking in the fourth step in October; presentation on 11 December 2026"
+    used_in: [case, value-stream, operating-model, readiness, deck]
+    why: "The handbook gives nine weeks for the redesign, steps every two weeks, five weeks and three weeks in the pilot, and the order of events. The dates respect them, the launch of the order assistant on 2 March 2026, the portfolio roadmap and the winter peak."
+    status: proposed
+  - id: agents
+    value: "About 230 agents in customer order service; the 260 in the generative AI case of the enterprise architecture examples also count the agents of the acquired stores"
+    used_in: [case, value-stream, operating-model, deck]
+    why: "The two handbooks' cases use different numbers; the definition explains the difference."
+    status: proposed
+  - id: second-contact
+    value: "27% and 16% count customers who came back for the same problem at any time and in any channel; the 9% of the assistant's business case counts contacts repeated within seven days"
+    used_in: [value-stream]
+    why: "The handbook uses both measures in different chapters without comparing them."
+    status: proposed
+  - id: refund-authority
+    value: "Rise at 4,000 cases with at least 98% agreement; the four events that lower the limit; one supervisor may lower it; 56 disagreements (1.4% of 4,000), of which 41 were more generous than the policy"
+    used_in: [value-stream, operating-model]
+    why: "The handbook gives 4,000 cases with 98.6% and the kind of conditions, not the threshold or the content of the disagreements."
+    status: proposed
+  - id: value-stream-gaps
+    value: "The three gaps after four months and the two open questions"
+    used_in: [value-stream]
+    why: "The handbook reports the results and not what still falls short."
+    status: proposed
+  - id: decision-split
+    value: "Three decisions at level 4 and two at level 3; 17 at levels 1 and 2 and the removed one are the handbook's"
+    used_in: [operating-model]
+    why: "The handbook gives 23 decisions, 17 at the lower levels and one removed."
+    status: proposed
+  - id: operating-model-details
+    value: "Problems found after three months; two sites; weekly sample of 200 cases; agents decide up to 150 euros; two specialities; pay supplement of supervisors; one easy case in twenty for beginners; one shift a month without the copilot; teams of at least eight in reports; draft discussed with 38 agents; order of the transition; the open points"
+    used_in: [operating-model, deck]
+    why: "The handbook gives the four supervisors with half of their time, the two queues and the principles for good jobs and limits on monitoring, not these values."
+    status: proposed
+  - id: pilot-results
+    value: "Results of the pilot for volunteers and for stores drawn by lot; results per topic; tests of devices, logs and response times; 41 of 86 rules written by the end of August; attendance; dates and results of the panel; objection of the works council"
+    used_in: [case, readiness, deck]
+    why: "The handbook gives the design of the pilot, the 14% and the 86 rules. The thresholds, the 92% and the 90% are those of the companion AI Systems Architecture Handbook."
+    status: proposed
+  - id: one-month-results
+    value: "First four weeks with all stores: 3,500 calls, median of 2 minutes, 93% correct, 91% in the weakest language group, 49% regular use; 41% in the region of the ranking; step 3 held for two days; device data reduced and managers trained within two weeks"
+    used_in: [deck]
+    why: "The handbook gives the results after six months, which the case reports at its end; these values lie on the way to them."
+    status: proposed
+  - id: hours-saved
+    value: "About 600 hours a month: 1,700 fewer calls, each with 11 minutes of waiting and 5 minutes of conversation for two people"
+    used_in: [case, deck]
+    why: "The handbook gives the calls and the waiting time, not the length of a call."
+    status: proposed
+  - id: contact-hours
+    value: "Reduction from four to two paid hours a month from April 2027"
+    used_in: [deck]
+    why: "The handbook says that the contact persons were the largest cost, not what followed."
+    status: proposed
+  - id: targets
+    value: "Under 20% of customers with a second contact; one day to a refund; 90% in the weakest language group"
+    used_in: [case]
+    why: "The handbook gives baselines and results, not targets."
+    status: proposed
+  - id: refund-sample
+    value: "The 4,000 cases are refunds of up to 20 euros drawn by lot, decided by an agent before seeing the proposal; the 15 other disagreements were missed details with an average of 12 euros and no serious error"
+    used_in: [value-stream]
+    why: "About 33,000 contacts on returns arrive in a quarter, so the handbook's 4,000 cannot be all of them."
+    status: proposed
+  - id: refund-one-day
+    value: "About six returns in ten are scanned at a store counter, often on the day of the request; carrier parcels take three to five days; the delay messages waited for the carrier events of the spring release"
+    used_in: [value-stream]
+    why: "The handbook gives a median of one day and a refund that starts with the scan, not how both fit together."
+    status: proposed
+  - id: supervision-cover
+    value: "The half positions of four supervisors come from simple contacts that no longer reach agents"
+    used_in: [operating-model]
+    why: "The handbook gives the half time and no additional staff."
+    status: proposed
+  - id: readiness-evidence
+    value: "63 error reports; 120 and 200 test questions; 400 additional answers on food safety with 392 correct; 14 regional managers; agreement of 24 June 2026; impact assessment of 2 July 2026"
+    used_in: [readiness]
+    why: "Evidence a review of this kind would open; the handbook does not list it."
+    status: proposed
+  - id: hourly-rate
+    value: "22 euros per hour for store staff; about 190,000 euros a year for contact persons and 160,000 for the time saved"
+    used_in: [deck]
+    why: "Hours and technology cost need one unit to be compared."
+    status: proposed
+  - id: outage-fallback
+    value: "The second model had not been tested again after a change of policy and could not take over in the outage; the managers asked for the staffing of a transfer again in December 2026"
+    used_in: [case, deck]
+    why: "The enterprise architecture examples describe an evaluated fallback model; the handbook's outage has none."
+    status: proposed
+  - id: deck-mixed-slides
+    value: "On slides that name this file as their source, these figures are the handbook's: four supervisors at half time (7.6) who may pause a function (7.3); 5,200 calls, 11 minutes, 3,000 hours of training, 720 hours a month, and the ranking stopped with an apology and device data reduced to daily totals (8.6). The 91% by telephone (2.6) and 0.9 cents per question (4.6) come from the AI Systems Architecture Handbook."
+    used_in: [deck]
+    why: "A slide has room for one source; this entry separates given from assumed figures."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [value-stream, operating-model, readiness, deck]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed

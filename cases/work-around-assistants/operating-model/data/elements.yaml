@@ -1,0 +1,14 @@
+- {area: processes, name: "Entry of a contact", current: "Assistant first, then one of six queues", target: "Assistant, or one of two queues: complex orders and sensitive cases", owner: "Head of customer operations"}
+- {area: processes, name: "Refund", current: "Three approval steps", target: "A limit per case and per day in the payment service, and one weekly sample", owner: "Policy owner for returns"}
+- {area: processes, name: "Hand-over to a person", current: "The customer repeats the story", target: "Facts, steps taken, open question and the original conversation", owner: "Customer assistant team"}
+- {area: organisation, name: "Supervision of the assistant", current: "Nobody has hours for it", target: "Four experienced agents, half of their time", owner: "Head of customer operations"}
+- {area: organisation, name: "Service agents", current: "About 230, all kinds of contact", target: "About 230, harder cases, trained in two specialities", owner: "Head of customer operations"}
+- {area: organisation, name: "Team leaders", current: "Watch minutes and queues", target: "Discuss cases, protect practice time", owner: "Head of customer operations"}
+- {area: locations, name: "Contact centre", current: "Two sites, each with its own queues", target: "Two sites, both queues shared", owner: "Contact centre manager"}
+- {area: information, name: "Policies and answers", current: "Assistant uses the approved set; the copilot has the policies; agents keep exceptions in their own notes", target: "One knowledge base for assistant, copilot and agents", owner: "Policy owners"}
+- {area: information, name: "Data about employees", current: "Minutes per agent and day", target: "Results per team of at least eight; no person assessed from assistant or copilot data", owner: "Chief people officer"}
+- {area: suppliers, name: "Model provider", current: "One model in use, a second one tested", target: "The same; test of the second repeated with every change", owner: "AI platform team"}
+- {area: suppliers, name: "Seasonal staff agency", current: "Trained for three days on the written rules", target: "The same, plus the two queues and the hand-over", owner: "Contact centre manager"}
+- {area: management-system, name: "Main target", current: "Six minutes per contact", target: "Share of customers who need no second contact", owner: "Chief operating officer"}
+- {area: management-system, name: "Authority of the assistant", current: "Described in its instructions", target: "Listed per decision, enforced in the systems, changed only by written conditions", owner: "Head of customer operations"}
+- {area: management-system, name: "If the assistant is unavailable", current: "Switch to agents rehearsed once, before launch", target: "Transfer to agents", owner: "Contact centre manager"}
