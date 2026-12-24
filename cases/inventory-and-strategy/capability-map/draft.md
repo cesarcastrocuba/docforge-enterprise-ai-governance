@@ -50,7 +50,7 @@ We chose nine uses: both high-risk ones, four elevated and three minimal. For ea
 
 : Levels that an assessor can confirm or reject {#tbl-levels}
 
-The colour key of the map uses the CMMI names for the same five steps. No bonus and no ranking of departments depends on a level. Without that promise the next questionnaire would return 3.5.
+The colour key of the map uses the CMMI names for the same five steps. No bonus and no ranking of departments depends on a level.
 
 <!-- standards -->
 

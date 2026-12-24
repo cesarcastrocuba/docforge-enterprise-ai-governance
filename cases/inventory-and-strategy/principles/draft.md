@@ -59,7 +59,7 @@ A red line is a use that we will not pursue, whatever its value. There is no exc
 
 : Red lines {#tbl-red-lines}
 
-**RL-4 was tested within five months.** A supplier of contact-centre software offered a mood score for each caller at no extra cost. The operations director turned it off in one afternoon and referred to this page instead of asking for a meeting [@inv-handbook-2-5]. The feature also scored the agents' voices, which Article 5(1)(f) prohibits at work [@inv-ai-act]. Free of charge was the most persuasive argument we have met so far.
+**RL-4 was tested within five months.** A supplier of contact-centre software offered a mood score for each caller at no extra cost. The operations director turned it off in one afternoon and referred to this page instead of asking for a meeting [@inv-handbook-2-5]. The feature also scored the agents' voices, which Article 5(1)(f) prohibits at work [@inv-ai-act].
 
 # Risk Appetite {#sec-appetite}
 
@@ -75,7 +75,7 @@ The board of directors agreed five statements with the strategy. The AI governan
 
 : Five statements on risk {#tbl-appetite}
 
-The values in the second and fourth rows are set per use at release and may only be lower [@inv-assumptions]. The second statement is the one that release meetings quote most.
+The values in the second and fourth rows are set per use at release and may only be lower [@inv-assumptions]. The fourth was written for payments to customers. An agent that has to buy goods needs a decision of the board of directors first.
 
 # Applying the Principles {#sec-applying}
 
@@ -120,7 +120,7 @@ A list suggests that all principles can be satisfied together. Teams find out ot
 - **Fair treatment against AIP-04.** To see whether the candidate ranking treats groups equally, we need data that applicants gave for another purpose. *Decided by the board:* the test may use a voluntary, separate sample with its own notice; the attributes never enter the tool.
 - **AIP-01 against speed.** Applicants wait 23 days for a first answer [@inv-handbook-13-6], and automatic refusals would cut that to one. *Decided by the head of human resources with the works council:* no automatic refusal. Speed is sought in how files reach the recruiter.
 - **AIP-02 against fraud prevention.** An honest explanation of a refused refund can teach a fraudster the rule. *Decided by the head of customer operations:* the customer learns that an automated check took part and how to reach a person, not which signal decided.
-- **AIP-07 against AIP-06.** The smallest model that passes leaves little margin. *Decided by the board:* passing includes the margin that the owner signed. If the margin feels thin, the threshold is wrong and not the principle.
+- **AIP-07 against AIP-06.** The smallest model that passes leaves little margin. *Decided by the board:* passing includes the margin that the owner signed. Whoever finds the margin thin asks for a new threshold.
 
 ## The record of the first five months {#sec-usage}
 

@@ -4,15 +4,15 @@ subtitle: "Three capabilities in depth, shared foundations, and a list of what w
 doc_type: arch-vision
 initiative: "Enterprise AI strategy"
 sponsor: "Chief operating officer"
-version: "1.1.0"
+version: "1.1.1"
 status: "Approved"
 language: en
-date: "2025-09-12"
+date: "2025-09-19"
 diagram_style: classic
 data:
   stakeholders: "data/stakeholders.yaml"
 document_control:
-  version: "1.1.0"
+  version: "1.1.1"
   status: "Approved"
   owner: "Chief architect"
   reviewers:
@@ -30,13 +30,17 @@ document_control:
       date: "2025-09-12"
       author: "Chief architect"
       changes: "Direction C chosen; the Not now list, its triggers and the risk statements added at the committee's request; approved"
+    - version: "1.1.1"
+      date: "2025-09-19"
+      author: "Chief architect"
+      changes: "Agreement of the board of directors to the risk statements and two red lines recorded in the decision; nothing else changed"
 ---
 
 # Problem and Opportunity {#sec-problem_and_opportunity}
 
 In June, internal audit asked which AI systems Quillmere uses. The answer had 12 entries. Discovery found 47: 19 built or commissioned by us, 19 embedded in products we had bought, and 9 tools that employees used without approval [@inv-handbook-1-6]. We were not short of AI. We were short of a reason for each use, and of anybody who answered for it: 5 of the 12 systems had a named business owner.
 
-The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and the ranking became the 47th. Nobody on this committee needs convincing that the difference matters.
+The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and  it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and the ranking became the 47th.
 
 @fig-vision-discovery gives the position on 5 September, after the register had been rebuilt.
 
@@ -185,12 +189,12 @@ relations:
   - {from: staff, to: focus, label: "Reviews, corrects"}
   - {from: focus, to: found, label: "Models, policies, tests"}
   - {from: focus, to: core, label: "Reads, acts"}
-  - {from: found, to: models, label: "Calls"}
+  - {from: found, to: models, label: "Sends prompts"}
   - {from: focus, to: register, label: "Registered"}
   - {from: suites, to: register, label: "New features"}
 ```
 
-Models are the part that changes fastest, so the vision makes them replaceable: a customer-facing use must be able to change its model within four weeks. The evaluation set makes that possible. With it, a replacement is a comparison. Without it, nobody knows whether the new model works [@inv-handbook-2-4].
+Models are the part that changes fastest, so the vision makes them replaceable: a customer-facing use must be able to change its model within four weeks. The evaluation set makes that possible. With it, a replacement is a comparison [@inv-handbook-2-4].
 
 ## How much risk we accept {#sec-vision_appetite}
 
@@ -202,7 +206,7 @@ Ambition without a stated appetite leaves every reviewer to apply a private one.
 4. An agent may commit the company only up to a fixed amount per case and per day.
 5. Up to 15% of the AI budget may go to experiments that can fail.
 
-The last one matters as much as the others. A board that states only what must not go wrong has asked for inaction.
+The last one limits caution and matters as much as the others.
 
 ## What we will not do now {#sec-vision_not_now}
 
