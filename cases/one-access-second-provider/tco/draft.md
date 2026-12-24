@@ -116,7 +116,7 @@ We count only what we can measure, the additional work when the models are not a
 
 To pay for itself, the alternative would have to avoid about 370 hours of outage a year, an hour of every day. If a provider were that bad, we would leave it. The 15 hours in the table are already cautious, since the first provider was silent for two hours in the first half of 2026 [@prov-assumptions].
 
-**What we do not count.** A customer who does not get through before Christmas may not order again. A provider that knows we cannot leave has no reason to negotiate. When a version ends, we can choose the date. The AI governance board weighed these three points, and none of them has a figure in this document. An invented one would have made the result look better and the decision worse.
+**What we do not count.** A customer who does not get through before Christmas may not order again. A provider that knows we cannot leave has no reason to negotiate. When a version ends, we can choose the date. The AI governance board weighed these three points, and none of them has a figure in this document, because we could only have invented one.
 
 # Sensitivity and Risks {#sec-sensitivity_and_risks}
 

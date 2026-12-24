@@ -12,11 +12,6 @@ assumptions:
     used_in: [case, reference-arch, adr, tco, bcdr]
     why: "The handbook gives eight weeks, six months, four months, the fourth month for the second provider, the third week of the pilot and the eighth month for the filter, without dates."
     status: proposed
-  - id: contracts
-    value: "Three model contracts in the consolidation; the seven separate arrangements of the portfolio roadmap also count access inside purchased applications"
-    used_in: [case, reference-arch]
-    why: "Two sections of the handbook count different things."
-    status: proposed
   - id: tested-second-model
     value: "The second model tested before the launch of the order assistant belongs to the same provider"
     used_in: [adr, case]
