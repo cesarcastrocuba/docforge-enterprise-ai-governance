@@ -1,0 +1,11 @@
+id,action,type,priority,owner,due,status,ticket
+AI-01,"Mark sales at reduced prices and give them a lower weight in the order agent; verified by a simulation with the data of May",prevent,p0,Forecasting team,2027-06-04,done,STA-41
+AI-02,"Ask in the registry who reads what an agent changes, and complete the field for the three store agents; verified by the owners of all systems that read the data",prevent,p0,Enterprise AI architect,2027-06-16,done,STA-42
+AI-03,"Test a new or changed agent together with its neighbours, with six months of data; verified by a release that fails without it",prevent,p0,Evaluation lead,2027-06-04,done,STA-43
+AI-04,"Report fresh waste per store and week with its trend, an owner and two thresholds (10% above the starting value for two weeks; 15 points within four weeks); verified by replaying May",detect,p0,Head of store operations,2027-06-04,done,STA-44
+AI-05,"Return a store to proposals automatically when the threshold is reached; verified by a test in one store",mitigate,p1,AI platform team,2027-06-25,open,STA-45
+AI-06,"Give store managers a direct way to report a pattern and an answer within two days; verified by three test reports",detect,p1,Head of store operations,2027-06-25,open,STA-46
+AI-07,"Invite the store manager who found the loop to the approval of new agents, two hours a month",process,p1,AI governance board,2027-06-18,done,STA-47
+AI-09,Add two limits for growth of an article to the mandate of the order agent; verified by refused test orders,prevent,p0,Head of store replenishment,2027-06-04,done,STA-49
+AI-10,"Agree that either owner or the head of store operations stops an agent first and discusses afterwards; verified in the exercise of September with a limit of 30 minutes",mitigate,p1,Head of store operations,2027-06-30,open,STA-50
+AI-08,"Complete the field for the other twelve registered agents and search for pairs that read each other's results; verified by a map of shared data",detect,p1,Enterprise AI architect,2027-07-30,open,STA-48

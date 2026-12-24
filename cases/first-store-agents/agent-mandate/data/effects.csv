@@ -1,0 +1,5 @@
+change,read_by,consequence,measure,owner
+Order quantities,Suppliers; distribution centre,More deliveries early in the morning,Refused or late deliveries per week,Head of store replenishment
+Stock of fresh goods,Price agent,"Too much stock leads to reductions, reductions to sales, and sales back to this agent",Fresh waste per store and week,Head of store operations
+Stock of fresh goods,Customers; store employees,Fewer empty shelves and more work when goods are unpacked,Working hours per store and week,Store manager
+Order history,Fresh-food forecast,The forecast learns from quantities that an agent chose,Forecast error without the pilot stores,Forecasting lead
