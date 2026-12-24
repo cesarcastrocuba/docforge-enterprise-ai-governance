@@ -1,0 +1,74 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: portfolio-funding
+assumptions:
+  - id: client-profile
+    value: "Quillmere Retail Group, with the strategy, the principles and the calendar of the inventory and strategy case"
+    used_in: [case, business-case, tech-eval, roadmap]
+    why: "The cases of every repository share one enterprise."
+    status: proposed
+  - id: calendar
+    value: "Triage from 15 September to 10 October 2025; experiment of the assistant from 29 September to 24 October; other tests from 6 October to 14 November; portfolio decision on 21 November 2025; planned release of wave 1 from 12 January 2026; order assistant released on 2 March 2026; roadmap revised on 13 March 2026; benefits check on 4 December 2026; the budget year runs from October to September"
+    used_in: [case, business-case, tech-eval, roadmap]
+    why: "The handbook gives durations (four weeks, three weeks, seven weeks late, nine months later), not dates. The dates respect them, the winter peak and the launch of the assistant in the generative AI case of the enterprise architecture examples."
+    status: proposed
+  - id: contact-volume
+    value: "The 600,000 contacts a year are those that staff handle on orders, deliveries and returns of the retailer's own web shop and app. The 95,000 a month in the generative AI case of the enterprise architecture examples also count phone calls about stock and the acquired stores"
+    used_in: [case, business-case]
+    why: "The two handbooks' cases use different volumes; the definition explains the difference."
+    status: proposed
+  - id: assistant-experiment
+    value: "400 questions from August 2025, 220 on order status and delivery (94 resolved) and 180 on returns and refunds (22 resolved); two agents as judges; 31 disagreements on returns; delivery questions as 55% of contacts, so that delivery alone brings about 264,000 euros (330,000 contacts x 60% x 43% x 3.10) against about 448,000 of cost"
+    used_in: [business-case]
+    why: "The handbook gives the criterion of 20% and says that the case went on, not the result per topic."
+    status: proposed
+  - id: assistant-appraisal
+    value: "First budget year with 40% of the full benefit in every scenario; first-year operation of 200,000 euros; yearly figures rounded to 470 and 558 thousand euros; discount rate of 3.5%; messages and order page at 100,000 euros in the first year and 25,000 afterwards, with half the benefit in the first year; break-even of 27% with 552,000 contacts"
+    used_in: [case, business-case]
+    why: "The handbook gives the yearly costs and benefits, the build of 450,000 and the first-year budget of 650,000, not the cash flows."
+    status: proposed
+  - id: repeat-contacts
+    value: "9% of contacts repeated within seven days in September 2025; 40% of delivery questions at night and at weekends answered at once"
+    used_in: [business-case]
+    why: "The handbook says that repeats stayed at the earlier level. The 9% is the level its Section 22.6 gives for another moment; the 40% is illustrative."
+    status: proposed
+  - id: assistant-details
+    value: "The refusal of the June supplier to deliver evaluation cases; the names of the role holders; the reporting months of the benefits owner"
+    used_in: [business-case]
+    why: "The handbook tells the story without these details."
+    status: proposed
+  - id: text-test
+    value: "100 products in clothing, 50 in home, 50 in electronics; the shares of the three other options and of home products; wrong facts; cost per usable text; 23 disagreements; weights agreed on 10 October; about 140 product types"
+    used_in: [tech-eval]
+    why: "The handbook gives a two-week experiment with 200 products, 81% in clothing, 34% in electronics, the break-even of 55% and the approved saving, and names no other option."
+    status: proposed
+  - id: use-scores
+    value: "Value and feasibility scores of the twelve uses and the remarks beside them; amounts asked per use, which add up to the handbook's 2.6 million euros; what happens with the 50,000 euros not assigned"
+    used_in: [roadmap]
+    why: "The handbook describes the method, the total asked, the first-year amounts and the comparison of delivery-note matching with contract terms, not the scores."
+    status: proposed
+  - id: packages
+    value: "Owners and quarters of the work packages; release dates of the four uses that were on time; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15%"
+    used_in: [roadmap]
+    why: "The handbook gives the uses per wave and the conditions. The 15% is the target of the strategy in the first case."
+    status: proposed
+  - id: one-release
+    value: "Delivery and returns questions released together on 2 March 2026, in steps of 20% on 4 March and all web shop customers on 9 March; daily sample of returns answers read separately until the end of April"
+    used_in: [case, roadmap]
+    why: "The handbook places returns in the second wave from March; the generative AI case of the enterprise architecture examples releases both on 2 March. The delay explains both."
+    status: proposed
+  - id: scarce-roles
+    value: "Split of the 45 days into 20, 15 and 10; December and January as the two months; days needed and available per role in wave 2"
+    used_in: [roadmap]
+    why: "The handbook gives the totals of 45 and 15 days and the three teams."
+    status: proposed
+  - id: targets
+    value: "Median of 20 weeks from funding to first release by June 2026; no use funded without a test or a check"
+    used_in: [case, roadmap]
+    why: "The first is the target of the first case; the second is illustrative."
+    status: proposed
+  - id: document-dates
+    value: "dates and versions in document control"
+    used_in: [business-case, tech-eval, roadmap]
+    why: "The handbook gives no dates; the documents are dated in the calendar above."
+    status: proposed

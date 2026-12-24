@@ -1,0 +1,6 @@
+summary: "Four ways to write product descriptions, one of them without AI, tested on the same 200 products: funded for clothing and home, declined for electronics."
+section: "4.3, 5.4, 5.5"
+shows:
+  - "A weighted evaluation where the pass mark is a condition and the average would have misled the buyer"
+  - "A sensitivity table that says under which position another option wins"
+  - "A swimlane of the solution, which combines the winner with the option without AI"

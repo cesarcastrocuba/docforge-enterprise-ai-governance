@@ -1,0 +1,6 @@
+id,name,kind,description,meets,shortlisted,reason,optimism_bias
+O-1,Do nothing,bau,Contacts are answered by staff and grow with online sales,,yes,,0
+O-2,Proactive messages and a better order page,do-minimum,Tell customers about delays before they ask; removes an estimated 8% of contacts,CSF-2;CSF-3;CSF-4;CSF-5,yes,,0
+O-3,Assistant embedded in the service suite,less-ambitious,Switch on the supplier's assistant for general questions,CSF-4;CSF-5,no,Fails supplier capability: it cannot reach orders and stock which most contacts need,0
+O-4,Assistant on the shared platform in three stages,preferred,Order questions resolved with live data; delivery first; money released on evidence,CSF-1;CSF-2;CSF-3;CSF-4;CSF-5,yes,,0
+O-5,Assistant as first proposed with a supplier,more-ambitious,Automate 50% of contacts in one release,CSF-1;CSF-3,no,Fails value for money and achievability: one cost line and no test behind the 50% and no owner for the policies,0

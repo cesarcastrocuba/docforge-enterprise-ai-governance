@@ -1,0 +1,6 @@
+criterion,group,weight,Writing tool on our gateway,Module of the product information suite,Templates without AI,Editors and an agency
+Usable texts,Functional Suitability,30,4,3,2,5
+Correct facts,Reliability,20,4,3,5,4
+Cost per usable text,Cost,20,4,3,4,1
+Control of model and data,Security,15,4,2,5,4
+Effort to introduce and keep,Maintainability,15,3,5,2,3

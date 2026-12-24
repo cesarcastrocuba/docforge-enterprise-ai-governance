@@ -1,0 +1,201 @@
+---
+title: "Technology Evaluation: Product Descriptions"
+subtitle: "One of the eighteen tests: 200 products, four ways to write about them, and a category we decline"
+doc_type: tech-eval
+question: "How should Quillmere produce its product descriptions, and for which categories is generated text good enough to fund?"
+options:
+  - "Writing tool on our gateway"
+  - "Module of the product information suite"
+  - "Templates without AI"
+  - "Editors and an agency"
+scale: "1-5"
+recommendation: "Writing tool on our gateway"
+language: en
+date: "2025-11-07"
+diagram_style: classic
+data:
+  scores: "data/scores.csv"
+document_control:
+  version: "1.1.0"
+  status: "Approved"
+  owner: "Head of product content"
+  reviewers:
+    - "Enterprise AI architect"
+    - "Finance partner"
+    - "Two product editors who judged the texts"
+  approvers:
+    - "Head of merchandising"
+  history:
+    - version: "1.0.0"
+      date: "2025-10-31"
+      author: "Head of product content"
+      changes: "Results of the two-week experiment and scores"
+    - version: "1.1.0"
+      date: "2025-11-07"
+      author: "Head of product content"
+      changes: "Electronics declined; the condition for a second attempt; answer to the question whether templates would be enough"
+---
+
+# Context and Question {#sec-context_and_question}
+
+Merchandising proposed generated descriptions for the entire catalogue and expected to save 380,000 euros a year [@prt-handbook-4-3]. The triage of October sent the proposal to a test, because the figure rested on something nobody had measured: the share of generated texts that an editor can publish without rewriting them. If the editor has to rewrite, the text costs as much as before, plus the reading.
+
+Finance calculated the point at which the tool pays for itself. At least **55%** of the texts must be usable [@prt-handbook-4-3]. The question of this evaluation is therefore narrower than "should we use AI for texts": *which way of producing them passes 55%, and in which categories?*
+
+The evaluation is written for the head of merchandising, who decides, and for the investment committee, which funds the use on 21 November as part of the portfolio. Product content is an efficiency use in our strategy: any competitor can generate descriptions [@prt-handbook-2-3]. We look for a sound standard solution and not for an advantage.
+
+<!-- standards -->
+
+# Evaluated Options {#sec-options}
+
+- **Writing tool on our gateway.** A standard content tool, rented per editor. It sends our product data and style guide to an approved model through our own gateway, under our contract and with a spending limit.
+- **Module of the product information suite.** The text generator that the supplier of our product information system has added to the suite. It runs on a model that the supplier chooses.
+- **Templates without AI.** Sentences with gaps, filled from the product attributes by a rule: "Shirt in {material}, {fit}, washable at {temperature}".
+- **Editors and an agency.** Today's method with more capacity: our own editors for the main ranges and an agency for the rest.
+
+The third option is here on purpose. Every use in this round had to be compared with a solution without AI [@prt-handbook-5-4]. Training a model of our own on 48,000 articles was left out before the test, because it would build an advantage in a field where we have decided to have none.
+
+# Criteria and Weights {#sec-criteria_and_weights}
+
+The 55% is a condition and no criterion. An option that misses it in a category is not eligible for that category, whatever its total. The five criteria compare the options beyond that point; the groups follow ISO/IEC 25010, with cost added.
+
+| Criterion | Weight | What earns a 5 |
+| :--- | ---: | :--- |
+| Usable texts | 30% | More than 90% published without rewriting |
+| Correct facts | 20% | No wrong fact in 200 texts |
+| Cost per usable text | 20% | Under 2 euros, with the editor's time |
+| Control of model and data | 15% | Our contract, our records, the model can be exchanged |
+| Effort to introduce and keep | 15% | No new system and no rules to maintain |
+
+: Criteria, weights and the anchor of the best score {#tbl-anchors}
+
+The weights were agreed on 10 October, before the first text was generated [@prt-assumptions].
+
+# The Experiment {#sec-experiment}
+
+**One question:** what share of the texts can be published without rewriting? **Real cases:** 200 products drawn at random from the launches of the summer, 100 in clothing, 50 in home and 50 in electronics. **Time:** two weeks, from 13 to 24 October. **Criterion:** 55%, signed by the head of merchandising and the finance partner before the start [@prt-handbook-4-3] [@prt-assumptions].
+
+Two editors judged all texts without knowing how each had been written. They answered two questions per text: would you publish it as it is, and does it contain a fact that the product data contradicts? They disagreed on 23 of the 200 products for the winning option. A third editor decided those, and the disagreement is a result in itself: we do not yet have a written definition of a usable text.
+
+| Usable without rewriting | Clothing | Home | Electronics | All 200 |
+| :--- | ---: | ---: | ---: | ---: |
+| Writing tool on our gateway | **81%** | **66%** | 34% | 66% |
+| Module of the suite | 72% | 56% | 28% | 57% |
+| Templates without AI | 44% | 48% | 40% | 44% |
+| Editors and an agency | 97% | 96% | 92% | 96% |
+
+: Share of usable texts per category {#tbl-usable}
+
+The shares for clothing and electronics with the writing tool are the ones the funding decision rests on [@prt-handbook-4-3]; the others come from the same two weeks [@prt-assumptions].
+
+| | Wrong facts in 200 texts | Cost per usable text |
+| :--- | ---: | ---: |
+| Writing tool on our gateway | 7 | 6 euros |
+| Module of the suite | 13 | 8 euros |
+| Templates without AI | 0 | 5 euros |
+| Editors and an agency | 5 | 28 euros |
+
+: Errors and cost, including the time to read and correct {#tbl-errors}
+
+Cost includes licences, model use and the editor's time to read, correct or rewrite, divided by the texts that were published [@prt-assumptions].
+
+## Three things we did not expect {#sec-surprises}
+
+**The average would have misled us.** Across all 200 products, the winning option reaches 66%, well above 55%. Funded on the average, we would have bought the tool for the entire catalogue and rewritten two of every three texts in electronics.
+
+**Electronics fails with every generator, and even templates do better.** The cause is the product data. Of the attributes that a buyer of electronics looks for, a large part is missing in our product system. A template leaves the gap visible. A language model writes around it, and the text reads well and says nothing.
+
+**People also make mistakes.** The editors' texts had five wrong facts, nearly as many as the tool's seven. We had never counted ours.
+
+## What the experiment does not show {#sec-limits}
+
+It says nothing about whether customers buy more, whether search engines rank the pages differently, or how editors will read the thousandth text. The editors compared the texts with the product data. They were not asked to judge anything else.
+
+# Scoring Matrix {#sec-scoring_matrix}
+
+<!-- tech-eval-matrix -->
+
+| Criterion | Tool on our gateway | Module of the suite | Templates | Editors and agency |
+| :--- | :--- | :--- | :--- | :--- |
+| Usable texts | 4: passes in two categories | 3: passes, narrowly in home | 2: passes nowhere | 5: passes everywhere |
+| Correct facts | 4: 7 wrong in 200 | 3: 13 wrong in 200 | 5: none | 4: 5 wrong in 200 |
+| Cost per usable text | 4: 6 euros | 3: 8 euros | 4: 5 euros | 1: 28 euros |
+| Control of model and data | 4: our contract and limit; prompts sit in the tool | 2: supplier changes the model without notice | 5: a rule we can read | 4: agency contract with our data terms |
+| Effort to introduce and keep | 3: a new tool and training | 5: already installed | 2: one rule per product type, about 140 | 3: no system; recruiting and briefing |
+
+: Why each option scored as it did {#tbl-rationale}
+
+# Sensitivity Analysis {#sec-sensitivity_analysis}
+
+| Weighting | Tool | Module | Templates | Editors |
+| :--- | ---: | ---: | ---: | ---: |
+| As agreed | **3.85** | 3.15 | 3.45 | 3.55 |
+| All criteria equal | **3.80** | 3.20 | 3.60 | 3.40 |
+| Cost at 40% | **3.89** | 3.11 | 3.59 | 2.91 |
+| Correct facts at 40% | **3.89** | 3.11 | 3.84 | 3.66 |
+| Cost without weight | 3.81 | 3.19 | 3.31 | **4.19** |
+| Effort at 40% | 3.60 | **3.69** | 3.02 | 3.39 |
+
+: Totals under other weightings {#tbl-sensitivity}
+
+The recommendation changes in two cases, and both describe a real position. If money did not matter, people would write every text. If all that counted were to avoid a new system, the module would win by a small margin. We do not hold either position, but a reader who does should know that the matrix would support it.
+
+Correct facts at 40% brings templates within 0.05 of the winner. That result shaped the solution in the next section.
+
+# Recommendation {#sec-recommendation}
+
+Fund the **writing tool on our gateway for clothing and home**. Decline electronics. The expected saving falls from 380,000 to **210,000 euros a year** [@prt-handbook-4-3], and this time there is a test behind it.
+
+The four options were presented as rivals, and the best solution uses two of them. Exact facts such as size, material and care come from a template, because a model that repeats a known fact from memory can only add errors [@prt-handbook-5-4]. The tool writes the prose around them. @fig-text shows the way of one text.
+
+```diagram
+type: swimlane
+id: fig-text
+title: "How one description is made"
+alt: "The product system supplies the attributes. If the required attributes are complete, the template writes the lines with exact facts and the writing tool drafts the prose. An editor reads every text, corrects it where needed and the product system publishes it. If attributes are missing, the product goes back to the buyer, who completes them."
+lanes:
+  - {id: buyer, label: Buyer}
+  - {id: pim, label: Product system}
+  - {id: tool, label: Writing tool}
+  - {id: editor, label: Product editor}
+steps:
+  - {id: check, lane: pim, kind: decision, label: "Data complete?", at: 0}
+  - {id: fill, lane: buyer, kind: task, label: Completes attributes, at: 0}
+  - {id: facts, lane: pim, kind: task, label: "Template writes the facts", at: 1}
+  - {id: prose, lane: tool, kind: task, label: Drafts the prose, at: 2}
+  - {id: read, lane: editor, kind: task, label: "Reads and corrects", at: 3}
+  - {id: publish, lane: pim, kind: task, label: Publishes, at: 4}
+flows:
+  - {from: check, to: fill, label: "no"}
+  - {from: check, to: facts, label: "yes"}
+  - {from: facts, to: prose}
+  - {from: prose, to: read}
+  - {from: read, to: publish}
+```
+
+The module of the suite loses for a reason that is not in its texts. Its supplier may change the model without telling us, and we learned in August what a silent change in a purchased suite can do. If the supplier offers notice and a fixed model version, the module deserves a second look at the next renewal.
+
+## Electronics {#sec-electronics}
+
+Electronics is **declined with a condition**, which is an answer and no delay. The condition is that the attributes of the category's main products are complete. The owner is the merchandising data owner, and the review is in autumn 2026. The test cases are kept, so a second attempt takes days.
+
+# Risks and Mitigations {#sec-risks}
+
+| Risk | Mitigation | Owner |
+| :--- | :--- | :--- |
+| Editors stop reading once most texts are good | Each month 40 published texts are judged again by a second editor | Head of product content |
+| Written faster, published at the same speed | Time from product data to publication is measured, not writing time alone | Head of product content |
+| Consumption grows with regenerated texts | Limit per month at the gateway; a text is generated again only when its data changed | Writing tool administrator |
+| "Usable" means something else to each editor | One-page definition with ten examples before the release | Product editors |
+| The tool is used for electronics anyway | The category is blocked in the tool | Writing tool administrator |
+
+: Risks of the recommended solution {#tbl-risks}
+
+# Decision and Next Steps {#sec-decision}
+
+The head of merchandising approved the recommendation on 7 November 2025. The use enters the portfolio with 160,000 euros for the first year [@prt-handbook-6-6] and the head of merchandising as benefits owner.
+
+1. The one-page definition of a usable text is ready by 5 December.
+2. The tool is connected to the gateway during the winter peak and released for clothing and home in January.
+3. Writing and correction time are measured for the first 500 texts against the baseline of the same 200 products.
+4. The published result of this experiment, with electronics in the first line, goes to the list where the proposal started.
