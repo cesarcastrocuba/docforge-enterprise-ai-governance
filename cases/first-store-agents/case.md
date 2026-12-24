@@ -24,7 +24,8 @@ since the summer of 2026, and an employee confirms each of them.
 - **Too many confirmations.** A store would have to confirm 240 proposals a day *(handbook 19.6)*.
 - **Three candidates.** One agent orders fresh goods, one reduces prices close to the expiry date, and
   one orders repairs for refrigerators *(handbook 19.6)*.
-- **Four reports.** The board receives four reports on AI with 23 different numbers *(handbook 22.6)*.
+- **Four reports.** The board of directors receives four reports on AI with 23 different numbers *(handbook 22.6)*.
+- **A ceiling made for refunds.** The board of directors allows an agent to commit the company to 20 euros per case and 5,000 euros a day *(handbook 2.2)*. No agent can fill the shelves of 24 stores with that.
 
 ## 3. Current state
 
@@ -67,7 +68,7 @@ customers.
 | Store managers | Control over their own store | May stop an agent in the store (R) |
 | AI governance board | Limits that hold | Approves mandates (A) |
 | Works council | Rights of employees | Agreed to a pilot of six months (C) |
-| Board of directors | Goals, limits, duties | Decides on requests (A) |
+| Board of directors | Goals, limits, duties | Sets the ceiling for what agents may commit; decides on requests (A) |
 
 ## 8. Requirements
 
@@ -78,6 +79,7 @@ customers.
 ## 9. Constraints
 
 - Limits are enforced outside the model *(handbook 19.3)*.
+- On 20 January 2027 the board of directors set a separate ceiling for the three agents, in at most 24 stores and until 31 January 2028 *(decision assumed)*: orders of 300 euros per article and 4,000 euros per store and day, price reductions of 1,500 euros per store and day, repairs of 200 euros each. The mandates may go lower and never higher.
 - The pilot lasts six months *(handbook 19.6)*, and the board and the works council extended it to the
   end of September *(assumed)*.
 - The report is ready within five working days after the quarter *(handbook 22.6)*.
@@ -103,6 +105,7 @@ twelve measures are illustrative; `assumptions.yaml` lists them.
 
 ## Trade-offs accepted
 
+- In 24 stores, the order agent may commit up to 96,000 euros a day, almost twenty times the general ceiling. The board of directors accepted this for one year, in writing and for these stores only *(assumed)*.
 - Small errors below the limit are accepted, because 240 confirmations a day would control nothing
   *(handbook 19.3, 19.6)*.
 - After the correction, shelves are empty a little more often *(assumed)*.
@@ -116,6 +119,7 @@ twelve measures are illustrative; `assumptions.yaml` lists them.
 - **The stores.** Order and price agent did not meet in a loop again *(assumed)*. By the end of the second year, 19
   agents were registered, and a monthly page shows which of them influence the same data
   *(handbook 19.5)*.
+- **The requests.** The board of directors had the data protection authority informed, set the limit for losses at 100,000 euros a quarter and ended the two uses. It left the 60 stores open until it had read a corrected report *(assumed)*, for the reason that follows.
 - **The first line of the report was wrong.** The team of the order assistant was invited to the board
   meeting. In the same week the head of store operations reported that the service desks were busier
   than ever. Of the customers whose contact counted as solved, 20% came back within seven days through
@@ -134,5 +138,5 @@ twelve measures are illustrative; `assumptions.yaml` lists them.
 
 ## Provenance
 
-The facts come from Sections 11.1, 13.6, 19.1, 19.3, 19.5, 19.6, 21.5, 22.2 and 22.6 of the *Enterprise AI
+The facts come from Sections 2.2, 11.1, 13.6, 19.1, 19.3, 19.5, 19.6, 21.5, 22.2 and 22.6 of the *Enterprise AI
 Governance Handbook*.

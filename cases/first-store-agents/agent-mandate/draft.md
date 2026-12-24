@@ -37,7 +37,7 @@ document_control:
     - version: "1.0.0"
       date: "2027-01-22"
       author: "Head of store replenishment"
-      changes: "First mandate, with 150 euros per article in February and 300 euros from March"
+      changes: "First mandate, within the ceiling that the board of directors set for store agents on 20 January; 150 euros per article in February and 300 euros from March"
     - version: "1.1.0"
       date: "2027-06-04"
       author: "Head of store replenishment"
@@ -60,7 +60,11 @@ If the store agents only made proposals, employees would have to confirm 240 of 
 
 # Limits {#sec-limits}
 
-The control point stands between the agent and the order interface. The agent cannot see its rules or change them [@sta-handbook-19-3]. The limit per article was there from the beginning [@sta-handbook-19-6]. The limit per store and day exists because a hundred small orders are a large one. **The two limits for growth are new.** In May, every order was within 300 euros, and orders still grew week after week [@sta-assumptions]. The weekly limit alone would not be enough, because its average rises with the orders. The second one compares with last year, when no agent was at work.
+The control point stands between the agent and the order interface. The agent cannot see its rules or change them [@sta-handbook-19-3]. **The ceiling comes from the board of directors.** Its risk statement of September 2025 allows an agent to commit us to 20 euros per case and 5,000 euros a day. That is enough for small refunds to customers and far too little for ordering the fresh goods of 24 stores. On 20 January 2027, at the proposal of the AI governance board, the board of directors set a separate ceiling for store orders: 300 euros per article and day and 4,000 euros per store and day, from approved suppliers only, in at most 24 stores, until 31 January 2028 [@sta-assumptions]. The 24 agents together can therefore commit at most 96,000 euros a day. The statement of 2025 still applies to every other agent.
+
+L-01 and L-02 stand at this ceiling. The owner may lower them, and only the board of directors may raise them. The limit per store and day exists because a hundred small orders are a large one.
+
+**The two limits for growth are new.** In May, every order was within 300 euros, and orders still grew week after week [@sta-assumptions]. The weekly limit alone would not be enough, because its average rises with the orders. The second one compares with last year, when no agent was at work.
 
 <!-- mandate-limits -->
 
@@ -72,17 +76,19 @@ The first prohibition protects the authority of the people in the store. If an e
 
 # Handover and Approval {#sec-handover_and_approval}
 
-The store manager sees an open order on the handheld device, with five facts: article, quantity, normal quantity, reason and latest time for an answer. If nobody answers by 18:00, the agent orders the quantity of the same week last year, within its limits. A new article is not ordered without an answer [@sta-assumptions].
+The store manager sees an open order on the handheld device, with five facts: article, quantity, normal quantity, reason and latest time for an answer.
+
+**Silence is no approval.** If nobody answers by 18:00, the larger order is dropped. The agent then acts under A-02 and orders the quantity of the same week last year, reduced to its limits if necessary, so that the shelf is not empty in the morning. An article without sales last year is not ordered [@sta-assumptions].
 
 All other actions appear on the same device with a small symbol. An employee can reverse each one with two taps [@sta-handbook-19-6]. For an order, this is possible until the supplier accepts it. **A reversal needs no reason.** Reasons are welcome, and the owner reads them on Mondays.
 
 # Effects on Others {#sec-effects_on_others}
 
-Version 1.0 contained three words here: "order quantities, stock". That was true and useless. We now ask: **who reads what this agent changes?** [@sta-handbook-19-6]
+Version 1.0 contained three words here: "order quantities, stock". The section now answers a question: **who reads what this agent changes?** [@sta-handbook-19-6]
 
 <!-- mandate-effects -->
 
-The second line is the loop of May. The price agent marks each sale at a reduced price, and this agent counts such a sale with 30% of its weight [@sta-assumptions]. A sale at 40% less says something about the price and little about the demand.
+The second line is the loop of May. The price agent marks each sale at a reduced price, and  this agent counts such a sale with 30% of its weight [@sta-assumptions].
 
 Any change to this agent, or to the price agent, is tested with both of them in a simulation with six months of data [@sta-handbook-19-6].
 
@@ -94,7 +100,7 @@ The switch is exercised twice a year. In the exercise of March 2027, one store n
 
 The on-call service may stop the agent in all stores. It does so if the control point does not answer, if several stores reach the hourly limit or if the head of store operations asks for it. The owner decides in writing on switching on again. After an incident, the head of store operations must agree.
 
-Each store orders by hand on one day a month. Nobody should have to learn it in an emergency.
+Each store orders by hand on one day a month, so that the staff can do it when the agent is off.
 
 # Validity and Withdrawal {#sec-validity_and_withdrawal}
 

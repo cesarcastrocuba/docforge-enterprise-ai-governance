@@ -77,10 +77,11 @@ The event is class 2, "limited", in our scheme for AI incidents, which correspon
 | Measures of the agents | Fewer empty shelves and more reduced goods sold than ever | Both were good because of the loop |
 | Weekly waste report | Plus 3% for all 24 stores, after minus 14% at the end of April | It showed the distance from the starting value, no trend and no single store |
 | Store managers | Several had noticed "a lot of salmon" | The owner's name stands in the store app, but nobody had said that observations were wanted |
+| Ceiling of the board of directors | 4,000 euros of orders per store and day | It limits what an agent may buy, and no limit existed for what agents may lose |
 
 : Factors and the information available [@sta-handbook-19-6] [@sta-assumptions] {#tbl-factors}
 
-The fourth line can be calculated. Fifteen stores stood at 14% below the starting value and nine at 31% above. The average of the 24 is plus 3%, and the report marks a value only from 5%. **Yet the average had moved by 17 points in less than four weeks.** Anybody who had laid two reports side by side would have seen it. The report did not do this, and we did not either.
+The fourth line can be calculated. Fifteen stores stood at 14% below the starting value and nine at 31% above. The average of the 24 is plus 3%, and the report marks a value only from 5%. **Yet the average had moved by 17 points in less than four weeks.** Anybody who had laid two reports side by side would have seen it.
 
 # Root Causes {#sec-root_causes}
 
@@ -122,7 +123,7 @@ The two owners met on the afternoon of the call. It was their first common look 
 
 Orders of 28 May had already been accepted by suppliers. The first run with proposals was therefore on 29 May at 05:00.
 
-The correction was small. Sales at reduced prices now carry a mark, and the order agent gives them a lower weight [@sta-handbook-19-6]. Two limits for the growth of an article were added to the mandate. In a simulation with six months of data, the loop did not appear, and empty shelves rose by one percentage point [@sta-assumptions]. We accept this point.
+The correction was small. Sales at reduced prices now carry a mark, and the order agent gives them a lower weight [@sta-handbook-19-6]. Two limits for the growth of an article were added to the mandate. In a simulation with six months of data, the loop did not appear, and empty shelves rose by one percentage point [@sta-assumptions]. Both owners accepted that price.
 
 # Detection {#sec-detection}
 
@@ -130,7 +131,7 @@ A person found it, with four weeks of salmon in a table on paper: price, sold, o
 
 No system was set to find it. The records of the control point showed growing orders, and nobody had asked for a warning. The agents were measured by what each was supposed to improve. **The waste per store belonged to no agent, and therefore to nobody.** It now belongs to the head of store operations.
 
-We replayed May with the two new thresholds. The first one, 10% above the starting value for two weeks, would have stopped the order agent in the first store on 20 May, one week earlier than the call. In the other eight, the second one, a rise of 15 points within four weeks, would have worked between 24 and 27 May [@sta-assumptions]. This is better, but not good. A loop with a period of a week needs two weeks to be seen.
+We replayed May with the two new thresholds. The first one, 10% above the starting value for two weeks, would have stopped the order agent in the first store on 20 May, one week earlier than the call. In the other eight, the second one, a rise of 15 points within four weeks, would have worked between 24 and 27 May [@sta-assumptions]. A loop with a period of a week needs two weeks to be seen.
 
 # Action Items {#sec-action_items}
 
@@ -165,6 +166,6 @@ We replayed May with the two new thresholds. The first one, 10% above the starti
 
 - Mandates AM-011 (orders) and AM-012 (price reductions), versions 1.0 and 1.1.
 - Records of the control point from 1 February to 7 June 2027.
-- The pencil table, scanned with the permission of its author. It hangs in the room of the AI governance board.
+- The pencil table, scanned with the permission of its author.
 
 **One question remains open.** Fifteen agents are registered, and three of them work in stores [@sta-assumptions]. AI-08 looks for other pairs. Until it is finished on 30 July, no new agent is approved that writes to data which another agent reads.
