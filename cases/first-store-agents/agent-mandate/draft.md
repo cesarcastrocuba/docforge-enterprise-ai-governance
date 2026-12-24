@@ -88,7 +88,7 @@ Version 1.0 contained three words here: "order quantities, stock". The section n
 
 <!-- mandate-effects -->
 
-The second line is the loop of May. The price agent marks each sale at a reduced price, and  this agent counts such a sale with 30% of its weight [@sta-assumptions].
+The second line is the loop of May. The price agent marks each sale at a reduced price, and this agent counts such a sale with 30% of its weight [@sta-assumptions].
 
 Any change to this agent, or to the price agent, is tested with both of them in a simulation with six months of data [@sta-handbook-19-6].
 
