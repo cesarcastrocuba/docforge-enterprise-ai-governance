@@ -59,7 +59,7 @@ What we observe is the number. What we assume is the cause: better policy texts 
 
 # What Went Badly {#sec-badly}
 
-**Candidate screening, in this quarter.** In July, the quarterly review found that recruiters had refused whole groups of applications in one step, against our own rule. About 2,400 people had in substance been refused by the system [@sta-handbook-13-6]. This was one of your red lines. The function was stopped on the same day, and applications were examined again by people. This is the one incident of the quarter.
+**Candidate screening, in this quarter.** In July, the quarterly review found that recruiters had refused whole groups of applications in one step, against our own rule. About 2,400 people had in substance been refused by the system [@sta-handbook-13-6]. This broke the first of your statements on risk: no AI system decides alone on hiring. The function was stopped on the same day, and applications were examined again by people. This is the one incident of the quarter.
 
 **Two agents, in the quarter before.** Two agents in stores raised the waste that they were meant to lower. One reduced the price of fish, and the other took the high sales for demand and ordered more. Nine stores were affected, and the loss was 52,000 euros [@sta-handbook-19-6].
 
@@ -104,7 +104,7 @@ Eleven of the twelve measures are calculated automatically [@sta-handbook-22-6].
 
 The three others are counts from the register and need no estimate.
 
-**Basis of the requests.** The 140,000 euros are the cost of the pilot without the control point, 105,000 for 24 stores, reduced by training material that exists, for 60 stores. The 12% is the average of June to September. The limit of 100,000 euros is the line from which our scheme calls an incident serious. The 90,000 euros are the yearly running cost of the two uses.
+**Basis of the requests.** The pilot without the control point cost 105,000 euros: 63,000 once, for connections, tests and training material, and 1,750 for each of the 24 stores. For 60 stores, this rate gives 105,000 euros. Another 35,000 pay two trainers for the regions, which makes 140,000. The 12% is the average of June to September. The limit of 100,000 euros is the line from which our scheme calls an incident serious. The 90,000 euros are the yearly running cost of the two uses.
 
 **Benefit in three classes.** Confirmed by finance: 1.5 million euros. Measured and not yet in a budget: 0.6 million. Estimated: 0.9 million. We never add them, because they differ in what they prove [@sta-handbook-22-2] [@sta-assumptions].
 

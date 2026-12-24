@@ -57,7 +57,7 @@ The third option is here on purpose. Every use in this round had to be compared 
 
 # Criteria and Weights {#sec-criteria_and_weights}
 
-The 55% is a condition and no criterion. An option that misses it in a category is not eligible for that category, whatever its total. The five criteria compare the options beyond that point; the groups follow ISO/IEC 25010, with cost added.
+The 55% is a condition, not a criterion. An option that misses it in a category is not eligible for that category, whatever its total. The five criteria compare the options beyond that point; the groups follow ISO/IEC 25010, with cost added.
 
 | Criterion | Weight | Score 1 | Score 3 | Score 5 |
 | :--- | ---: | :--- | :--- | :--- |
@@ -181,7 +181,7 @@ The module of the suite loses for a reason that is not in its texts. Its supplie
 
 ## Electronics {#sec-electronics}
 
-Electronics is **declined with a condition**, which is an answer and no delay. The condition is that the attributes of the category's main products are complete. The owner is the merchandising data owner, and the review is in autumn 2026. The test cases are kept, so a second attempt takes days.
+Electronics is **declined with a condition**, which is an answer, not a delay. The condition is that the attributes of the category's main products are complete. The owner is the merchandising data owner, and the review is in autumn 2026. The test cases are kept, so a second attempt takes days.
 
 # Risks and Mitigations {#sec-risks}
 

@@ -233,7 +233,7 @@ What remains, in one sentence: **some suitable applicants will be placed in the 
 
 Three harms stay serious after the measures: the overlooked applicant, the recruiter who stops judging and the effect of one suite on many employers. A serious harm can be accepted by the board and by nobody below it [@scr-handbook-13-5]. The board accepted all three until 19 November 2027. It compared them with the present, in which some applicants wait 23 days and others are never read because the vacancy has been filled.
 
-The high-risk duties of the AI Act start on 2 December 2027, two weeks after the approval ends [@scr-handbook-11-1]. The renewal must therefore show that those duties are met. The most important ones for us as deployer are in Articles 26 and 86 [@scr-ai-act]:
+The high-risk duties of the AI Act start on 2 December 2027, two weeks after the approval ends. An amendment of July 2026 moved them from August 2026 [@scr-handbook-11-1] [@scr-omnibus]. The renewal must therefore show that those duties are met. The most important ones for us as deployer are in Articles 26 and 86 [@scr-ai-act]:
 
 - use according to the supplier's instructions, with competent people who have authority to intervene;
 - input data that are relevant for the purpose, and logs kept for at least six months;

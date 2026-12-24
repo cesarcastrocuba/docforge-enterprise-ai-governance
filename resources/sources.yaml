@@ -420,3 +420,8 @@ sources:
     title: "First store agents case: illustrative assumptions (cases/first-store-agents/assumptions.yaml)"
     publisher: "DocForge enterprise AI governance examples"
     date: "2026-12-24"
+  - id: scr-omnibus
+    title: "Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 (Digital Omnibus on AI)"
+    publisher: "European Union"
+    date: "2026-07-24"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"

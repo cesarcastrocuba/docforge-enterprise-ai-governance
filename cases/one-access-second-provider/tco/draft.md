@@ -38,7 +38,7 @@ document_control:
 
 Provider B for our six critical uses and provider C for two sensitive ones cost **333,000 euros over three years**. B alone accounts for 312,000. The outages that it avoids would cost us about 13,500 euros in the same time [@prov-assumptions]. The calculation is negative, and no assumption that we can support turns it around.
 
-We recommend it nevertheless. The finance partner asked that this be said on the first page: **it is an insurance with a known price, and no investment.** What the money buys is a customer service that does not stop with one supplier, and the time to say no when that supplier changes its price or its terms.
+We recommend it nevertheless. The finance partner asked that this be said on the first page: **it is insurance with a known price, not an investment.** What the money buys is a customer service that does not stop with one supplier, and the time to say no when that supplier changes its price or its terms.
 
 Provider B is the cheapest of the candidates that meet the threshold for quality.
 

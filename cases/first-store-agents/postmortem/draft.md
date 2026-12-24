@@ -49,7 +49,7 @@ The time to detect is the figure that concerns us. It covers three weekly report
 
 <!-- standards -->
 
-This review names roles and systems and no people. Where a person decided something that looks wrong today, we asked what they could see at the time.
+This review names roles and systems, never people. Where a person decided something that looks wrong today, we asked what they could see at the time.
 
 # Impact {#sec-impact}
 
@@ -130,7 +130,7 @@ A person found it, with four weeks of salmon in a table on paper: price, sold, o
 
 No system was set to find it. The records of the control point showed growing orders, and nobody had asked for a warning. The agents were measured by what each was supposed to improve. **The waste per store belonged to no agent, and therefore to nobody.** It now belongs to the head of store operations.
 
-We replayed May with the two new thresholds. The first one, 10% above the starting value for two weeks, would have stopped the order agent in the first store on 20 May, one week earlier than the call. In the other eight, the second one, a rise of 15 points within four weeks, would have worked between 24 and 27 May [@sta-assumptions]. This is better and not good. A loop with a period of a week needs two weeks to be seen.
+We replayed May with the two new thresholds. The first one, 10% above the starting value for two weeks, would have stopped the order agent in the first store on 20 May, one week earlier than the call. In the other eight, the second one, a rise of 15 points within four weeks, would have worked between 24 and 27 May [@sta-assumptions]. This is better, but not good. A loop with a period of a week needs two weeks to be seen.
 
 # Action Items {#sec-action_items}
 

@@ -53,7 +53,7 @@ assumptions:
     why: "The handbook says that customers came back in a different channel, which nobody had connected."
     status: proposed
   - id: report-requests
-    value: "60 more stores for 140,000 euros; pilot without the control point for 105,000 (half of 210,000); mandates renewed for 24 stores until 31 January 2028; about 182,000 euros for 84 stores (52,000 times 84 divided by 24); waste 12% below the starting value since June; limit of 100,000 euros a quarter; two uses ended for 90,000 euros; contracts ending in summer 2028"
+    value: "60 more stores for 140,000 euros; pilot without the control point for 105,000 (half of 210,000), of which 63,000 once and 1,750 per store; 35,000 for two trainers; mandates renewed for 24 stores until 31 January 2028; about 182,000 euros for 84 stores (52,000 times 84 divided by 24); waste 12% below the starting value since June; limit of 100,000 euros a quarter; two uses ended for 90,000 euros; contracts ending in summer 2028"
     used_in: [board-report]
     why: "The handbook gives the form of the report and not its requests."
     status: proposed

@@ -171,4 +171,4 @@ We looked at the 56 disagreements one by one. In 41 the agent had been more gene
 # Open Questions {#sec-questions}
 
 - **Address changes after packing.** Drivers can redirect a parcel, and the assistant cannot ask them. The transport team decides by February 2027.
-- **A higher refund limit.** Agents ask for 50 euros. The evidence covers small amounts only, so the answer is a new sample and no extrapolation. The AI principles allow commitments of 20 euros per case and 5,000 euros a day. The AI governance board can propose a change, and only the board of directors can make it.
+- **A higher refund limit.** Agents ask for 50 euros. The evidence covers small amounts only, so the answer is a new sample, not an extrapolation. The AI principles allow commitments of 20 euros per case and 5,000 euros a day. The AI governance board can propose a change, and only the board of directors can make it.

@@ -221,7 +221,7 @@ Kicker: What we ask you to decide
 Source: [@inv-assumptions]
 
 Note:
-The expert hours come from the departments, so this is a decision for you and not for the AI budget. The high-risk rules of the AI Act for candidate selection moved from August 2026 to 2 December 2027 with the amendment of July. That gives human resources time, and it is no reason to slow down: data protection and equal treatment law apply today.
+The expert hours come from the departments, so this is a decision for you and not for the AI budget. The high-risk rules of the AI Act for candidate selection moved from August 2026 to 2 December 2027 with the amendment of July, Regulation (EU) 2026/1744. That gives human resources time, and it is no reason to slow down: data protection and equal treatment law apply today.
 
 ---
 

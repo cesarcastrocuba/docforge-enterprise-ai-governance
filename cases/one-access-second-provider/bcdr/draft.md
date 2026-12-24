@@ -55,7 +55,7 @@ Tier 1 contains what customers notice at once and everything it depends on. Tier
 
 No use loses business data in an outage. Conversations and results are stored in the systems that own them. The recovery points refer to records and logs.
 
-**What an outage means in people.** In an average hour, 108 contacts arrive, and the order assistant solves about 30 of them [@prov-assumptions]. These 30 reach the agents within minutes. An agent finishes about six contacts an hour, so five more agents are needed at once [@prov-assumptions]. On an average day the contact centre can find them by stopping training and written cases. At peak it cannot, because nothing is left to stop.
+**What an outage means in people.** In an average hour, 108 contacts arrive, and the order assistant solves about 37 of them, or 34% [@prov-assumptions]. These 37 reach the agents within minutes. An agent finishes about six contacts an hour, so six to seven more agents are needed at once [@prov-assumptions]. The cost calculation of June assumed 30, before the first half-year had been measured. On an average day the contact centre can find them by stopping training and written cases. At peak it cannot, because nothing is left to stop.
 
 # Risk Assessment {#sec-risk_assessment}
 

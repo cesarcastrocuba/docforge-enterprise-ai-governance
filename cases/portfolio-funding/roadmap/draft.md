@@ -247,7 +247,7 @@ Two rules follow [@prt-handbook-6-6]. Each policy area has two trained deputies.
 
 | Condition | Opens | Owner | If it is late |
 | :--- | :--- | :--- | :--- |
-| Forecast error at or below 15% in the pilot stores | Store order proposals | Demand planning lead | Proposals wait; planners keep the forecast as a second opinion |
+| Forecast error at or below 15% in the pilot stores | Store order proposals beyond a pilot in 24 stores | Demand planning lead | No further store; planners keep the forecast as a second opinion |
 | Contract states what the supplier may do with recordings | Call summaries | Head of purchasing | The use stays off; no summary without the clause |
 | Live stock view covers 60% of orders | Substitution suggestions | Supply chain domain architect | Wave 3 starts with contract terms alone |
 | Attack exercise on the app channel closed | Order assistant in the app | Customer assistant team | The app waits; the web shop continues |
@@ -269,4 +269,4 @@ The portfolio is reviewed every quarter, in ninety minutes and in a fixed order:
 
 Four measures go to the executive committee: median time from funding to first release, uses in progress, share of money in the focus capabilities, and proven against planned value [@prt-handbook-6-6]. The first stood at 31 weeks in the autumn. The aim is 20 by June 2026 [@prt-assumptions].
 
-**Decision of 13 March 2026.** The committee accepts the result of wave 1, the new order of wave 2 and the section on scarce people. It confirms, after the fact, the release of the copilot and the returns questions on 2 March, and asks that no gate is moved again without a note to its chair. Store order proposals stay closed until the forecast meets its condition.
+**Decision of 13 March 2026.** The committee accepts the result of wave 1, the new order of wave 2 and the section on scarce people. It confirms, after the fact, the release of the copilot and the returns questions on 2 March, and asks that no gate is moved again without a note to its chair. Store order proposals may be tried in 24 pilot stores in June. All other stores wait until the forecast meets its condition.

@@ -139,8 +139,9 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
   who answered for the released time *(handbook 4.6)*.
 - **A good test asked too little.** The product texts were checked against the product data. A later
   sample of 400 texts found 14 claims that would have needed proof, such as "dermatologically
-  tested" *(handbook 11.4)*. The first year still saved 195,000 of the planned 210,000 euros
-  *(handbook 4.3)*.
+  tested" *(handbook 11.4)*. Home followed clothing in October 2026, when the second sample confirmed it *(date assumed)*. The first
+  year still saved 195,000 of the planned 210,000 euros *(handbook 4.3)*, because most launches are in
+  clothing *(reason assumed)*.
 - **The idea that was "incomplete".** A store supervisor had proposed to photograph spoiled goods,
   and received a standard sentence about the data section. Seven months later, three stores were
   found doing it with a private application. A proposal is no longer returned without a telephone

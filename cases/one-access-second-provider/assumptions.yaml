@@ -58,7 +58,7 @@ assumptions:
     why: "The handbook gives 10% to 20% additional effort per use, without a base."
     status: proposed
   - id: outage-cost
-    value: "108 contacts an hour (552,000 a year in 5,110 service hours), 60% with the assistant, 46% solved, 3.10 euros per contact; 207 euros an hour for slower work elsewhere; 15 hours of outage a year; two outages with five hours from January to October 2026, two hours of them in the first half"
+    value: "108 contacts an hour (552,000 a year in 5,110 service hours), 60% with the assistant, 46% solved (assumed in June, about 30 an hour; the measured 34% of all contacts, about 37 an hour, stands in the continuity plan), 3.10 euros per contact; 207 euros an hour for slower work elsewhere; 15 hours of outage a year; two outages with five hours from January to October 2026, two hours of them in the first half"
     used_in: [tco, bcdr]
     why: "The board needs the size of the benefit; the shares are those of the earlier cases."
     status: proposed

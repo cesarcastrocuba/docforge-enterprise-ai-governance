@@ -48,7 +48,7 @@ assumptions:
     why: "The handbook describes the method, the total asked, the first-year amounts and the comparison of delivery-note matching with contract terms, not the scores."
     status: proposed
   - id: packages
-    value: "Owners and quarters of the work packages; release dates of the four uses that were on time; product descriptions released for clothing only, as in the first case; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15%"
+    value: "Owners and quarters of the work packages; release dates of the four uses that were on time; product descriptions released for clothing only, as in the first case; forecast running beside the planners at first; the conditions' owners; the forecast condition of 15% and the pilot in 24 stores that it allows; release of home in October 2026 and the share of clothing in the launches"
     used_in: [roadmap]
     why: "The handbook gives the uses per wave and the conditions. The 15% is the target of the strategy in the first case."
     status: proposed

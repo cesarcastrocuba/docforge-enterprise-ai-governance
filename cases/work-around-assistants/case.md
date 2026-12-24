@@ -133,13 +133,15 @@ samples and the details of the roles are illustrative; `assumptions.yaml` lists 
   *(handbook 8.6)*.
 - **An open point without a date.** The operating model said "transfer to agents" for the case that the
   assistant is unavailable, and asked how many agents that needs. Half a year later the managers asked again, and nobody
-  had answered *(second question assumed)*. In the second peak
-  season, the model supplier failed for three hours on a Saturday. The second model, which had passed its test before launch,
-  could not step in, because nobody had repeated the test after a change of policy *(assumed)*.
-  Seasonal hiring had been reduced,
-  about 400 additional customers reached the team, and waiting time rose from 4 to 38 minutes. The
-  retailer then completed its three levels of fallback with the number of people that a peak day needs,
-  and practises them every October *(handbook 7.6; the plan is in the case on a second provider)*.
+  had answered *(second question assumed)*. On a Saturday in the second peak season,
+  eight days after the presentation, the model supplier failed for three hours *(handbook 7.6; 19 December
+  2026 assumed)*. The second model had passed its test before launch. It could not step in, because nobody
+  had repeated the test after a change of policy *(assumed)*. The contact centre had already hired fewer
+  seasonal staff for this winter, a year before the staffing plan foresaw it *(assumed)*. About 400
+  additional customers reached the team, and waiting time rose from 4 to 38 minutes. The continuity plan of
+  October had three levels of fallback and one open task: the number of people for a peak Saturday. The
+  retailer then completed it, and practises the levels every October *(handbook 7.6; the plan is in the
+  case on a second provider)*.
 - **An open point without an owner.** The same document left the use of the released time to somebody
   else. The previous case tells what the finance partner found in the accounts.
 - **Six months later, the stores were better served.** Calls to the regional offices had fallen from
