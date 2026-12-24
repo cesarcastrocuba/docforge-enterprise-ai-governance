@@ -7,10 +7,10 @@ horizon_years: 3
 discount_rate: 3.5
 scenarios:
   - "One provider"
-  - "A direct"
   - "B on the cloud platform"
   - "C European"
-  - "D own operation"
+  - "D direct"
+  - "E own operation"
 language: "en"
 date: "2026-06-26"
 diagram_style: classic
@@ -68,7 +68,7 @@ It does not contain the gateway itself, which we need in every scenario, nor the
 | Category | What it contains | Behaviour |
 | :--- | :--- | :--- |
 | Usage | Calls to external models, by contract | Grows with customers; limits per use at the gateway |
-| Infrastructure | Reserved capacity for D | Paid whether used or not |
+| Infrastructure | Reserved capacity for E | Paid whether used or not |
 | People | Second prompts, tests at each release, switch in the gateway | Grows with the number of critical uses and not with calls |
 
 : Categories of cost {#tbl-categories}
@@ -87,15 +87,15 @@ The third line is easily overlooked. **The board's limit of 90,000 euros a year 
 type: stats
 id: fig-price
 title: "Yearly price of an alternative, contracts and own work"
-alt: "Yearly additional cost: provider A 114,000 euros, provider B 101,000 euros, provider C 96,000 euros but below the quality threshold, own operation 240,000 euros and below the threshold."
+alt: "Yearly additional cost: provider D 114,000 euros, provider B 101,000 euros, provider C 96,000 euros but below the quality threshold, own operation 240,000 euros and below the threshold."
 items:
-  - {value: "114,000 €", label: "A direct", text: "Passes, over the limit"}
   - {value: "101,000 €", label: "B cloud platform", text: "Passes, within the limit"}
   - {value: "96,000 €", label: "C European", text: "Fails in three languages"}
-  - {value: "240,000 €", label: "D own operation", text: "Fails on quality"}
+  - {value: "114,000 €", label: "D direct", text: "Passes, over the limit"}
+  - {value: "240,000 €", label: "E own operation", text: "Fails on quality"}
 ```
 
-C is 5,000 euros cheaper than B, and it is not an option for customers in three languages. D has a price per call that looks attractive at 80% use. Ours would be about 15%, since stores and customers sleep at night [@prov-assumptions].
+C is 5,000 euros cheaper than B, and it is not an option for customers in three languages. E has a price per call that looks attractive at 80% use. Ours would be about 15%, since stores and customers sleep at night [@prov-assumptions].
 
 # Benefits and ROI {#sec-benefits_and_roi}
 
@@ -122,7 +122,7 @@ To pay for itself, the alternative would have to avoid about 370 hours of outage
 
 | Change | Effect on B over three years | Would it change the choice? |
 | :--- | ---: | :--- |
-| Volume of the critical uses doubles | +213,000 euros | No; A grows in the same way |
+| Volume of the critical uses doubles | +213,000 euros | No; D grows in the same way |
 | Only four uses remain critical | about −94,000 euros | No; the question of need returns |
 | Provider C passes in nine languages | −15,000 euros with C for all | Yes, C would be chosen |
 | Outages ten times as long | −121,500 euros | No; still no gain |
