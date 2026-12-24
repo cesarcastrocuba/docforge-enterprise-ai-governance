@@ -60,7 +60,7 @@ Twelve funded uses were waiting in three waves. The first two had begun on their
 # Principles Applied {#sec-principles_applied}
 
 - **Existing before new.** A block is created only if none of the four platforms can carry it.
-- **Two uses or none.** The first draft had 34 blocks. Nineteen were needed by one use or by none and were removed. Two that seven uses needed were missing: approved texts and the hand-over to a person [@prov-handbook-15-1].
+- **Two uses or none.** The first draft had 34 blocks. Twenty-one were needed by one use or by none; they were removed or moved to the pattern concerned. Two that seven uses needed were missing: approved texts and the hand-over to a person [@prov-handbook-15-1].
 - **The use never has more rights than the person.** Identity travels through all layers [@prov-handbook-15-4].
 - **Content from outside cannot act.** A use that reads e-mails or web pages starts no consequential action without a confirmation [@prov-handbook-15-4].
 - **Every connection states its values.** New in this version, after the order proposals in June.
@@ -192,7 +192,7 @@ Teams do not begin with layers. They say "we want something like the order assis
 
 Ten questions, seven of them answered automatically [@prov-assumptions]: does the use call models through the gateway, are its records complete, is every prompt linked to a test? For each block the result is "follows", "deviates with a reason" or "deviates without a reason". Only the third is a problem, and a conversation usually ends it [@prov-handbook-15-5].
 
-There is no score. A target of 100% would teach teams to hide their special cases.
+There is no score, because a target of 100% would lead teams to hide their special cases.
 
 # Governance {#sec-governance}
 
