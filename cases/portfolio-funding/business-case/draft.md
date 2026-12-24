@@ -79,9 +79,9 @@ The second objective guards the first. An assistant that ends conversations with
 
 The 600,000 contacts are those that staff answer for our own web shop and app. Calls about stock and about the acquired stores are counted elsewhere and add up to a larger number [@prt-assumptions].
 
-**In scope:** questions on order status, delivery, returns and refunds in the web shop and the app. **Out of scope:** approving a refund, product advice, and the agents' copilot, which has its own case and shares the policies.
+**In scope:** questions on order status and delivery, and on returns, refunds and changes of an order, in the web shop and the app. **Out of scope:** approving a refund, product advice, and the agents' copilot, which has its own case and shares the policies.
 
-**Dependencies:** the Orders API and the stock data product, both in operation; a first version of the model gateway; the evaluation service; and an owner for each policy. The last one is the only dependency that no supplier can deliver.
+**Dependencies:** the Orders API and the stock data product, both in operation; a first version of the model gateway; the evaluation service; and an owner for each policy.
 
 # Economic Case {#sec-economic_case}
 
@@ -95,7 +95,7 @@ The short list holds the two benchmarks, doing nothing and doing the minimum, an
 
 Messages about delays and a clearer order page remove an estimated 8% of contacts [@prt-handbook-4-6], cost little and carry no risk of a wrong answer. On money alone, the committee should fund option 2 and stop there. We recommend that e-commerce starts it now from its own budget. Option 4 is appraised as an addition to it.
 
-The two overlap, since a question that is never asked cannot be resolved by an assistant. We hold the volume at 600,000 because growth in online sales is expected to replace what the messages remove. If it does not, 552,000 contacts remain. The break-even point of the assistant then moves from 25% to 27%, and its expected present value falls from −30,000 to about −230,000 euros [@prt-assumptions]. That is the price of doing both without growth, and the committee should know it.
+The two overlap, since a question that is never asked cannot be resolved by an assistant. We hold the volume at 600,000 because growth in online sales is expected to replace what the messages remove. If it does not, 552,000 contacts remain. The break-even point of the assistant then moves from 25% to 27%, and its expected present value falls from −30,000 to about −230,000 euros [@prt-assumptions].
 
 ## What the assistant costs {#sec-recurring}
 
@@ -137,6 +137,8 @@ No optimism bias is added to option 4. The scenarios above and the stage gates c
 
 Stage 1 ran from 29 September to 24 October 2025 on 400 real, anonymized questions drawn at random from August. Two experienced agents wrote the correct answers first and judged the results afterwards [@prt-assumptions]. The criterion was 20% resolved correctly, agreed before the start [@prt-handbook-4-6]. It asked whether the approach works at all on unprepared policies. It did not ask whether the case pays.
 
+The questions fall into two topics, as the 600,000 contacts do. **Order status and delivery**, 55%, includes parcels that arrive damaged or incomplete. **Returns and refunds**, 45%, holds everything that changes or ends a purchase: returns, refunds, changed and cancelled orders, and the few questions that fit nowhere else [@prt-assumptions]. We call the second topic "returns" below. A finer split by reason does not exist yet and belongs to the redesign of the service.
+
 | Topic | Questions | Resolved correctly | Share |
 | :--- | ---: | ---: | ---: |
 | Order status and delivery | 220 | 94 | 43% |
@@ -145,11 +147,11 @@ Stage 1 ran from 29 September to 24 October 2025 on 400 real, anonymized questio
 
 : Result of the experiment, October 2025 [@prt-assumptions] {#tbl-experiment}
 
-The criterion was met, and the total is the least useful line of the table. Delivery questions are at about the 42% that the case needs. Returns are far below it, and the reason is ours: 140 documents describe returns, delivery and refunds, and several contradict each other [@prt-handbook-3-3]. The agents themselves disagreed on 31 of the 180 returns questions.
+The criterion was met, and the total is the least useful line of the table. Delivery questions are at about the 42% that the case needs, although with 220 questions the true share may lie anywhere between about 36% and 49%. Returns are far below it, and the reason is ours: 140 documents describe returns, delivery and refunds, and several contradict each other [@prt-handbook-3-3]. The agents themselves disagreed on 31 of the 180 returns questions.
 
 This changed the plan in two ways. Delivery goes first and returns wait for a policy with an owner. The committee should also know that **delivery alone does not pay**. At 43%, delivery questions would bring about 264,000 euros a year against a running cost of about 448,000 [@prt-assumptions]. With delivery at 43%, returns must climb from 12% to **41%** for the running cost to be covered, and to 59% for the expected case.
 
-We recommend stage 2 all the same, for one reason. The distance has a cause that we can name and remove, and the pilot will show within three months whether removing it is enough. The case stands or falls with the returns policies, so their owner matters more than the choice of the model.
+We recommend stage 2 all the same, for one reason. The distance has a cause that we can name and remove, and  the pilot will show within three months whether removing it is enough. The owner of the returns policies therefore matters more to this case than the choice of the model.
 
 # Commercial Case {#sec-commercial_case}
 
@@ -218,7 +220,7 @@ The amounts and the order in @fig-stages are the committee's [@prt-handbook-4-6]
 | :--- | :--- | :--- |
 | October 2025 | Experiment | @tbl-experiment |
 | November to December 2025 | Build during the winter peak, no change in production | Test set signed by customer operations |
-| From 12 January 2026 | Pilot on delivery questions with 20% of web shop customers | 42% of conversations, repeats no higher than 9%; returns questions retested at 41% |
+| From 12 January 2026, six weeks | Pilot on delivery questions with 20% of web shop customers | 42% of conversations, repeats no higher than 9%; returns questions retested at 41% |
 | From March 2026 | Returns, further channels | Same thresholds, per topic |
 | September 2026 | Check after six months | Objectives in this case |
 

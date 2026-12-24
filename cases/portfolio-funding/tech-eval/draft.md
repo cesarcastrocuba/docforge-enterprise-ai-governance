@@ -181,7 +181,7 @@ The module of the suite loses for a reason that is not in its texts. Its supplie
 
 ## Electronics {#sec-electronics}
 
-Electronics is **declined with a condition**, which is an answer, not a delay. The condition is that the attributes of the category's main products are complete. The owner is the merchandising data owner, and the review is in autumn 2026. The test cases are kept, so a second attempt takes days.
+Electronics is **declined with a condition**. The condition is that the attributes of the category's main products are complete. The owner is the merchandising data owner, and the review is in autumn 2026. The test cases are kept, so a second attempt takes days.
 
 # Risks and Mitigations {#sec-risks}
 
