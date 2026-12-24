@@ -59,7 +59,7 @@ What makes the case acceptable is its shape. The assistant pays for itself when 
 
 # Strategic Case {#sec-strategic_case}
 
-Customer order service is one of the three capabilities that the AI strategy chose to redesign. About 600,000 contacts a year concern an order, a delivery or a return. A contact handled by a person costs 3.80 euros in full [@prt-handbook-4-6].
+Customer order service is one of the three capabilities that the AI strategy chose to redesign. About 600,000 contacts a year concern an order, a delivery or a return. A simple contact handled by a person costs 3.80 euros in full [@prt-handbook-4-6].
 
 A first proposal reached the finance partner in June. It had been written with a supplier, promised to automate half of all contacts and to save 1.14 million euros a year, and showed one cost line: 50,000 euros for the use of the model. The finance partner declined to bring it to this committee [@prt-handbook-4-6]. Three corrections separate that proposal from this one:
 
