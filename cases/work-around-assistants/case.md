@@ -153,3 +153,12 @@ samples and the details of the roles are illustrative; `assumptions.yaml` lists 
 The facts come from Sections 6.6, 7.1 to 7.3, 7.6 and 8.3 to 8.6 of the *Enterprise AI Governance
 Handbook* and from Sections 2.6 and 4.6 of the *AI Systems Architecture Handbook*, which follows the
 same store assistant as a system.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise architecture cases*: [Governing generative AI in customer service](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/generative-ai/index.html)
+- *AI systems architecture cases*: [A reliable answer in the store](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/store-assistant/index.html)
+- *AI software engineering cases*: [Unknown is a value](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/order-assistant-component/index.html)
+- *AI systems architecture cases*: [Seven degrees for minced meat](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/food-safety-knowledge/index.html)

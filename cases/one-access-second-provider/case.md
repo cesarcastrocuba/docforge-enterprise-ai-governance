@@ -143,3 +143,11 @@ results of two exercises are illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 15.1 to 15.6, 16.2, 16.4, 16.6, 18.4 and 18.6 of the *Enterprise AI
 Governance Handbook*.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Secure software delivery cases*: [An open model in product search](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/site/open-model-search/index.html)
+- *AI systems architecture cases*: [Every target was met](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/speed-cost-continuity/index.html)
+- *AI software engineering cases*: [Unknown is a value](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/order-assistant-component/index.html)

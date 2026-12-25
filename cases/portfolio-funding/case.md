@@ -157,3 +157,10 @@ product text test, the scores of the twelve uses and the plan of scarce roles ar
 The facts come from Sections 2.3, 2.6, 3.3, 4.3, 4.4, 4.6, 5.3 to 5.6, 6.1 to 6.6 and 11.4 of the
 *Enterprise AI Governance Handbook*. The calendar follows the generative AI case of the enterprise
 architecture examples, in which the order assistant goes into production.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise architecture cases*: [Rationalizing the application and technology estate](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/portfolio-rationalization/index.html)
+- *AI systems architecture cases*: [A reliable answer in the store](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/store-assistant/index.html)
