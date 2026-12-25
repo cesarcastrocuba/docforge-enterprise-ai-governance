@@ -1,0 +1,12 @@
+- {area: processes, name: "Start of a flow", current: "Anybody, without a question", target: "Two questions on the start page lead to a zone", owner: "Head of digital workplace"}
+- {area: processes, name: "Request for a connector", current: "No process", target: "Answer within five working days", owner: "Security architect"}
+- {area: processes, name: "End of a flow", current: "Never", target: "Pause after 100 days without a run, deletion after another 90", owner: "Platform administrators"}
+- {area: organisation, name: "Builders", current: "Unknown number, no training", target: "Everybody for personal flows; about 60 trained builders for teams", owner: "Heads of the departments"}
+- {area: organisation, name: "Platform administrators", current: "Nobody", target: "Two people, half of their time", owner: "Head of digital workplace"}
+- {area: organisation, name: "Integration team", current: "Long queue for all wishes", target: "Only flows of the enterprise zone", owner: "Head of integration"}
+- {area: locations, name: "Where flows run", current: "Suite, three subscriptions, one server of the data team", target: "Suite platform and integration platform", owner: "Enterprise AI architect"}
+- {area: information, name: "Prices, policies and rules", current: "Copied into tables of the builders", target: "Read from the service that owns them", owner: "Data owners"}
+- {area: information, name: "Run history", current: "In each platform, with contents", target: "Own store, 30 days, without contents of messages", owner: "Security architect"}
+- {area: suppliers, name: "Platforms", current: "Four kinds, contracts of single departments", target: "Two platforms with central contracts", owner: "Procurement"}
+- {area: management-system, name: "Overview", current: "One search in October", target: "Monthly page with flows per zone, unknown ones and paused ones", owner: "Head of digital workplace"}
+- {area: management-system, name: "Off switch", current: "Only the builder", target: "Two administrators and the owner, practised every quarter", owner: "Head of digital workplace"}

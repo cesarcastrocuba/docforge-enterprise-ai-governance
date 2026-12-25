@@ -1,0 +1,6 @@
+summary: "Four kinds of platform for flows without code, compared from public documentation: one for employees, one for critical flows, and two that are not used."
+section: "19.2, 19.4, 19.5"
+shows:
+  - "A weighted evaluation of kinds of platform, with products only as labelled examples"
+  - "Conditions that come before the score, and a statement of what was not tested"
+  - "A sensitivity table that shows when another option wins"

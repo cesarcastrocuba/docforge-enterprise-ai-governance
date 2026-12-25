@@ -20,7 +20,7 @@ The [library](https://cesarcastrocuba.github.io/handbooks-hub/) lists the handbo
 
 ## Cases
 
-The repository holds six cases:
+The repository holds seven cases:
 
 | Case | The question | Documents |
 | --- | --- | --- |
@@ -30,3 +30,4 @@ The repository holds six cases:
 | [An opinion about 31,000 applicants](cases/candidate-screening/case.md) | May a system have an opinion about people who apply for work, and in which form can it reach a recruiter without becoming the decision? | AI impact assessment, architecture decision record, control matrix, risk register |
 | [One access to models, and a second provider behind it](cases/one-access-second-provider/case.md) | How do twelve uses share one access to models without depending on one supplier, and what happens when one of them fails? | Reference architecture, architecture decision record, total cost of ownership, continuity plan |
 | [The first store agents](cases/first-store-agents/case.md) | How can an enterprise let software act on its behalf, remain responsible for the result, and tell its board the truth about it on one sheet? | Agent mandate, postmortem, report to the board |
+| [Flows that nobody had ordered](cases/flows-built-by-employees/case.md) | How can employees automate their own work quickly, without the company depending on flows that nobody knows? | Technology evaluation, operating model, risk register |
