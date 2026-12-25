@@ -140,3 +140,11 @@ twelve measures are illustrative; `assumptions.yaml` lists them.
 
 The facts come from Sections 2.2, 11.1, 13.6, 19.1, 19.3, 19.5, 19.6, 21.5, 22.2 and 22.6 of the *Enterprise AI
 Governance Handbook*.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Security architecture cases*: [Delegated authority for the contact-centre agent](https://cesarcastrocuba.github.io/docforge-security-architecture/site/contact-centre-agent/index.html)
+- *Detection and incident response cases*: [When the agent is the incident](https://cesarcastrocuba.github.io/docforge-detection-response/site/agent-incident/index.html)
+- *AI systems architecture cases*: [A limit is not a format](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/site/returns-agent/index.html)

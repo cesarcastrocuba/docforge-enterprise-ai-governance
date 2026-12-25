@@ -156,3 +156,11 @@ The facts come from Sections 1.2, 1.3, 1.6, 2.1 to 2.6, 3.1 to 3.6, 4.3, 5.3, 6.
 *Enterprise AI Governance Handbook*. Quillmere, its strategy and its calendar are those of the
 [enterprise architecture examples](https://github.com/cesarcastrocuba/docforge-enterprise-architecture),
 where the generative AI case follows the order assistant into production.
+
+## Related cases in the library
+
+These cases of other handbooks take up a related subject.
+
+- *Enterprise architecture cases*: [Governing generative AI in customer service](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/generative-ai/index.html)
+- *Enterprise architecture cases*: [Rationalizing the application and technology estate](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/portfolio-rationalization/index.html)
+- *AI software engineering cases*: [Correct and incomplete](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/stance-and-evidence/index.html)
