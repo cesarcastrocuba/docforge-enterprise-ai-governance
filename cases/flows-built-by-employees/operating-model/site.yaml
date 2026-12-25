@@ -1,0 +1,6 @@
+summary: "Three zones for flows without code, with builders, connectors and conditions, and a decision for each of the 17 flows that reached further than their builder."
+section: "19.2, 19.4, 19.5"
+shows:
+  - "An Operating Model Canvas with current and target state generated from a data file"
+  - "Zones as a pyramid and the life of a flow as a cycle"
+  - "A path from a personal helper to a managed system"

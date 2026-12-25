@@ -1,0 +1,49 @@
+# Figures the handbook does not give. Each one is illustrative and needs the
+# author's approval before a document uses it (status: proposed -> approved).
+case: flows-built-by-employees
+assumptions:
+  - id: calendar
+    value: "Quotation agent from 31 August 2026, found and stopped on 5 October; other five senders stopped on 21 December; search until 30 October; evaluation on 11 December 2026; operating model and risk register on 18 December 2026; zones in force from 8 February 2027; review in June and first confirmation of need in August 2027"
+    used_in: [case, tech-eval, operating-model, risk-register]
+    why: "The handbook gives no dates for the 140 personal agents."
+    status: proposed
+  - id: quotations
+    value: "43 quotations in five weeks, nine accepted and honoured, 6,800 euros below current prices"
+    used_in: [case, operating-model, risk-register]
+    why: "The handbook says that one agent sent quotations with prices of the previous year."
+    status: proposed
+  - id: inventory
+    value: "Of 140: 96 only own mail, 27 only own files, 17 with wider effect; of the 17, six write to the outside (one goes to the enterprise zone, four to the team zone as drafts, one ends), 11 go to the team zone, two to the enterprise zone and four end; no owner beside the builder; delivery dates written only after confirmation from 21 December; request to IT answered with a date in the following year"
+    used_in: [case, tech-eval, operating-model, risk-register]
+    why: "The handbook gives 140 and says that most sorted e-mails."
+    status: proposed
+  - id: scores
+    value: "Conditions, weights and anchors agreed on 13 November 2026 before the reading; scores of four kinds of platform and the judgement of the conditions given after it, by 2 December 2026; suite and integration platform already licensed; no product was tested; costs judged as an order of magnitude"
+    used_in: [tech-eval]
+    why: "Illustrative judgement about kinds of platform in this company. It is not a rating of the products named as examples."
+    status: proposed
+  - id: trial
+    value: "Trial of the chosen platform with six flows from 11 to 29 January 2027 and its five pass conditions; report to the board on 3 February"
+    used_in: [tech-eval, operating-model, risk-register]
+    why: "The handbook asks for a test and gives none for this choice."
+    status: proposed
+  - id: zone-details
+    value: "Two hours of training for the personal zone, two days for the team zone; about 60 trained builders by June; two platform administrators with half of their time; 30 approved connectors at the start; answer within five working days; stop within 15 minutes; run histories kept for 30 days; no reports about individuals"
+    used_in: [case, operating-model, risk-register]
+    why: "The handbook gives the zones, the periods of 100 and 90 days and the answer within five working days."
+    status: proposed
+  - id: outcome
+    value: "Fifth statement of the trial failed first and held on 2 February; the board agreed to the opening on 3 February; measures of June 2027; two complaints after the pause in August; a flow for a yearly report restored; connector requests answered after eleven days in March 2027"
+    used_in: [case]
+    why: "The story after the documents is ours; the share of one in seven is the handbook's, for agents."
+    status: proposed
+  - id: data-team-server
+    value: "Server of the data team with credentials for nine systems, reachable from the internet until 2 November 2026; seven credentials renewed in November, two by 15 January 2027; head of data installs updates until the end on 30 September 2027; three subscriptions to a rented service paid by card, customer data removed by 31 January and end on 30 June 2027"
+    used_in: [tech-eval, operating-model, risk-register]
+    why: "The handbook does not describe the other platforms in use."
+    status: proposed
+  - id: risk-values
+    value: "Likelihood, impact, due dates and the scale in euros"
+    used_in: [risk-register]
+    why: "The handbook gives the method and no values for this case."
+    status: proposed

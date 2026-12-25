@@ -430,3 +430,82 @@ sources:
     publisher: "European Union"
     date: "2026-07-24"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"
+  - id: flow-ms-connectors
+    title: "Connector classification (Power Platform documentation, read December 2026)"
+    publisher: "Microsoft Learn"
+    date: "2026-12-19"
+    url: "https://learn.microsoft.com/en-us/power-platform/admin/dlp-connector-classification"
+  - id: flow-ms-policies
+    title: "Advanced connector policies (Power Platform documentation, read December 2026)"
+    publisher: "Microsoft Learn"
+    date: "2026-11-21"
+    url: "https://learn.microsoft.com/en-us/power-platform/admin/advanced-connector-policies"
+  - id: flow-ms-zones
+    title: "Implement a zoned governance strategy (Copilot Studio guidance, read December 2026)"
+    publisher: "Microsoft Learn"
+    date: "2026-01-20"
+    url: "https://learn.microsoft.com/en-gb/microsoft-Copilot-studio/guidance/sec-gov-phase2"
+  - id: flow-zapier-apps
+    title: "Configure app access settings for your Enterprise account (read December 2026)"
+    publisher: "Zapier Help Center"
+    date: "2026-12-22"
+    url: "https://help.zapier.com/hc/en-us/articles/45852792795917-Configure-app-access-settings-for-your-Enterprise-account"
+  - id: flow-n8n-enterprise
+    title: "Enterprise hub (documentation, read December 2026)"
+    publisher: "n8n"
+    date: "2026-12-25"
+    url: "https://docs.n8n.io/get-started/enterprise-hub"
+  - id: flow-n8n-cve
+    title: "CISA adds n8n RCE flaw to list of known exploited vulnerabilities (CVE-2025-68613)"
+    publisher: "SC World"
+    date: "2026-03-13"
+    url: "https://www.scworld.com/news/cisa-adds-n8n-rce-flaw-to-list-of-known-exploited-vulnerabilities"
+  - id: flow-boomi-tower
+    title: "Agent Control Tower (documentation, read December 2026)"
+    publisher: "Boomi"
+    date: "2026-12-25"
+    url: "https://help.boomi.com/docs/Atomsphere/Platform/Agent_Control_Tower"
+  - id: flow-mulesoft-fabric
+    title: "Agent Fabric overview (documentation, read December 2026)"
+    publisher: "MuleSoft"
+    date: "2026-12-25"
+    url: "https://docs.mulesoft.com/general/agent-fabric-overview"
+  - id: flow-owasp
+    title: "Citizen Development Top 10"
+    publisher: "OWASP Foundation"
+    date: "2026-12-25"
+    url: "https://owasp.org/www-project-citizen-development-top10-security-risks/assets/images/OWASP's%20Top%2010%20Risks%20for%20Citizen%20Development%20(2).pdf"
+  - id: flow-tenable
+    title: "Microsoft Copilot Studio Security Risk: How Simple Prompt Injection Leaked Credit Cards and Booked a $0 Trip"
+    publisher: "Tenable"
+    date: "2025-12-11"
+    url: "https://www.tenable.com/blog/microsoft-copilot-studio-security-risk-how-simple-prompt-injection-leaked-sensitive-data"
+  - id: flow-handbook-13-1
+    title: "Enterprise AI Governance Handbook, Section 13.1: Sources of AI Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch13-ai-risk-and-impact-assessment.qmd"
+  - id: flow-handbook-19-1
+    title: "Enterprise AI Governance Handbook, Section 19.1: Agents as Enterprise Actors"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: flow-handbook-19-2
+    title: "Enterprise AI Governance Handbook, Section 19.2: Agent Registry and Identity"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: flow-handbook-19-4
+    title: "Enterprise AI Governance Handbook, Section 19.4: Interoperability Standards for Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: flow-handbook-19-5
+    title: "Enterprise AI Governance Handbook, Section 19.5: Operating a Population of Agents"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-24"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch19-enterprise-agent-architecture.qmd"
+  - id: flow-assumptions
+    title: "Flows that nobody had ordered: illustrative assumptions (cases/flows-built-by-employees/assumptions.yaml)"
+    publisher: "DocForge enterprise AI governance examples"
+    date: "2026-12-24"
