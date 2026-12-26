@@ -6,6 +6,7 @@
 # The software-level diagrams (class, component, module dependencies, state machine, entity
 # relationship) belong to one system, not to the enterprise: the software architecture
 # examples (cesarcastrocuba/docforge-software-architecture) cover them.
+# The concepts icon pack arrived with DiagramForge 0.9.0; no case of this repository uses it.
 pending:
   diagram_types:
     - c4-component
@@ -23,4 +24,4 @@ pending:
     - value-stream
     - infra-model
   styles: [outline, cloud]
-  icon_packs: [aws, azure, gcp, k8s]
+  icon_packs: [aws, azure, gcp, k8s, concepts]
