@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 754.0 206.0" width="754.0pt" height="206.0pt" role="img">
+<title>Diagram</title>
+<desc>Five moments in 2026. July: pilot in twelve stores, six of them drawn by lot. August: extended by three weeks because answers in rare languages were wrong. 31 August: first step of 28 stores. October: step 4, a ranking breaks the agreement. 9 November: all 180 stores.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="20.0" y1="103.0" x2="734.0" y2="103.0" stroke="#475467" stroke-width="1"/>
+<polygon points="734.0,103.0 726.0,107.0 726.0,99.0" fill="#475467"/>
+<line x1="85.0" y1="73.0" x2="85.0" y2="94.0" stroke="#0F766E" stroke-width="1"/>
+<line x1="231.0" y1="133.0" x2="231.0" y2="112.0" stroke="#B54708" stroke-width="1"/>
+<line x1="377.0" y1="73.0" x2="377.0" y2="94.0" stroke="#5925DC" stroke-width="1"/>
+<line x1="523.0" y1="133.0" x2="523.0" y2="112.0" stroke="#067647" stroke-width="1"/>
+<line x1="669.0" y1="73.0" x2="669.0" y2="94.0" stroke="#C11574" stroke-width="1"/>
+<rect x="20.0" y="20.0" width="130.0" height="53.0" rx="6" ry="6" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="85.0" y="39.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">July</text>
+<text x="85.0" y="50.5" font-size="9.0" text-anchor="middle" fill="#475467">Pilot in 12 stores, six</text>
+<text x="85.0" y="61.8" font-size="9.0" text-anchor="middle" fill="#475467">drawn by lot</text>
+<ellipse cx="85.0" cy="103.0" rx="9.0" ry="9.0" fill="#0F766E" stroke="#0F766E" stroke-width="1"/>
+<text x="85.0" y="106.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+<rect x="166.0" y="133.0" width="130.0" height="53.0" rx="6" ry="6" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="231.0" y="152.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">August</text>
+<text x="231.0" y="163.5" font-size="9.0" text-anchor="middle" fill="#475467">Three more weeks: rare</text>
+<text x="231.0" y="174.8" font-size="9.0" text-anchor="middle" fill="#475467">languages were wrong</text>
+<ellipse cx="231.0" cy="103.0" rx="9.0" ry="9.0" fill="#B54708" stroke="#B54708" stroke-width="1"/>
+<text x="231.0" y="106.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+<rect x="312.0" y="20.0" width="130.0" height="53.0" rx="6" ry="6" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="377.0" y="44.6" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">31 August</text>
+<text x="377.0" y="56.1" font-size="9.0" text-anchor="middle" fill="#475467">First 28 stores</text>
+<ellipse cx="377.0" cy="103.0" rx="9.0" ry="9.0" fill="#5925DC" stroke="#5925DC" stroke-width="1"/>
+<text x="377.0" y="106.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+<rect x="458.0" y="133.0" width="130.0" height="53.0" rx="6" ry="6" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="523.0" y="152.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">October</text>
+<text x="523.0" y="163.5" font-size="9.0" text-anchor="middle" fill="#475467">Step 4: a ranking breaks</text>
+<text x="523.0" y="174.8" font-size="9.0" text-anchor="middle" fill="#475467">the agreement</text>
+<ellipse cx="523.0" cy="103.0" rx="9.0" ry="9.0" fill="#067647" stroke="#067647" stroke-width="1"/>
+<text x="523.0" y="106.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="604.0" y="20.0" width="130.0" height="53.0" rx="6" ry="6" fill="#FDF2FA" stroke="#C11574" stroke-width="1.5"/>
+<text x="669.0" y="44.6" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">9 November</text>
+<text x="669.0" y="56.1" font-size="9.0" text-anchor="middle" fill="#475467">All 180 stores</text>
+<ellipse cx="669.0" cy="103.0" rx="9.0" ry="9.0" fill="#C11574" stroke="#C11574" stroke-width="1"/>
+<text x="669.0" y="106.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646.0 133.0" width="646.0pt" height="133.0pt" role="img">
+<title>Diagram</title>
+<desc>Three directions side by side. A, tools for everyone: popular and quick, with no link to the three goals. B, automate the back office: solid savings in capabilities that are parity and mostly in purchased suites. C, three capabilities in depth, chosen: a direct link to the goals that requires saying no to most functions.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="190.0" height="40.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="115.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">A. Tools for everyone</text>
+<rect x="20.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#0F766E" stroke-width="1"/>
+<text x="115.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Licences and training for all office</text>
+<text x="115.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">staff. Popular and quick; no link to</text>
+<text x="115.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">the three goals.</text>
+<rect x="228.0" y="20.0" width="190.0" height="40.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="323.0" y="44.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">B. Automate the back office</text>
+<rect x="228.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#B54708" stroke-width="1"/>
+<text x="323.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Finance, HR and purchasing first.</text>
+<text x="323.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">Solid savings; parity capabilities,</text>
+<text x="323.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">mostly in purchased suites.</text>
+<rect x="436.0" y="20.0" width="190.0" height="40.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="531.0" y="37.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">C. Three capabilities in</text>
+<text x="531.0" y="51.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1A202C">depth (chosen)</text>
+<rect x="436.0" y="60.0" width="190.0" height="53.0" fill="#FFFFFF" stroke="#5925DC" stroke-width="1"/>
+<text x="531.0" y="78.6" font-size="9.0" text-anchor="middle" fill="#1A202C">Order service, forecasting, product</text>
+<text x="531.0" y="89.9" font-size="9.0" text-anchor="middle" fill="#1A202C">content. Direct link to the goals;</text>
+<text x="531.0" y="101.1" font-size="9.0" text-anchor="middle" fill="#1A202C">no to most functions.</text>
+</g>
+</svg>

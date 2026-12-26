@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954.0 328.0" width="954.0pt" height="328.0pt" role="img">
+<title>Diagram</title>
+<desc>The applicant reads the notice and applies. The system converts the file to visible text and checks whether it is readable. If it is readable, it proposes a group with a reason. If not, the file goes to the recruiter without a group. The recruiter reads the file and decides. The applicant receives an answer with the reason and a name, and may ask for a second reading by another recruiter.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#444444" stroke-width="1"/>
+<line x1="110.0" y1="20.0" x2="110.0" y2="116.0" stroke="#444444" stroke-width="1"/>
+<rect x="20.0" y="116.0" width="914.0" height="96.0" fill="#FFFFFF" stroke="#444444" stroke-width="1"/>
+<line x1="110.0" y1="116.0" x2="110.0" y2="212.0" stroke="#444444" stroke-width="1"/>
+<rect x="20.0" y="212.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#444444" stroke-width="1"/>
+<line x1="110.0" y1="212.0" x2="110.0" y2="308.0" stroke="#444444" stroke-width="1"/>
+<polyline points="242.0,68.0 182.0,68.0 182.0,132.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="182.0,132.0 178.0,124.0 186.0,124.0" fill="#707070"/>
+<line x1="227.0" y1="164.0" x2="282.0" y2="164.0" stroke="#707070" stroke-width="1"/>
+<polygon points="282.0,164.0 274.0,168.0 274.0,160.0" fill="#707070"/>
+<polyline points="162.0,181.8 182.0,181.8 182.0,232.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="182.0,232.0 178.0,224.0 186.0,224.0" fill="#707070"/>
+<line x1="242.0" y1="260.0" x2="442.0" y2="260.0" stroke="#707070" stroke-width="1"/>
+<polygon points="442.0,260.0 434.0,264.0 434.0,256.0" fill="#707070"/>
+<polyline points="402.0,164.0 502.0,164.0 502.0,232.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="502.0,232.0 498.0,224.0 506.0,224.0" fill="#707070"/>
+<polyline points="562.0,260.0 662.0,260.0 662.0,96.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="662.0,96.0 666.0,104.0 658.0,104.0" fill="#707070"/>
+<polyline points="722.0,68.0 822.0,68.0 822.0,232.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="822.0,232.0 818.0,224.0 826.0,224.0" fill="#707070"/>
+<rect x="122.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="182.0" y="65.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Reads notice,</text>
+<text x="182.0" y="78.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">applies</text>
+<polygon points="182.0,132.0 227.0,164.0 182.0,196.0 137.0,164.0" fill="#FFFFFF" stroke="#1168BD" stroke-width="1.5"/>
+<text x="182.0" y="167.4" font-size="9.0" text-anchor="middle" fill="#1168BD">Readable?</text>
+<rect x="282.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="342.0" y="167.8" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Group and reason</text>
+<rect x="122.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="182.0" y="263.8" font-size="10.0" text-anchor="middle" fill="#FFFFFF">File without group</text>
+<rect x="442.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="502.0" y="263.8" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Reads and decides</text>
+<rect x="602.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="662.0" y="71.8" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Answer with reason</text>
+<rect x="762.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="822.0" y="263.8" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Second reading</text>
+<rect x="237.0" y="149.0" width="17.2" height="12.0" fill="#FFFFFF"/>
+<text x="245.6" y="158.0" font-size="8.0" text-anchor="middle" fill="#444444">yes</text>
+<rect x="172.0" y="184.8" width="12.8" height="12.0" fill="#FFFFFF"/>
+<text x="178.4" y="193.8" font-size="8.0" text-anchor="middle" fill="#444444">no</text>
+<rect x="798.0" y="144.0" width="48.0" height="12.0" fill="#FFFFFF"/>
+<text x="822.0" y="153.0" font-size="8.0" text-anchor="middle" fill="#444444">on request</text>
+<rect x="22.0" y="61.4" width="48.6" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="71.4" font-size="9.0" text-anchor="start" fill="#444444">Applicant</text>
+<rect x="22.0" y="157.4" width="33.7" height="13.2" fill="#FFFFFF"/>
+<text x="24.0" y="167.4" font-size="9.0" text-anchor="start" fill="#444444">System</text>
+<rect x="22.0" y="253.4" width="48.6" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="263.4" font-size="9.0" text-anchor="start" fill="#444444">Recruiter</text>
+</g>
+</svg>

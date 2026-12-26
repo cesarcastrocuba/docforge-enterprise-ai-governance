@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 742.0 130.0" width="742.0pt" height="130.0pt" role="img">
+<title>Diagram</title>
+<desc>Four steps. The principle is that people decide about people. The guardrail is no automated decision on employment. The present control is that the ranking function is off; before any return, the score must be hidden until the recruiter opens the file. The check each quarter is that the function is still off, and after a return a sample of files.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="170.0" y1="72.0" x2="204.0" y2="72.0" stroke="#475467" stroke-width="1"/>
+<polygon points="204.0,72.0 196.0,76.0 196.0,68.0" fill="#475467"/>
+<line x1="354.0" y1="72.0" x2="388.0" y2="72.0" stroke="#475467" stroke-width="1"/>
+<polygon points="388.0,72.0 380.0,76.0 380.0,68.0" fill="#475467"/>
+<line x1="538.0" y1="72.0" x2="572.0" y2="72.0" stroke="#475467" stroke-width="1"/>
+<polygon points="572.0,72.0 564.0,76.0 564.0,68.0" fill="#475467"/>
+<rect x="20.0" y="34.0" width="150.0" height="76.0" rx="6" ry="6" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="95.0" y="70.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Principle</text>
+<text x="95.0" y="81.6" font-size="9.0" text-anchor="middle" fill="#475467">People decide about people</text>
+<ellipse cx="34.0" cy="34.0" rx="12.0" ry="12.0" fill="#0F766E" stroke="#0F766E" stroke-width="1"/>
+<text x="34.0" y="37.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+<rect x="204.0" y="34.0" width="150.0" height="76.0" rx="6" ry="6" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="279.0" y="64.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Guardrail</text>
+<text x="279.0" y="76.0" font-size="9.0" text-anchor="middle" fill="#475467">No automated decision on</text>
+<text x="279.0" y="87.2" font-size="9.0" text-anchor="middle" fill="#475467">employment</text>
+<ellipse cx="218.0" cy="34.0" rx="12.0" ry="12.0" fill="#B54708" stroke="#B54708" stroke-width="1"/>
+<text x="218.0" y="37.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+<rect x="388.0" y="34.0" width="150.0" height="76.0" rx="6" ry="6" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="463.0" y="58.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Control</text>
+<text x="463.0" y="70.4" font-size="9.0" text-anchor="middle" fill="#475467">Ranking function off. Before</text>
+<text x="463.0" y="81.6" font-size="9.0" text-anchor="middle" fill="#475467">any return: score hidden</text>
+<text x="463.0" y="92.9" font-size="9.0" text-anchor="middle" fill="#475467">until the file is open</text>
+<ellipse cx="402.0" cy="34.0" rx="12.0" ry="12.0" fill="#5925DC" stroke="#5925DC" stroke-width="1"/>
+<text x="402.0" y="37.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+<rect x="572.0" y="34.0" width="150.0" height="76.0" rx="6" ry="6" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="647.0" y="58.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Check</text>
+<text x="647.0" y="70.4" font-size="9.0" text-anchor="middle" fill="#475467">Each quarter: still off.</text>
+<text x="647.0" y="81.6" font-size="9.0" text-anchor="middle" fill="#475467">After a return: sample of</text>
+<text x="647.0" y="92.9" font-size="9.0" text-anchor="middle" fill="#475467">files</text>
+<ellipse cx="586.0" cy="34.0" rx="12.0" ry="12.0" fill="#067647" stroke="#067647" stroke-width="1"/>
+<text x="586.0" y="37.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500.0 237.0" width="500.0pt" height="237.0pt" role="img">
+<title>Diagram</title>
+<desc>Four levels of authority from top to base. Level 5, acts alone: no decision. Level 4, acts within limits: three decisions, change or cancel until packing, start a return, refund up to 20 euros once the conditions are met. Level 3, acts after approval: two decisions, replacement and refund for damaged or missing items. Levels 1 and 2, informs or recommends: seventeen decisions.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="150.0" y="20.0" width="200.0" height="42.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="250.0" y="39.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Level 5: none</text>
+<text x="250.0" y="50.6" font-size="9.0" text-anchor="middle" fill="#475467">Acts alone</text>
+<rect x="106.7" y="68.0" width="286.7" height="53.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="250.0" y="87.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Level 4: three decisions</text>
+<text x="250.0" y="98.5" font-size="9.0" text-anchor="middle" fill="#475467">Acts within limits: change or cancel, start a return,</text>
+<text x="250.0" y="109.8" font-size="9.0" text-anchor="middle" fill="#475467">small refund</text>
+<rect x="63.3" y="127.0" width="373.3" height="42.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="250.0" y="146.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Level 3: two decisions</text>
+<text x="250.0" y="157.6" font-size="9.0" text-anchor="middle" fill="#475467">Acts after approval: damaged item, missing item</text>
+<rect x="20.0" y="175.0" width="460.0" height="42.0" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="250.0" y="194.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Levels 1 and 2: seventeen decisions</text>
+<text x="250.0" y="205.6" font-size="9.0" text-anchor="middle" fill="#475467">Informs or recommends</text>
+</g>
+</svg>

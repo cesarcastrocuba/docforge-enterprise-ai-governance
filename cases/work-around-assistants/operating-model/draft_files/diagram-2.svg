@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 487.6 366.5" width="487.6pt" height="366.5pt" role="img">
+<title>Diagram</title>
+<desc>Five steps in a cycle: look at unusual cases every day, read a sample of 200 cases a week, find the pattern behind errors, change a rule, text or message with its owner, and test the change on past cases before it goes live.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="283.5" y1="75.4" x2="347.9" y2="122.1" stroke="#0F766E" stroke-width="1"/>
+<polygon points="347.9,122.1 339.1,120.7 343.8,114.2" fill="#0F766E"/>
+<line x1="377.7" y1="181.3" x2="342.5" y2="289.7" stroke="#B54708" stroke-width="1"/>
+<polygon points="342.5,289.7 341.2,280.9 348.8,283.3" fill="#B54708"/>
+<line x1="248.7" y1="320.0" x2="238.9" y2="320.0" stroke="#5925DC" stroke-width="1"/>
+<polygon points="238.9,320.0 246.9,316.0 246.9,324.0" fill="#5925DC"/>
+<line x1="145.1" y1="289.7" x2="109.8" y2="181.3" stroke="#067647" stroke-width="1"/>
+<polygon points="109.8,181.3 116.1,187.7 108.5,190.1" fill="#067647"/>
+<line x1="139.7" y1="122.1" x2="204.1" y2="75.4" stroke="#C11574" stroke-width="1"/>
+<polygon points="204.1,75.4 200.0,83.3 195.3,76.8" fill="#C11574"/>
+<rect x="163.8" y="20.0" width="160.0" height="53.0" rx="6" ry="6" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="243.8" y="44.6" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Look</text>
+<text x="243.8" y="56.1" font-size="9.0" text-anchor="middle" fill="#475467">Unusual cases, every day</text>
+<rect x="307.6" y="124.5" width="160.0" height="53.0" rx="6" ry="6" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="387.6" y="149.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Read</text>
+<text x="387.6" y="160.6" font-size="9.0" text-anchor="middle" fill="#475467">A sample of 200 cases a week</text>
+<rect x="252.7" y="293.5" width="160.0" height="53.0" rx="6" ry="6" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="332.7" y="318.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Find</text>
+<text x="332.7" y="329.6" font-size="9.0" text-anchor="middle" fill="#475467">The pattern behind the errors</text>
+<rect x="74.9" y="293.5" width="160.0" height="53.0" rx="6" ry="6" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="154.9" y="312.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Change</text>
+<text x="154.9" y="324.0" font-size="9.0" text-anchor="middle" fill="#475467">Rule, text or message, with</text>
+<text x="154.9" y="335.3" font-size="9.0" text-anchor="middle" fill="#475467">its owner</text>
+<rect x="20.0" y="124.5" width="160.0" height="53.0" rx="6" ry="6" fill="#FDF2FA" stroke="#C11574" stroke-width="1.5"/>
+<text x="100.0" y="149.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Test</text>
+<text x="100.0" y="160.6" font-size="9.0" text-anchor="middle" fill="#475467">On past cases, before release</text>
+</g>
+</svg>
