@@ -1,9 +1,14 @@
 # Shared library records (HandbookForge HF-DEC-022): which entries of resources/sources.yaml are
 # the same work as a record in handbooks-hub/library. `handbookforge library lock` copies those
 # records into library.lock.json; `library check` fails when a mapped key leaves the hub, and
-# `library status` lists the entries to review when a record changes. Pilot: inventory-and-strategy.
+# `library status` lists the entries to review when a record changes. Cases map the external sources that a hub record describes.
 hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
 book: AIG
 sources:
   inv-ai-act: eu-regulation-2024-1689
   inv-oecd: oecd-2024-recommendation-council-artificial
+  scr-ai-act: eu-regulation-2024-1689
+  scr-omnibus: eu-regulation-2026-1744
+  scr-schufa: cjeu-2023-case-c-634
+  sta-gdpr: eu-regulation-2016-679
+  flow-owasp: owasp-foundation-2026-citizen-development-top
