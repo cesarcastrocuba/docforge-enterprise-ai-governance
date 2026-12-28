@@ -1,0 +1,31 @@
+{
+  "commit": "33b8eaa5af6f056836b5e9a14171e901f3ba009e",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {},
+  "schema_version": "1.0",
+  "sources": {
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "year": 2026
+    },
+    "oecd-2024-recommendation-council-artificial": {
+      "aliases": [
+        "OECD"
+      ],
+      "citation": "OECD. *Recommendation of the Council on Artificial Intelligence* (OECD AI Principles). 2019, updated 2024.",
+      "kind": "guideline",
+      "label": "OECD AI Principles",
+      "title": "Recommendation of the Council on Artificial Intelligence",
+      "year": 2024
+    }
+  },
+  "terms": {}
+}
