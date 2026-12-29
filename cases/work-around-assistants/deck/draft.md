@@ -1,6 +1,6 @@
 ---
 title: "Two assistants work because the work around them changed"
-subtitle: "Order service and 180 stores, end of 2026"
+subtitle: "Order service and 180 own stores, end of 2026"
 author: "Head of customer operations and head of store operations"
 doc_type: "presentation"
 language: "en"
@@ -13,10 +13,10 @@ variants: [full, condensed]
 <!-- layout: title -->
 Kicker: Executive committee · 11 December 2026
 # Two assistants work because the work around them changed
-Order service and 180 stores, end of 2026
+Order service and 180 own stores, end of 2026
 
 Note:
-You have seen the quality figures of both assistants. Today is about the people who work with them: about 230 service agents and 7,200 employees in the stores. What changed, what it cost, one mistake of ours that broke an agreement, and three decisions.
+You have seen the quality figures of both assistants. Today is about the people who work with them: about 230 service agents and the staff of our 180 own stores, most of our 7,200 employees. What changed, what it cost, one mistake of ours that broke an agreement, and three decisions.
 
 ---
 
@@ -76,20 +76,20 @@ A good answer at nine in the evening
 ---
 
 <!-- layout: content -->
-Kicker: From twelve pilot stores to 180
+Kicker: From twelve pilot stores to the 180 own stores
 # Six steps, and each one could have been refused
 
 ```diagram
 type: timeline
 id: fig-deck-steps
 title: "Introduction in the stores"
-alt: "Five moments in 2026. July: pilot in twelve stores, six of them drawn by lot. August: extended by three weeks because answers in rare languages were wrong. 31 August: first step of 28 stores. October: step 4, a ranking breaks the agreement. 9 November: all 180 stores."
+alt: "Five moments in 2026. July: pilot in twelve stores, six of them drawn by lot. August: extended by three weeks because answers in rare languages were wrong. 31 August: first step of 28 stores. October: step 4, a ranking breaks the agreement. 9 November: all 180 own stores."
 items:
   - {label: "July", text: "Pilot in 12 stores, six drawn by lot"}
   - {label: "August", text: "Three more weeks: rare languages were wrong"}
   - {label: "31 August", text: "First 28 stores"}
   - {label: "October", text: "Step 4: a ranking breaks the agreement"}
-  - {label: "9 November", text: "All 180 stores"}
+  - {label: "9 November", text: "All 180 own stores"}
 ```
 
 Source: [@crew-handbook-8-6]
@@ -177,7 +177,7 @@ Hours, not tokens
 ---
 
 <!-- layout: content -->
-Kicker: Store assistant with all 180 stores
+Kicker: Store assistant in all 180 own stores
 # People are the largest cost, and technology is the smallest
 
 ```diagram

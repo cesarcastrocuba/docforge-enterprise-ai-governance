@@ -40,7 +40,7 @@ document_control:
 
 In June, internal audit asked which AI systems Quillmere uses. The answer had 12 entries. Discovery found 47: 19 built or commissioned by us, 19 embedded in products we had bought, and 9 tools that employees used without approval [@inv-handbook-1-6]. We were not short of AI. We were short of a reason for each use, and of anybody who answered for it: 5 of the 12 systems had a named business owner.
 
-The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products, and the ranking became the 47th.
+The scoping also corrected itself. After six weeks, the first register listed products and had 46 entries. Our human resources suite appeared in it as "text assistance for job adverts", minimal risk. On 8 August a recruiter mentioned that applicants now arrived with a score. The supplier had activated a ranking feature in a regular release, and it had already ordered the applications for two vacancies [@inv-handbook-1-6]. The register now counts **uses**, not products; rebuilt this way it held 47, the ranking among them.
 
 @fig-vision-discovery gives the position on 5 September, after the register had been rebuilt.
 
@@ -81,7 +81,7 @@ This vision adds no goal of its own. It serves the three goals of the business s
 | Business goal | What holds it back | Where AI can help |
 | :--- | :--- | :--- |
 | Double online sales | Customers leave when an order is uncertain; launches wait for product texts | Order service; product content |
-| Promise 80% of online orders from one stock view | Stock is in the wrong place, although it exists | Forecasting and replenishment |
+| Keep the 80% promise from one stock view as the acquired stores join | Stock is in the wrong place, although it exists | Forecasting and replenishment |
 | Cut IT cost per order by 20% | The same question is answered by hand, and the same assistant is requested twice | Order service; shared foundations |
 
 : From the business goals to three capabilities {#tbl-vision-goals}
@@ -112,7 +112,7 @@ Two concerns changed the text. The finance director asked when a pilot ends, so 
 - Registering a minimal-risk use takes less than 15 minutes, or people will stop registering [@inv-handbook-1-6].
 - Customers in the European Union: the AI Act and the General Data Protection Regulation apply to every customer-facing use.
 - The four shared platforms (developer, data, integration and store edge) are used as they are; AI adds no fifth copy of customer or order data.
-- Teams that integrate the acquired stores carry no AI work before spring.
+- Teams that integrate the acquired stores carry no AI work before the last store wave in September 2026.
 
 # Principles That Apply {#sec-principles_that_apply}
 
@@ -159,7 +159,7 @@ Ambition is set per capability, because the same company can be ready in one pla
 | Capability | Ambition | What stays ours if a rival buys the same model | Sourcing |
 | :--- | :--- | :--- | :--- |
 | Customer order service | Redesign | Live stock and the right to change an order, not the conversation | Build on bought models |
-| Forecasting and replenishment | Redesign | Eight years of sales, substitutions and local events in 180 stores | Own model on rented infrastructure |
+| Forecasting and replenishment | Redesign | Eight years of sales, substitutions and local events in the 180 own stores, and the 40 acquired ones since 2024 | Own model on rented infrastructure |
 | Product content | Assist, in the first year | Nothing: any rival can generate texts, so this is an efficiency use | Buy a standard tool |
 
 : Ambition, advantage and sourcing per capability {#tbl-vision-ambition}
@@ -212,7 +212,7 @@ The last one limits caution and matters as much as the others.
 
 | Not now | Why | What would change our mind | Who watches |
 | :--- | :--- | :--- | :--- |
-| Shopping assistant that recommends products | Recommendations need live stock and a way to measure them | One stock view covers 80% of online orders, **and** an evaluation method for recommendations exists | Marketing director, twice a year |
+| Shopping assistant that recommends products | Recommendations need live stock and a way to measure them | One stock view covers 95% of online orders, including the 40 acquired stores, **and** an evaluation method for recommendations exists | Marketing director, twice a year |
 | Robots in stores | No link to the three goals | A new business strategy | Store operations director |
 | AI in finance beyond the suite's own features | Parity capability | The supplier's features prove insufficient at the yearly check | Finance director |
 
@@ -243,7 +243,7 @@ The first three are results for customers and stores. The last two only show whe
 | The foundations become a platform programme without customers | Every foundation is delivered with a named focus use; foundations stay at 25% of the money |
 | Teams rate their own abilities too kindly and the plan rests on it | Evidence review of the AI capabilities before the foundation budget is fixed |
 | The approved uses drift from their registration | Release is complete only when the register entry matches the deployed configuration |
-| The strategy ages faster than its three years | Yearly review with the business strategy; the option paper on *reinvent* forces the question |
+| The strategy ages faster than the business strategy, which ends in 2026 while AI targets run to 2027 | Yearly review, and a full review with the successor business strategy; the option paper on *reinvent* forces the question |
 
 : Risks of the vision {#tbl-vision-risks}
 
@@ -254,7 +254,7 @@ The AI budget is 3.0 million euros a year and comes from the existing change bud
 | Step | When | What changes | Ready when |
 | :--- | :--- | :--- | :--- |
 | 1 Order service first | October 2025 to March 2026 | Policies on returns, delivery and refunds get owners; order assistant and agent copilot use the first gateway and the evaluation service | Order status and delivery questions are answered in production with a hand-over to a person |
-| 2 Forecasting follows | April to December 2026 | Fresh-food forecast feeds order proposals; planners handle exceptions | Forecast error at target in the pilot stores |
+| 2 Forecasting follows | January 2026 to January 2027 | Fresh-food forecast runs beside the planners; after the last store wave, it orders in 12 pilot stores from October | Forecast error at target in the pilot stores |
 | 3 Content and options | Clothing first, in spring 2026; other categories from autumn | Product texts for categories whose data is good enough; first option paper on *reinvent* | Hours per launch at target in two categories |
 
 : Transition steps {#tbl-vision-steps}

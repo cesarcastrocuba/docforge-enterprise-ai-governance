@@ -5,5 +5,5 @@ P-03,Applicants whose file the system reads badly,subject,"6% in our test, about
 P-04,Applicants with a disability,subject,"Not known; we do not ask",yes,"Accessible form, telephone, representative for employees with disabilities"
 P-05,Recruiters,user,14,no,"Change a group with one click; monthly meeting; works council"
 P-06,People who do not apply online,excluded,"Not known",yes,"Application in the store on paper or by telephone; read without the system"
-P-07,Store managers and their teams,indirect,"180 stores and the logistics sites",no,"Feedback on each appointment to the recruiting team"
+P-07,Store managers and their teams,indirect,"220 stores and the logistics sites",no,"Feedback on each appointment to the recruiting team"
 P-08,The labour market in our regions,society,"Many employers use the same suite",no,"None directly; our results go to the supplier each quarter"

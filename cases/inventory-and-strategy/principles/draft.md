@@ -56,7 +56,7 @@ A red line is a use that we will not pursue, whatever its value. There is no exc
 | RL-1 | Manipulate people, or exploit age, disability or a difficult situation, to change what they do | Law: Article 5(1)(a) and (b) [@inv-ai-act] | First question of the intake page |
 | RL-2 | Build face databases by scraping images from the internet or cameras without a target, or sort people by sensitive traits from biometric data | Law: Article 5(1)(e) and (g) [@inv-ai-act] | Intake page; supplier questionnaire |
 | RL-3 | Set prices by person | Our choice; our data policy already said so [@inv-handbook-2-5] | Price engine accepts no customer attribute |
-| RL-4 | Analyse emotions in calls or in stores | Our choice; the law prohibits it for employees at work, medical and safety reasons apart, and not for customers [@inv-ai-act] | Supplier release notes, each quarter |
+| RL-4 | Analyse emotions in calls or in stores | Our choice; the law prohibits it at work and in education, medical and safety reasons apart. For customers it is not prohibited, but high-risk (Annex III, point 1(c)) and subject to notice (Article 50(3)) [@inv-ai-act] | Supplier release notes, each quarter |
 
 : Red lines {#tbl-red-lines}
 
@@ -135,7 +135,7 @@ From October to February the board and the portfolio meetings logged 24 decision
 | AIP-04 Purpose | 6 | Two uses lost a data source; one tool moved to the approved route |
 | AIP-06 Measured | 5 | Two launch dates moved; one pilot ended |
 | AIP-01 People decide | 2 | Automatic refusal of applicants rejected; ranking feature stays off |
-| AIP-02 People know | 2 | Notice text rewritten; hand-over added in the app |
+| AIP-02 Customers know | 2 | Notice text rewritten; hand-over added in the app |
 | AIP-05 Our test | 0 | No control behind it until January |
 | AIP-07 Smallest model | 0 | No content until this version |
 

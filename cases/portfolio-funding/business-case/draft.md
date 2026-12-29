@@ -250,7 +250,7 @@ The finance partner had advised against this release. The sponsor of the project
 
 On 16 March, two weeks after the launch, the assistant was found quoting the return period of the acquired business to 214 customers. The longer period was honoured [@prt-assumptions]. Whether six weeks with a fifth of the customers would have shown the error, nobody can say. They would have shown it to fewer people.
 
-Six months after the full release, the assistant resolved **34%** of order contacts, or 204,000 a year at that rate. The build stayed within 450,000 euros. Repeated contacts stayed at their earlier level [@prt-handbook-4-6].
+Six months after the full release, the assistant resolved **34%** of order contacts, or 204,000 a year at that rate. The build stayed within 450,000 euros. Repeated contacts stayed at their earlier level [@prt-handbook-4-6]. Customers are told at the start of each conversation that they are dealing with an AI system (AI Act, Article 50, applicable since 2 August 2026).
 
 | Per year | Expected | Calculated | In the accounts |
 | :--- | ---: | ---: | ---: |

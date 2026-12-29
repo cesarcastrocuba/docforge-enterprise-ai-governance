@@ -154,7 +154,7 @@ We replayed May with the two new thresholds. The first one, 10% above the starti
 
 ## Where we got lucky {#sec-got_lucky}
 
-- The pilot had 24 stores. In all 180, the same share of stores and the same three weeks would have cost about 390,000 euros [@sta-assumptions].
+- The pilot had 24 stores. In all 220, the same share of stores and the same three weeks would have cost about 480,000 euros [@sta-assumptions].
 - One of the stores has a manager who keeps notes.
 - The goods were fish and salads. The same pattern in long-life goods would have filled warehouses for months before anybody noticed.
 

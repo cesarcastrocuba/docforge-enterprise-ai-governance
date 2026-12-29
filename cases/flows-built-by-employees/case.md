@@ -15,9 +15,9 @@ AI Governance Handbook* named in brackets; figures marked *(assumed)* are illust
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 180 stores. In 2026 it introduced an office suite whose tools let every
-employee draw a flow or describe an agent, without code. Nobody had planned for what came next, because
-nothing had been bought for it.
+Quillmere Retail Group runs 220 stores, 40 of them from an acquired chain. In 2026 it introduced an
+office suite whose tools let every employee draw a flow or describe an agent, without code. Nobody
+had planned for what came next, because nothing had been bought for it.
 
 ## 2. Business context and drivers
 

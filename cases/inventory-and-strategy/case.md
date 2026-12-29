@@ -15,15 +15,16 @@ named in brackets; figures marked *(assumed)* are illustrative and listed in
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group is the omnichannel retailer of the companion cases: about 180 stores, a
-web shop, an app and a contact centre, about 150 applications and customers in the European
-Union. It runs an information security management system on ISO/IEC 27001. In June 2025 it had no
-AI policy, no AI budget line and nobody whose job was AI governance *(handbook 1.6; date
-assumed)*.
+Quillmere Retail Group is the omnichannel retailer of the companion cases: about 220 stores (180 own
+and 40 from an acquired chain), about 7,200 employees, a web shop, an app and a contact centre,
+about 150 applications and customers in the European Union. It runs an information security
+management system on ISO/IEC 27001. In June 2025 it had no AI policy, no AI budget line and nobody
+whose job was AI governance *(handbook 1.6; date assumed)*.
 
-Its business strategy covers three years and has three goals: double online sales, promise 80% of
-online orders from one stock view, and cut IT cost per order by 20% *(handbook 2.6)*. An
-acquisition is absorbing management attention *(handbook 2.6)*.
+Its business strategy runs from 2024 to 2026 and has three goals: double online sales, promise 80%
+of online orders from one stock view, and cut IT cost per order by 20% *(handbook 2.6)*. An
+acquisition is absorbing management attention *(handbook 2.6)*. The AI strategy runs to 2027 and is
+reviewed with the successor of the business strategy *(assumed)*.
 
 ## 2. Business context and drivers
 
@@ -140,8 +141,8 @@ split of the foundation budget are illustrative; `assumptions.yaml` lists them.
   for two vacancies. The unit of registration became the use *(handbook 1.6)*.
 - **Level 3 was a file.** In August 2026 evaluation was reported at level 3, because every elevated
   use had a test set. One of those sets held 120 questions that a developer had invented in two
-  afternoons. The level went back to 2, in the same meeting as the progress *(handbook 3.6; date
-  assumed)*.
+  afternoons. The level went back to 2 in late August and was reported in the first-year presentation of
+  September 2026, beside the progress *(handbook 3.6; date assumed)*.
 - **Nobody watched the triggers.** The strategy had made the shopping assistant wait for two
   triggers, and the marketing director who was to watch them left the company. In the second year a
   competitor launched one. Only the review of a hurried project showed that both triggers had been

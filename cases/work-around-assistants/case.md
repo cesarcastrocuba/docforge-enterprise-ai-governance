@@ -1,6 +1,6 @@
 ---
 title: The work around two assistants
-summary: An assistant answers customers and another helps the staff of 180 stores. Neither improves much until the retailer changes approvals, targets, supervision and training around them.
+summary: An assistant answers customers and another helps the staff of its 180 own stores. Neither improves much until the retailer changes approvals, targets, supervision and training around them.
 source:
   title: Enterprise AI Governance Handbook
   url: https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/blob/main/manuscript/chapters/ch08-workforce-skills-and-change.qmd
@@ -20,8 +20,10 @@ to 12 funded uses*. Two of them touch the daily work of many people. The order a
 answered customers since 2 March 2026. The policy search for stores, now called the store assistant,
 is planned for the third quarter.
 
-About 230 agents work in customer service *(handbook 7.6)*. The 180 stores employ about 7,200 people,
-many of them part-time or in the evening *(handbook 8.6)*.
+About 230 agents work in customer service *(handbook 7.6)*. The retailer has about 7,200 employees,
+most of them in its 220 stores, many part-time or in the evening *(handbook 8.6)*. The store
+assistant goes first to the 180 own stores. The 40 acquired stores, on the group's store systems
+only since October 2026, follow after the winter freeze *(assumed)*.
 
 ## 2. Business context and drivers
 
@@ -84,7 +86,7 @@ enterprise architecture examples cover; demand planning; the franchise stores.
 
 1. Redesign the order service from the customer's problem and not from the assistant.
 2. Say for each decision how far the assistant may go, who supervises it and what work remains.
-3. Bring the store assistant to 180 stores in steps that can be stopped.
+3. Bring the store assistant to the 180 own stores in steps that can be stopped.
 4. Report results, cost and mistakes to the executive committee from the view of the people.
 
 ## 9. Constraints

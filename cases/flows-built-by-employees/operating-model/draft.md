@@ -166,6 +166,6 @@ The head of digital workplace owns the model. The need for each flow is confirme
 
 **Open points at approval:**
 
-1. Whether 60 trained builders are enough for 180 stores. Owner: head of digital workplace, by June 2027.
+1. Whether 60 trained builders are enough for 220 stores. Owner: head of digital workplace, by June 2027.
 2. Who pays for the integration team if more than two flows a quarter reach it. Owner: chief financial officer, by 31 March 2027, for the budget year that begins in October.
 3. How flows that employees build at home on private accounts are noticed. Owner: security architect, by March 2027.
