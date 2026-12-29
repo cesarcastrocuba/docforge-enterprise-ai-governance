@@ -36,7 +36,7 @@ assumptions:
     why: "The handbook says that each agent worked within its limits."
     status: proposed
   - id: loss-parts
-    value: "52,000 euros divided into 39,000 for goods and 13,000 for reductions; 11 hours a week per affected store; limit of 100,000 euros for class 3; about 390,000 euros for 180 stores (52,000 times 180 divided by 24)"
+    value: "52,000 euros divided into 39,000 for goods and 13,000 for reductions; 11 hours a week per affected store; limit of 100,000 euros for class 3; about 480,000 euros for 220 stores (52,000 times 220 divided by 24, 476,667 rounded)"
     used_in: [postmortem]
     why: "The handbook gives the total."
     status: proposed

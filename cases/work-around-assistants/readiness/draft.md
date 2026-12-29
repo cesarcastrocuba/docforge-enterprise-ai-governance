@@ -1,6 +1,6 @@
 ---
 title: "Production Readiness Review: Store Assistant"
-subtitle: "From twelve pilot stores to 180, in six steps that can each be refused"
+subtitle: "From twelve pilot stores to the 180 own stores, in six steps that can each be refused"
 doc_type: "readiness"
 service: "Store assistant 1.0: returns, promotions, food safety and cash handling"
 review_date: "2026-08-28"
@@ -47,7 +47,7 @@ Three things are not finished. Forty-five rules that stores asked for are still 
 
 | | |
 | :--- | :--- |
-| **For whom** | About 7,200 employees in 180 stores, many of them part-time or in the evening [@crew-handbook-8-6] |
+| **For whom** | The staff of the 180 own stores, most of the retailer's 7,200 employees, many of them part-time or in the evening [@crew-handbook-8-6]. The 40 acquired stores follow after the winter freeze [@crew-assumptions] |
 | **On what** | About six shared handheld devices per store; no personal account [@crew-handbook-8-6] |
 | **In which languages** | The language of the question; 23 first languages are spoken in the stores [@crew-handbook-8-6] |
 | **From which source** | Operating rules, 1,900 pages, of which four topics are open [@crew-handbook-8-6] |
@@ -110,14 +110,14 @@ OE-05 was discussed longer than its rating suggests. The works council asked for
 type: steps
 id: fig-steps
 title: "Twelve stores, then six steps of 28"
-alt: "Six steps of 28 stores every two weeks: 31 August, 14 September, 28 September, 12 October, 26 October and 9 November 2026. With the twelve pilot stores, they reach 180 stores before the winter peak. Step 3 needs all missing rules."
+alt: "Six steps of 28 stores every two weeks: 31 August, 14 September, 28 September, 12 October, 26 October and 9 November 2026. With the twelve pilot stores, they reach the 180 own stores before the winter peak. Step 3 needs all missing rules."
 items:
   - {label: "31 August", text: "Step 1: 40 stores in total"}
   - {label: "14 September", text: "Step 2: 68. Needs the language sample"}
   - {label: "28 September", text: "Step 3: 96. Needs all 86 rules"}
   - {label: "12 October", text: "Step 4: 124"}
   - {label: "26 October", text: "Step 5: 152"}
-  - {label: "9 November", text: "Step 6: 180, before the peak"}
+  - {label: "9 November", text: "Step 6: 180 own stores, before the peak"}
 ```
 
 Each step mixes regions, sizes and languages, and the stores that still wait serve as comparison [@crew-handbook-8-6]. The next step begins only if all three sentences are true [@crew-handbook-8-6]:

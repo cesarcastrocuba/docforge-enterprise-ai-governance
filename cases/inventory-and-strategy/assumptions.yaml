@@ -11,9 +11,9 @@ assumptions:
     why: "The cases of every repository share one enterprise; its profile is listed in cases/stock-visibility/assumptions.yaml of docforge-enterprise-architecture."
     status: proposed
   - id: calendar
-    value: "Request of the executive committee on 2 June 2025; scope and first register on 11 July 2025; ranking feature found on 8 August 2025; register by use complete on 5 September 2025; strategy approved on 12 September 2025; risk appetite and own red lines agreed by the board of directors on 19 September 2025; AI governance board first meets on 26 September 2025; capability review from 10 November to 12 December 2025; evaluation level corrected in August 2026; first-year report on 25 September 2026"
+    value: "Request of the executive committee on 2 June 2025; scope and first register on 11 July 2025; ranking feature found on 8 August 2025; register by use complete on 5 September 2025; strategy approved on 12 September 2025; risk appetite and own red lines agreed by the board of directors on 19 September 2025; AI governance board first meets on 26 September 2025; capability review from 10 November to 12 December 2025; evaluation level corrected in August 2026; first-year report on 25 September 2026; business strategy 2024 to 2026, as in the stock-visibility case of the enterprise architecture examples; AI strategy targets to December 2027, reviewed with the successor business strategy"
     used_in: [case, arch-vision, principles, capability-map, deck]
-    why: "The handbook gives durations (six weeks, four weeks later, seven weeks, two months after, five weeks, eight months later), not dates. The dates respect them and the AI inventory of June to September 2025 in the enterprise architecture examples."
+    why: "The handbook gives durations (six weeks, four weeks later, seven weeks, two months after, five weeks, eight months later), not dates. The dates respect them and the AI inventory of June to September 2025 in the enterprise architecture examples, with one exception. The review starts two months after approval instead of the handbook's five, so that the correction eight months later falls before the first-year report."
     status: proposed
   - id: principles-wording
     value: "The seven principles' names, statements and implications, except the four the handbook quotes: people decide about people; customers know; data stays within its purpose; we use AI sustainably"
@@ -76,14 +76,14 @@ assumptions:
     why: "The handbook gives the number (from four to one), not which use; its Section 4.3 tells that clothing texts were usable and electronics texts were not."
     status: proposed
   - id: first-year-results
-    value: "Forecast error in fresh food at 17% in the pilot stores and 10 hours per product launch in clothing by September 2026; 34% of order contacts and the 214 customers of March 2026 as in the generative AI case of the enterprise architecture examples"
+    value: "Forecast error in fresh food at 17% while the forecast ran beside the planners from January to September 2026, before the 12-store pilot of October, as in the fresh-food forecast case of the AI systems architecture examples; 10 hours per product launch in clothing by September 2026; 34% of order contacts and the 214 customers of March 2026 as in the generative AI case of the enterprise architecture examples"
     used_in: [deck]
-    why: "The strategy promised these three measures. The first two values are illustrative and stay above target."
+    why: "The strategy promised these three measures. The clothing value is illustrative; both stay above target."
     status: proposed
   - id: vision-details
-    value: "The stakeholders' concerns; no AI work before spring for the teams that integrate the acquired stores"
-    used_in: [arch-vision]
-    why: "The handbook says that twelve interviews were held and that the acquisition absorbs attention, without detail."
+    value: "The stakeholders' concerns; no AI work before the last store wave of September 2026 for the teams that integrate the acquired stores; the shopping assistant's stock trigger of 95% of online orders including the 40 acquired stores; 26 pilots among the 47 uses, 17 built by the retailer and 9 trials of suppliers' features"
+    used_in: [arch-vision, deck]
+    why: "The handbook says that twelve interviews were held and that the acquisition absorbs attention, without detail. The store waves are those of the acquisition case in the enterprise architecture examples (2 March to 7 September 2026). The stock view already promised 84% of online orders by autumn 2025 in the stock-visibility case there, so the trigger asks for more. The split of the pilots is not in the handbook."
     status: proposed
   - id: outside-check
     value: "Internal audit's check of the register with 30 contracts and one week of network records, which found one missing use"

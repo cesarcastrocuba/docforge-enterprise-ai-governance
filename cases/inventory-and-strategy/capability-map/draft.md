@@ -50,7 +50,7 @@ We chose nine uses: both high-risk ones, four elevated and three minimal. For ea
 
 : Levels that an assessor can confirm or reject {#tbl-levels}
 
-The colour key of the map uses the CMMI names for the same five steps. No bonus and no ranking of departments depends on a level.
+The colour key uses the CMMI names (Initial, Managed, Defined, Quantitatively managed, Optimizing). The table above gives the meaning in this map, and its 'Managed' is CMMI level 4. No bonus and no ranking of departments depends on a level.
 
 <!-- standards -->
 
@@ -148,17 +148,17 @@ The average hides this. An enterprise with 1.8 everywhere would have a slow, eve
 
 ## What the map does not say {#sec-limits}
 
-A low level is no reason to invest. Audit and reporting is at 1 and gets a target of 2, because 47 uses do not need the apparatus of a bank. Neither does the map prove that higher is better: from now on it is shown next to the number of waiting uses and the time to first release.
+A low level is no reason to invest. Audit and reporting is at 1 and gets a target of 2, because 48 uses do not need the apparatus of a bank. Neither does the map prove that higher is better: from now on it is shown next to the number of waiting uses and the time to first release.
 
 The architect who led this review also owns the inventory, and entries drawn from a register cannot reveal what the register lacks. The head of internal audit therefore checked it from outside, with 30 contracts and one week of network records. One use was missing, a translation tool in logistics, and is now registered [@inv-assumptions]. The level stands, with that remark.
 
-The sample is small. Nine of 47 uses can miss a weakness that only a tenth would show, and the three minimal uses told us little about monitoring. The yearly review will draw other uses.
+The sample is small. Nine of 48 uses can miss a weakness that only a tenth would show, and the three minimal uses told us little about monitoring. The yearly review will draw other uses.
 
 # Application Mapping {#sec-application_mapping}
 
 The last column of the generated table lists the tools in use today. It shows two gaps that no purchase closes by itself. Evaluation ran on spreadsheets in the uses we reviewed, which is acceptable for one team and useless for release decisions across teams. The evaluation service of the portfolio roadmap is being built this quarter, and none of the nine uses is on it yet. Policy knowledge sits on the intranet, where search returns the most visited document and not the valid one.
 
-We looked for a third gap and did not find it. A tool for the inventory was offered by two suppliers this autumn. The architecture repository does the work for 47 uses, and the capability is at its target.
+We looked for a third gap and did not find it. A tool for the inventory was offered by two suppliers this autumn. The architecture repository does the work for 48 uses, and the capability is at its target.
 
 # Recommendations {#sec-recommendations}
 
@@ -218,7 +218,7 @@ items:
 
 The order assistant and the copilot launch in March, before wave 2. The architecture review of 10 December therefore made an incident definition and a tested switch a condition of their launch, due on 13 February and delivered by their own project. Wave 2 turns that local answer into a route for every use. Until the evaluation service watches the copilot, two experienced agents also read 50 of its suggestions a day.
 
-**An objection on the record.** The data science lead wanted the feature store first. Only forecasting would use it, and forecasting works well enough today, so it stays in wave 3. The written objection is kept with this decision [@inv-handbook-3-4].
+**An objection on the record.** The data science lead wanted the feature store first. Only forecasting would use it, and forecasting is approved and has not yet started, so it can wait for wave 3. The written objection is kept with this decision [@inv-handbook-3-4].
 
 ## What it costs {#sec-cost}
 

@@ -47,7 +47,7 @@ items:
 Source: [@inv-handbook-1-6]
 
 Note:
-The remaining 19 were our own, and the 26 pilots are counted in the strategy. A recruiter found the most serious one for us: a ranking of applicants that a supplier had switched on in a normal release. That is why the register counts uses and not products, and why new contracts require notice before activation.
+The remaining 19 were our own [@inv-handbook-1-6]. The 26 pilots are among the 47: 17 built by us and 9 trials of suppliers' features. A recruiter found the most serious one for us: a ranking of applicants that a supplier had switched on in a normal release. That is why the register counts uses and not products, and why new contracts require notice before activation.
 
 ---
 
@@ -73,7 +73,7 @@ Kicker: The strategy you approved
 Source: [@inv-handbook-2-6]
 
 Note:
-Sixty per cent of the money for the focus, 25 for foundations, 15 for literacy and experiments. The shopping assistant waits for two triggers: one stock view covering 80% of online orders, and an evaluation method for recommendations. The marketing director watches them.
+Sixty per cent of the money for the focus, 25 for foundations, 15 for literacy and experiments. The shopping assistant waits for two triggers: one stock view covering 95% of online orders, including the 40 acquired stores, and an evaluation method for recommendations. The marketing director watches them.
 
 ---
 
@@ -90,13 +90,15 @@ Kicker: Results for customers and stores
 | Measure | Before | Now | Target |
 | :--- | :--- | :--- | :--- |
 | Order contacts solved without staff | 0 | 34% | One third {.highlight} |
-| Forecast error, fresh food | 22% | 17%, pilot stores | 15% |
+| Forecast error, fresh food | 22% | 17%, run beside the planners; 12-store pilot from October | 15% |
 | Hours per product launch | 14 | 10, clothing only | 9 |
 
 Source: [@inv-assumptions]
 
 Note:
-The 34% is six months after launch. It had a price. In March the assistant told 214 customers a return period that no longer applied. We honoured all of them, and the policy it had quoted now has an owner. The forecast figure comes from the pilot stores and the clothing figure from one category, so neither is a result for the company yet.
+The 34% is six months after launch. It had a price. In March the assistant told 214 customers a return period that no longer applied. We honoured all of them, and the policy it had quoted now has an owner. The forecast has run beside the planners since January, and its 12-store pilot starts in October [@inv-assumptions]. The clothing figure comes from one category. Neither is a result for the company yet.
+
+Customers are told at the start of each conversation that they are dealing with an AI system (AI Act, Article 50, applicable since 2 August 2026) [@inv-ai-act]. The assistant's opening notice, required by our principle AIP-02, already did so.
 
 ---
 
@@ -221,7 +223,7 @@ Kicker: What we ask you to decide
 Source: [@inv-assumptions]
 
 Note:
-The expert hours come from the departments, so this is a decision for you and not for the AI budget. The high-risk rules of the AI Act for candidate selection moved from August 2026 to 2 December 2027 with the amendment of July, Regulation (EU) 2026/1744. That gives human resources time, and it is no reason to slow down: data protection and equal treatment law apply today.
+The expert hours come from the departments, so this is a decision for you and not for the AI budget. The high-risk rules of the AI Act for candidate selection moved from August 2026 to 2 December 2027 with the amendment of July, Regulation (EU) 2026/1744. That gives human resources time, and it is no reason to slow down: data protection and equal treatment law apply today. The same amendment changed Article 4: it now asks for measures that support AI literacy, which our basic training covers [@inv-omnibus].
 
 ---
 

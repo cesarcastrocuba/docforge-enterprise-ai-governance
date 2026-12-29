@@ -15,9 +15,10 @@ and listed in `assumptions.yaml`.
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 180 stores. In the second year of its AI programme it has a register, a
-gateway and a governance board, told in the earlier cases. Order proposals for fresh goods have worked
-since the summer of 2026, and an employee confirms each of them.
+Quillmere Retail Group runs 220 stores, 40 of them from an acquired chain. In the second year of its
+AI programme it has a register, a gateway and a governance board, told in the earlier cases. Order
+proposals for fresh goods have worked since the summer of 2026, and an employee confirms each of
+them.
 
 ## 2. Business context and drivers
 
