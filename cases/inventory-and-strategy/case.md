@@ -164,3 +164,4 @@ These cases of other handbooks take up a related subject.
 - *Enterprise architecture cases*: [Governing generative AI in customer service](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/generative-ai/index.html)
 - *Enterprise architecture cases*: [Rationalizing the application and technology estate](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/portfolio-rationalization/index.html)
 - *AI software engineering cases*: [Correct and incomplete](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/site/stance-and-evidence/index.html)
+- *Data governance cases*: [Sixty owners and one policy set](https://cesarcastrocuba.github.io/docforge-data-governance/site/governance-office/index.html)
