@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518.0 222.0" width="518.0pt" height="222.0pt" role="img">
+<title>Diagram</title>
+<desc>Key figures: 12 AI systems known in June, 47 uses found, 28 of them bought or unapproved, 26 pilots running, 2 high-risk uses, and about 20 percent of AI spending on what this vision chooses as the focus.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="150.0" height="84.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="95.0" y="58.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">12</text>
+<text x="95.0" y="73.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Known in June</text>
+<text x="95.0" y="85.4" font-size="9.0" text-anchor="middle" fill="#475467">5 with a business owner</text>
+<rect x="184.0" y="20.0" width="150.0" height="84.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="259.0" y="58.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">47</text>
+<text x="259.0" y="73.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Uses in the register</text>
+<text x="259.0" y="85.4" font-size="9.0" text-anchor="middle" fill="#475467">All with an owner</text>
+<rect x="348.0" y="20.0" width="150.0" height="84.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="423.0" y="58.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">28</text>
+<text x="423.0" y="73.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">We did not build</text>
+<text x="423.0" y="85.4" font-size="9.0" text-anchor="middle" fill="#475467">19 embedded, 9 unapproved</text>
+<rect x="20.0" y="118.0" width="150.0" height="84.0" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="95.0" y="156.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">2</text>
+<text x="95.0" y="171.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">High-risk uses</text>
+<text x="95.0" y="183.4" font-size="9.0" text-anchor="middle" fill="#475467">Both in human resources</text>
+<rect x="184.0" y="118.0" width="150.0" height="84.0" fill="#FDF2FA" stroke="#C11574" stroke-width="1.5"/>
+<text x="259.0" y="156.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">26</text>
+<text x="259.0" y="171.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Pilots running</text>
+<text x="259.0" y="183.4" font-size="9.0" text-anchor="middle" fill="#475467">In every function</text>
+<rect x="348.0" y="118.0" width="150.0" height="84.0" fill="#EFF8FF" stroke="#175CD3" stroke-width="1.5"/>
+<text x="423.0" y="156.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">20%</text>
+<text x="423.0" y="171.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Spent on the focus</text>
+<text x="423.0" y="183.4" font-size="9.0" text-anchor="middle" fill="#475467">Estimate, all AI cost</text>
+</g>
+</svg>

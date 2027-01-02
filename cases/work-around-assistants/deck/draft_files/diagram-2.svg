@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518.0 222.0" width="518.0pt" height="222.0pt" role="img">
+<title>Diagram</title>
+<desc>Key figures: 3,000 hours of training once, 720 hours a month for contact persons, about 600 hours a month saved in stores and regional offices, and about 30 thousand euros a year for the technology.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="150.0" height="84.0" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="95.0" y="58.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">3,000 h</text>
+<text x="95.0" y="73.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Training</text>
+<text x="95.0" y="85.4" font-size="9.0" text-anchor="middle" fill="#475467">Once</text>
+<rect x="184.0" y="20.0" width="150.0" height="84.0" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="259.0" y="58.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">720 h</text>
+<text x="259.0" y="73.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Contact persons</text>
+<text x="259.0" y="85.4" font-size="9.0" text-anchor="middle" fill="#475467">Every month</text>
+<rect x="348.0" y="20.0" width="150.0" height="84.0" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="423.0" y="58.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">600 h</text>
+<text x="423.0" y="73.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Time saved</text>
+<text x="423.0" y="85.4" font-size="9.0" text-anchor="middle" fill="#475467">Every month, fewer calls</text>
+<rect x="20.0" y="118.0" width="150.0" height="84.0" fill="#ECFDF3" stroke="#067647" stroke-width="1.5"/>
+<text x="95.0" y="156.4" font-size="22.0" font-weight="bold" text-anchor="middle" fill="#1A202C">30,000 €</text>
+<text x="95.0" y="171.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Technology</text>
+<text x="95.0" y="183.4" font-size="9.0" text-anchor="middle" fill="#475467">Every year</text>
+</g>
+</svg>

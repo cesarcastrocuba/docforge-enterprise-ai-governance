@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462.0 284.0" width="462.0pt" height="284.0pt" role="img">
+<title>Diagram</title>
+<desc>Wave 1 is released from 12 January 2026, when the gateway and the evaluation service are available, with the order assistant for deliveries, the fresh-food forecast, product descriptions, delivery-note matching and the general assistant. Wave 2 starts from March 2026, when the returns policies are complete and the forecast error is below target, with returns questions, the copilot, store order proposals, policy search, call summaries and the invoice reader, and with product descriptions for home. Wave 3 starts in the second year, when the live stock view covers 60 percent of orders, with substitution suggestions and contract terms.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="20.0" y1="142.0" x2="442.0" y2="142.0" stroke="#475467" stroke-width="1"/>
+<polygon points="442.0,142.0 434.0,146.0 434.0,138.0" fill="#475467"/>
+<line x1="85.0" y1="112.0" x2="85.0" y2="133.0" stroke="#0F766E" stroke-width="1"/>
+<line x1="231.0" y1="172.0" x2="231.0" y2="151.0" stroke="#B54708" stroke-width="1"/>
+<line x1="377.0" y1="112.0" x2="377.0" y2="133.0" stroke="#5925DC" stroke-width="1"/>
+<rect x="20.0" y="20.0" width="130.0" height="92.0" rx="6" ry="6" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+<text x="85.0" y="46.6" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Wave 1: 12 January</text>
+<text x="85.0" y="59.1" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">2026</text>
+<text x="85.0" y="70.6" font-size="9.0" text-anchor="middle" fill="#475467">Five uses. Opens with</text>
+<text x="85.0" y="81.9" font-size="9.0" text-anchor="middle" fill="#475467">the gateway and the</text>
+<text x="85.0" y="93.1" font-size="9.0" text-anchor="middle" fill="#475467">evaluation service.</text>
+<ellipse cx="85.0" cy="142.0" rx="9.0" ry="9.0" fill="#0F766E" stroke="#0F766E" stroke-width="1"/>
+<text x="85.0" y="145.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+<rect x="166.0" y="172.0" width="130.0" height="92.0" rx="6" ry="6" fill="#FDF2E9" stroke="#B54708" stroke-width="1.5"/>
+<text x="231.0" y="193.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Wave 2: from March</text>
+<text x="231.0" y="205.5" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">2026</text>
+<text x="231.0" y="217.0" font-size="9.0" text-anchor="middle" fill="#475467">Six uses, and texts for</text>
+<text x="231.0" y="228.2" font-size="9.0" text-anchor="middle" fill="#475467">home. Opens with</text>
+<text x="231.0" y="239.5" font-size="9.0" text-anchor="middle" fill="#475467">complete policies and a</text>
+<text x="231.0" y="250.8" font-size="9.0" text-anchor="middle" fill="#475467">better forecast.</text>
+<ellipse cx="231.0" cy="142.0" rx="9.0" ry="9.0" fill="#B54708" stroke="#B54708" stroke-width="1"/>
+<text x="231.0" y="145.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+<rect x="312.0" y="20.0" width="130.0" height="92.0" rx="6" ry="6" fill="#F4F3FF" stroke="#5925DC" stroke-width="1.5"/>
+<text x="377.0" y="52.9" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#1A202C">Wave 3: second year</text>
+<text x="377.0" y="64.4" font-size="9.0" text-anchor="middle" fill="#475467">Two uses. Substitutes</text>
+<text x="377.0" y="75.6" font-size="9.0" text-anchor="middle" fill="#475467">open when live stock</text>
+<text x="377.0" y="86.9" font-size="9.0" text-anchor="middle" fill="#475467">covers 60% of orders.</text>
+<ellipse cx="377.0" cy="142.0" rx="9.0" ry="9.0" fill="#5925DC" stroke="#5925DC" stroke-width="1"/>
+<text x="377.0" y="145.8" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+</g>
+</svg>

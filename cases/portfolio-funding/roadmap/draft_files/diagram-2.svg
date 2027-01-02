@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 321.1 215.2" width="321.1pt" height="215.2pt" role="img">
+<title>Diagram</title>
+<desc>Squares of five working days. Asked: order assistant 20 days, agents' copilot 15 days, general assistant 10 days, in total 45. Available: 15 days.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="170.6" width="152.0" height="0.8" fill="#DDD3C0" stroke="#DDD3C0" stroke-width="1"/>
+<rect x="32.2" y="157.6" width="39.5" height="12.0" fill="#1A365D" stroke="#1A365D" stroke-width="1"/>
+<rect x="32.2" y="142.6" width="39.5" height="12.0" fill="#1A365D" stroke="#1A365D" stroke-width="1"/>
+<rect x="32.2" y="127.6" width="39.5" height="12.0" fill="#1A365D" stroke="#1A365D" stroke-width="1"/>
+<rect x="32.2" y="112.6" width="39.5" height="12.0" fill="#1A365D" stroke="#1A365D" stroke-width="1"/>
+<rect x="32.2" y="97.6" width="39.5" height="12.0" fill="#2C7A7B" stroke="#2C7A7B" stroke-width="1"/>
+<rect x="32.2" y="82.6" width="39.5" height="12.0" fill="#2C7A7B" stroke="#2C7A7B" stroke-width="1"/>
+<rect x="32.2" y="67.6" width="39.5" height="12.0" fill="#2C7A7B" stroke="#2C7A7B" stroke-width="1"/>
+<rect x="32.2" y="52.6" width="39.5" height="12.0" fill="#B7791F" stroke="#B7791F" stroke-width="1"/>
+<rect x="32.2" y="37.6" width="39.5" height="12.0" fill="#B7791F" stroke="#B7791F" stroke-width="1"/>
+<rect x="108.2" y="157.6" width="39.5" height="12.0" fill="#6B46C1" stroke="#6B46C1" stroke-width="1"/>
+<rect x="108.2" y="142.6" width="39.5" height="12.0" fill="#6B46C1" stroke="#6B46C1" stroke-width="1"/>
+<rect x="108.2" y="127.6" width="39.5" height="12.0" fill="#6B46C1" stroke="#6B46C1" stroke-width="1"/>
+<rect x="20.0" y="174.6" width="76.0" height="20.6" fill="none" stroke="none" stroke-width="1"/>
+<text x="58.0" y="188.1" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#1D2A2C">Asked</text>
+<rect x="74.8" y="135.2" width="22.0" height="11.9" fill="none" stroke="none" stroke-width="1"/>
+<text x="78.8" y="144.7" font-size="9.5" font-weight="bold" text-anchor="start" fill="#1A365D">4</text>
+<rect x="74.8" y="82.7" width="22.0" height="11.9" fill="none" stroke="none" stroke-width="1"/>
+<text x="78.8" y="92.2" font-size="9.5" font-weight="bold" text-anchor="start" fill="#2C7A7B">3</text>
+<rect x="74.8" y="45.2" width="22.0" height="11.9" fill="none" stroke="none" stroke-width="1"/>
+<text x="78.8" y="54.7" font-size="9.5" font-weight="bold" text-anchor="start" fill="#B7791F">2</text>
+<rect x="20.0" y="20.0" width="64.0" height="14.6" fill="none" stroke="none" stroke-width="1"/>
+<text x="52.0" y="30.5" font-size="8.5" text-anchor="middle" fill="#1D2A2C">9</text>
+<rect x="96.0" y="174.6" width="76.0" height="20.6" fill="none" stroke="none" stroke-width="1"/>
+<text x="134.0" y="188.1" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#1D2A2C">Available</text>
+<rect x="150.8" y="142.7" width="22.0" height="11.9" fill="none" stroke="none" stroke-width="1"/>
+<text x="154.8" y="152.2" font-size="9.5" font-weight="bold" text-anchor="start" fill="#6B46C1">3</text>
+<rect x="96.0" y="110.0" width="64.0" height="14.6" fill="none" stroke="none" stroke-width="1"/>
+<text x="128.0" y="120.5" font-size="8.5" text-anchor="middle" fill="#1D2A2C">3</text>
+<g class="diagram-legend">
+<rect x="190.0" y="34.6" width="12.0" height="12.0" fill="#1A365D" stroke="#1A365D" stroke-width="1.25"/>
+<text x="207.0" y="44.0" font-size="9.0" text-anchor="start" fill="#444444">Order assistant</text>
+<rect x="190.0" y="53.6" width="12.0" height="12.0" fill="#2C7A7B" stroke="#2C7A7B" stroke-width="1.25"/>
+<text x="207.0" y="63.0" font-size="9.0" text-anchor="start" fill="#444444">Agents' copilot</text>
+<rect x="190.0" y="72.6" width="12.0" height="12.0" fill="#B7791F" stroke="#B7791F" stroke-width="1.25"/>
+<text x="207.0" y="82.0" font-size="9.0" text-anchor="start" fill="#444444">General assistant</text>
+<rect x="190.0" y="91.6" width="12.0" height="12.0" fill="#6B46C1" stroke="#6B46C1" stroke-width="1.25"/>
+<text x="207.0" y="101.0" font-size="9.0" text-anchor="start" fill="#444444">Specialist</text>
+<rect x="190.0" y="110.6" width="12.0" height="12.0" fill="#FFFDF8" stroke="#4A5568" stroke-width="1.25"/>
+<text x="207.0" y="120.0" font-size="9.0" text-anchor="start" fill="#444444">= five working days</text>
+</g>
+</g>
+</svg>
